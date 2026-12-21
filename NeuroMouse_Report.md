@@ -2,7 +2,7 @@
 
 Nikita Kuksa, December 22, 2026
 
-[Overview](README.md) · [Results by experiment](RESULTS.md) · [Data index](DATA.md)
+[Extended report in Word](NeuroMouse_Report.docx) · [Overview](README.md) · [Results by experiment](RESULTS.md) · [Data index](DATA.md)
 
 ## What can spikes tell us about choice?
 

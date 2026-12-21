@@ -6,7 +6,7 @@
 
 Nikita Kuksa, December 22, 2026
 
-[Research report](NeuroMouse_Report.md) · [Results by experiment](RESULTS.md) · [Data index](DATA.md) · [File inventory](SNAPSHOT.csv)
+[Research report](NeuroMouse_Report.md) · [Download the extended Word report](https://raw.githubusercontent.com/LoshaDo4ka/NeuroMouse-Presentation/main/NeuroMouse_Report.docx) · [Results by experiment](RESULTS.md) · [Data index](DATA.md) · [File inventory](SNAPSHOT.csv)
 
 ## Research question
 
