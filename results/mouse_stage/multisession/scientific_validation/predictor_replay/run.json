@@ -1,0 +1,364 @@
+{
+  "sessions": {
+    "ibl-CSH_ZAD_001-2020-01-16-001": {
+      "subject": "CSH_ZAD_001",
+      "windows_sha256": "872e7e89e06dac1d68b6edfa8587cc6d0b48de87f7d852f80ebc2c5a6bbe1543",
+      "trials": 750
+    },
+    "ibl-CSH_ZAD_011-2020-03-21-001": {
+      "subject": "CSH_ZAD_011",
+      "windows_sha256": "13c56b33d80e3eaddd793d788abb0145143ad749480ab334b4d1d091ae799cb7",
+      "trials": 512
+    },
+    "ibl-CSH_ZAD_022-2020-05-27-001": {
+      "subject": "CSH_ZAD_022",
+      "windows_sha256": "aa923823b4670cd6e1b780edb8d244d75b7137c6c6c663c16b53520c36cd1fc6",
+      "trials": 944
+    },
+    "ibl-CSH_ZAD_024-2020-06-08-001": {
+      "subject": "CSH_ZAD_024",
+      "windows_sha256": "308a4122129dbecb6b5e29f44c29a48db81954312f7ccd0d8c389c9b45f2f331",
+      "trials": 651
+    },
+    "ibl-DY_008-2020-03-03-001": {
+      "subject": "DY_008",
+      "windows_sha256": "d0e954b8d70d7dfac65e84fb47182aaabd40c84327c14f78b97cdbe27accf94e",
+      "trials": 421
+    },
+    "ibl-KS014-2019-12-07-001": {
+      "subject": "KS014",
+      "windows_sha256": "a37b3cba554974d6b9101f5ee55dd98c9b9bca66f36fdebcbc3e563905f7fdbb",
+      "trials": 582
+    },
+    "ibl-KS016-2019-12-05-001": {
+      "subject": "KS016",
+      "windows_sha256": "159f696cdb308062fa39148706734d11b49ff11f58e1a01bf155271246697e8d",
+      "trials": 391
+    },
+    "ibl-KS051-2021-05-12-001": {
+      "subject": "KS051",
+      "windows_sha256": "20388b30ad50aba5ed7963ceb0a519ce99572f58da7fe8e6ed36c6f10d075b3d",
+      "trials": 371
+    },
+    "ibl-MFD_07-2023-09-01-001": {
+      "subject": "MFD_07",
+      "windows_sha256": "6b6b3be8b65a633d0bf65aaacfb5d7868bcdffb0d489acc784d08f68a097e0c7",
+      "trials": 722
+    },
+    "ibl-NR_0028-2023-03-10-001": {
+      "subject": "NR_0028",
+      "windows_sha256": "e11365e9b9d3ebd3c93035127f60b489f8d6fb8e0faf704fc38ae61ca9ea5474",
+      "trials": 782
+    },
+    "ibl-NYU-11-2020-02-18-001": {
+      "subject": "NYU-11",
+      "windows_sha256": "1073d905b0584f0597b491c114806d061baf930d1081a022d4ec562c1699f1a3",
+      "trials": 500
+    },
+    "ibl-NYU-37-2021-02-01-001": {
+      "subject": "NYU-37",
+      "windows_sha256": "725970846233f36f5612c162fd7d48d4ddcc36fd0b3f043084a7556a71c04acb",
+      "trials": 489
+    },
+    "ibl-NYU-47-2021-06-24-003": {
+      "subject": "NYU-47",
+      "windows_sha256": "89d725ad288dc39bb781d70a7f4ef1248aa7cb7855e45eeb5975fdf7a0e43c14",
+      "trials": 446
+    },
+    "ibl-PL015-2022-02-22-001": {
+      "subject": "PL015",
+      "windows_sha256": "d58541541bf50b642784a4b87e6f1326d47b95c1eb8192ace596a7f00c7e7fb1",
+      "trials": 565
+    },
+    "ibl-PL017-2021-11-07-001": {
+      "subject": "PL017",
+      "windows_sha256": "b95d10f5029f2950299c09026fa86dda90d36a36b37a4622ca209d4e89e27f31",
+      "trials": 481
+    },
+    "ibl-PL024-2021-12-04-001": {
+      "subject": "PL024",
+      "windows_sha256": "60e80aaefd58773474369f85fadb15f10861ace096ec507726c5433d9981e0e8",
+      "trials": 362
+    },
+    "ibl-PL030-2022-10-17-002": {
+      "subject": "PL030",
+      "windows_sha256": "4f67ead13a899b0ea8705d5a3f20921d975bd5cb4a7e3b188e6acf1a7be2c229",
+      "trials": 390
+    },
+    "ibl-PL031-2022-11-19-001": {
+      "subject": "PL031",
+      "windows_sha256": "0f32a5e56d26792e8b2b21f9985b289645e86c50389a1f420b70d55895b0abd1",
+      "trials": 400
+    },
+    "ibl-SWC_054-2020-10-11-001": {
+      "subject": "SWC_054",
+      "windows_sha256": "253f974ac42eab74afbbab291f71016ef344f7646c6871b20597dce00ce7c247",
+      "trials": 575
+    },
+    "ibl-SWC_066-2022-04-28-001": {
+      "subject": "SWC_066",
+      "windows_sha256": "f1eb1c42d06bd411172be902850e9a76b8b4f957b0dcd5a19589951b446006ea",
+      "trials": 447
+    },
+    "ibl-UCLA014-2021-08-18-001": {
+      "subject": "UCLA014",
+      "windows_sha256": "629b16df7c6a60204cfd4016f222749918f9ea417e5c1af3bc8a38cba79abdb9",
+      "trials": 512
+    },
+    "ibl-UCLA033-2022-02-17-001": {
+      "subject": "UCLA033",
+      "windows_sha256": "040e8c8fb952e762a1c754741fc654607078542447be87cceaffeaad6442dfe3",
+      "trials": 561
+    },
+    "ibl-UCLA035-2022-02-24-001": {
+      "subject": "UCLA035",
+      "windows_sha256": "775763140a758075f065c6ea4ae346437b082c391e728143d78ed6774737b698",
+      "trials": 658
+    },
+    "ibl-UCLA037-2022-02-08-001": {
+      "subject": "UCLA037",
+      "windows_sha256": "183cb2be6feebc5acef9bd916827db8e0b2365d5b087776c388fb136547be173",
+      "trials": 413
+    },
+    "ibl-UCLA044-2022-04-14-001": {
+      "subject": "UCLA044",
+      "windows_sha256": "8aea0cb59b1acf37c94e3c4d53d7703c0f262e54ed274c7e189c9bde7c479578",
+      "trials": 606
+    },
+    "ibl-UCLA049-2022-08-12-001": {
+      "subject": "UCLA049",
+      "windows_sha256": "9b197787f3b52418aff34ec302ded12bc5a59be64c668f8394a03f5290740d65",
+      "trials": 354
+    },
+    "ibl-ZFM-01576-2020-12-03-001": {
+      "subject": "ZFM-01576",
+      "windows_sha256": "d325ef81ad2b0ec79d01e909fa8dbd32af5bbb16c6db1e6e2ca8ac09eccadcb2",
+      "trials": 886
+    },
+    "ibl-ZFM-02368-2021-06-01-001": {
+      "subject": "ZFM-02368",
+      "windows_sha256": "2f33255d294251cd3cbffc8b4a046b7bcff3a2cc4f4c7b3f19b50bb46d20c961",
+      "trials": 369
+    },
+    "ibl-ZFM-02370-2021-04-27-001": {
+      "subject": "ZFM-02370",
+      "windows_sha256": "7ab7eedd69a7c624fc79c0cfcc673157f82def1326dc49bf9d86b5091a310ce9",
+      "trials": 710
+    },
+    "ibl-ZM_2240-2020-01-24-001": {
+      "subject": "ZM_2240",
+      "windows_sha256": "07c243f03f8ec3f350796992fe11d3e27638b9ecea595ed8d4f670f0a89f0900",
+      "trials": 553
+    },
+    "ibl-ibl_witten_13-2019-11-27-001": {
+      "subject": "ibl_witten_13",
+      "windows_sha256": "945fea693370e48bbcfdfabe835819f88ae6d55879acbf0201764c210824b306",
+      "trials": 480
+    },
+    "ibl-ibl_witten_26-2021-01-29-001": {
+      "subject": "ibl_witten_26",
+      "windows_sha256": "081b014e14f53a6b50162de794f6664c0b7a8e78f754540fd46fbdfa3edfab05",
+      "trials": 414
+    },
+    "sub-Cori_ses-20161214T120000": {
+      "subject": "Cori",
+      "windows_sha256": "f7845058f5df38ec32c527af0cedcbc212f089be02b2a1099278a8d375a40209",
+      "trials": 156
+    },
+    "sub-Cori_ses-20161218T120000": {
+      "subject": "Cori",
+      "windows_sha256": "c742b8e8699ac70d15bd01d9691146c20fd449596e68988208c6d7c09d16ceea",
+      "trials": 130
+    },
+    "sub-Forssmann_ses-20171102T120000": {
+      "subject": "Forssmann",
+      "windows_sha256": "f2f006404800d4840883afc797b22440ee3bd2bcb299b5c0625e4df902a10655",
+      "trials": 159
+    },
+    "sub-Forssmann_ses-20171104T120000": {
+      "subject": "Forssmann",
+      "windows_sha256": "317a08b1b1ab77802fee4728bde1540533ba866be9970e0fab3e9225e82eba75",
+      "trials": 190
+    },
+    "sub-Hench_ses-20170616T120000": {
+      "subject": "Hench",
+      "windows_sha256": "699598472f85d81f7559fd2b51cb4937347cf708f6d59dacdd3a870475a8da8d",
+      "trials": 276
+    },
+    "sub-Hench_ses-20170617T120000": {
+      "subject": "Hench",
+      "windows_sha256": "056bf4a8d1c678834663dd04f2a91f75360992e816336ce8079b9cdc4ac14e36",
+      "trials": 301
+    },
+    "sub-Lederberg_ses-20171206T120000": {
+      "subject": "Lederberg",
+      "windows_sha256": "4e8783d309b5334ff5697f6850164505c0f23c0eea1d9e66158b31a59c875d22",
+      "trials": 203
+    },
+    "sub-Moniz_ses-20170515T120000": {
+      "subject": "Moniz",
+      "windows_sha256": "3cb8e17d41db64a38c8c7381e1c1f1283951bbf92b5dceb134c889c10ddf9efd",
+      "trials": 174
+    },
+    "sub-Radnitz_ses-20170108T120000": {
+      "subject": "Radnitz",
+      "windows_sha256": "dab0adee02ce8debbc614ef430754ac9e3de85d113d727f02e28f1be787c55f6",
+      "trials": 158
+    },
+    "sub-Tatum_ses-20171209T120000": {
+      "subject": "Tatum",
+      "windows_sha256": "6b26d1b0532718c05979138c38a06411ed2999c1b02276a11d5b501b3ef75574",
+      "trials": 145
+    },
+    "sub-Theiler_ses-20171011T120000": {
+      "subject": "Theiler",
+      "windows_sha256": "464235c162b92b16e0c8b2c927b8ee372f22fbe5942d8f189bca0a3f4bca4d4b",
+      "trials": 198
+    }
+  },
+  "decoder_sha256": "dbf0f455f1d12fcca268befaa488ad6af1ea5029318e4d4a910e32f03ec81ed2",
+  "calibration": {
+    "region_index": 1,
+    "region": "hippocampus",
+    "slope": -4.7472,
+    "intercept": -0.3449,
+    "sensitivity": 0.8364,
+    "level_std": 0.4916,
+    "region_weight_sum": -0.1762,
+    "calibration_residual": 0.8651
+  },
+  "shared_animals": [
+    "Cori",
+    "Forssmann",
+    "Hench",
+    "Lederberg",
+    "Moniz",
+    "Radnitz",
+    "Tatum"
+  ],
+  "scenarios": {
+    "nominal": {
+      "kappa": 0.25,
+      "lag": 1,
+      "gain": 1.0,
+      "rho": 0.0
+    },
+    "inertia": {
+      "kappa": 0.25,
+      "lag": 1,
+      "gain": 1.0,
+      "rho": 0.8
+    },
+    "delay": {
+      "kappa": 0.25,
+      "lag": 4,
+      "gain": 1.0,
+      "rho": 0.0
+    },
+    "weak": {
+      "kappa": 0.25,
+      "lag": 1,
+      "gain": 0.5,
+      "rho": 0.0
+    },
+    "strong": {
+      "kappa": 0.25,
+      "lag": 1,
+      "gain": 1.5,
+      "rho": 0.0
+    },
+    "combined": {
+      "kappa": 0.1,
+      "lag": 4,
+      "gain": 0.5,
+      "rho": 0.8
+    }
+  },
+  "constants": {
+    "DOWNLINK_GAIN": 0.3,
+    "DOWNLINK_INTEGRAL_GAIN": 0.03,
+    "DOWNLINK_INTEGRAL_MAX": 15.0,
+    "DOWNLINK_ACTUATOR_MAX": 3.0,
+    "DOWNLINK_ESTIMATE_ALPHA": 0.5,
+    "DOWNLINK_REAL_EFFECTOR_KAPPA": 0.25,
+    "DOWNLINK_ACTUATOR_LAG": 1,
+    "CONFIDENCE_THRESHOLD": 0.5,
+    "DOWNLINK_TRIALS": 600,
+    "DOWNLINK_REAL_MIN_TRIALS": 60,
+    "DOWNLINK_REAL_TARGET_SHIFT": 1.0
+  },
+  "predictor": {
+    "a1": 0.75,
+    "a2": 0.0,
+    "b": 1.0,
+    "lag": 1
+  },
+  "bootstrap_seed": 42,
+  "draws": 10000,
+  "pi_replayed_rows": 258,
+  "max_pi_difference": 0.0,
+  "passed": true,
+  "inputs": {
+    "src/predictor_replay.py": "0198e754388acb7fa351eb05e540eb2b0ed116ffdd45de86cdc2267eacd4f414",
+    "docs/predictor_replay_protocol.md": "07cbe4c6a839180d858e3d734ea7f3b22ffece4a21f77706efe44ebbbf446b3d",
+    "results/mouse_stage/multisession/scientific_validation/dynamic_control/run.json": "92997acdd8667fc19941201e76e7867950740746731945afab73a0da51b42540",
+    "results/mouse_stage/multisession/scientific_validation/predictor_correction/run.json": "baa86167b0c3c798d7e8998bce8a8008b632f39dc8119449d6ff383c7f4ec6cd",
+    "docs/dynamic_system_protocol.md": "cf8322c11180e42c17785523436aef5d36cf2d2c5418359b8d9c5b9ac4e86aa8",
+    "src/dynamic_control.py": "11aec0802f4f583164b0349aa6134dd51799a1ae7f8c44781e57f3b6e88ae20d",
+    "src/closed_loop.py": "8668fa4f2c80a19693ec7ae43f9975fee1813a96e505f3b811e52489fa5fb96d",
+    "src/mouse_multisession_decoder.py": "44894b52a9632c3b4b8c42742c9d39f699b9bde51fabcb99d6621eabaf2e85fe",
+    "results/mouse_stage/multisession/scientific_validation/dynamic_control/sessions.csv": "c04e16841fd30e32cb6a7053b18bd31d8b1ae3bbf964bcc5341dda7b0c61f383",
+    "docs/predictor_correction_protocol.md": "d119b72486fc4846a683b829dcdcd83de95ffb8b3bd4e5c0940b555b68f6dac3",
+    "src/predictor_correction.py": "1d2ed5dee59cb5f6a3dcfff89053c026898da845081a91c1e3afe15f03356eb1",
+    "src/effector_validation.py": "92dc00886aedd10e40f338d5673e9635152c2928fd2b31dad510210a9649fa12",
+    "results/mouse_stage/multisession/cache/ibl-CSH_ZAD_001-2020-01-16-001_w1_b10.npz": "0fdd4869b160c87d8daebedaf984c97f0df384e95f75887618ceb9d9c7cb51fb",
+    "results/mouse_stage/multisession/cache/ibl-CSH_ZAD_011-2020-03-21-001_w1_b10.npz": "f2c30b9ecc2bbe8beacc6dae4564f5303fde3b6fb4c66a0597f87044bb335211",
+    "results/mouse_stage/multisession/cache/ibl-CSH_ZAD_022-2020-05-27-001_w1_b10.npz": "8edc7126e5dd6f08bbdada63ee22db4db6fd85366b3fe790e5b56eff34e7aaba",
+    "results/mouse_stage/multisession/cache/ibl-CSH_ZAD_024-2020-06-08-001_w1_b10.npz": "d640d86e6ac57083c2fe00370b65b456004107a3ae799bfced481af90719cd10",
+    "results/mouse_stage/multisession/cache/ibl-DY_008-2020-03-03-001_w1_b10.npz": "579500e4337179525d2cd7d9fb90cae3c169f05e82a5e0f41e5a66a5717b2a4d",
+    "results/mouse_stage/multisession/cache/ibl-ibl_witten_13-2019-11-27-001_w1_b10.npz": "426f0771dd7ce3977cf5fb16f069f185664e772597b37f6a70e7aa6b2eb7f276",
+    "results/mouse_stage/multisession/cache/ibl-ibl_witten_26-2021-01-29-001_w1_b10.npz": "76cee2cb9016634b9ee6fd79d326590bf85e1d0502f8b069a1cc96a8798dd200",
+    "results/mouse_stage/multisession/cache/ibl-KS014-2019-12-07-001_w1_b10.npz": "5185be891d236e4c7e9e25a95ba9d02c1b21a5b34764a6304f124ecffcc99e36",
+    "results/mouse_stage/multisession/cache/ibl-KS016-2019-12-05-001_w1_b10.npz": "d9f50c204a5f3b5eece470e33f1576c8417198332c4c4b2ba214f5c37f325b4c",
+    "results/mouse_stage/multisession/cache/ibl-KS051-2021-05-12-001_w1_b10.npz": "2e5ef353b8f2968a36e9055c63156b23c5544e55371ce365b005ce8b2e099c37",
+    "results/mouse_stage/multisession/cache/ibl-MFD_07-2023-09-01-001_w1_b10.npz": "8fcf79127635494f7fe361b7089a2d01696865bddd3e79813b6386c9954ae1ae",
+    "results/mouse_stage/multisession/cache/ibl-NR_0028-2023-03-10-001_w1_b10.npz": "8670e8155ff5e8ec954967d77b2423f4ba0949de4ecbe20391a35a55e6f92a99",
+    "results/mouse_stage/multisession/cache/ibl-NYU-11-2020-02-18-001_w1_b10.npz": "7d6e7c18e82b4552de4cd88230a91f2fa1e7fc33dc61787189d612936c74157d",
+    "results/mouse_stage/multisession/cache/ibl-NYU-37-2021-02-01-001_w1_b10.npz": "a3fe8f98ac11fd2b2651371a3a8d4b4499480a5b80a618252479d6f054471ad1",
+    "results/mouse_stage/multisession/cache/ibl-NYU-47-2021-06-24-003_w1_b10.npz": "8b52b577c65de8234941e18c48b22cd553e07a9583601d11d381351ac5782289",
+    "results/mouse_stage/multisession/cache/ibl-PL015-2022-02-22-001_w1_b10.npz": "e2beb814f8021b5fc999ad67de0dec57adf2b3e751baeb675bd87444ce928bf1",
+    "results/mouse_stage/multisession/cache/ibl-PL017-2021-11-07-001_w1_b10.npz": "d12b08d27ade2cf3c9c29f4945be6645ffd055fc81c14e9c15ba24151519214a",
+    "results/mouse_stage/multisession/cache/ibl-PL024-2021-12-04-001_w1_b10.npz": "5fc443dd2670c2c4cdcf08daf20c47a3dd8a0da3cb9f825a1c7d0666a0c6d96d",
+    "results/mouse_stage/multisession/cache/ibl-PL030-2022-10-17-002_w1_b10.npz": "fc447b5fc061a8d7d451eb6dc93987ee9a672b4f44457bd5cf3516cdb448c79f",
+    "results/mouse_stage/multisession/cache/ibl-PL031-2022-11-19-001_w1_b10.npz": "d1965b97521e7cf12a37f1e5751d015703ac3449a4fb10de3ec3ac573c11c843",
+    "results/mouse_stage/multisession/cache/ibl-SWC_054-2020-10-11-001_w1_b10.npz": "97080cc15e050251c7d1602fb067755ae2bdd2be125ece4376f49dea18431cc8",
+    "results/mouse_stage/multisession/cache/ibl-SWC_066-2022-04-28-001_w1_b10.npz": "3c5eda8e4e35ab37ab6013d6d0f60643054424387a1d9b14a07599ec1bc43e04",
+    "results/mouse_stage/multisession/cache/ibl-UCLA014-2021-08-18-001_w1_b10.npz": "dace27cad0b40a21db13520539495a7f39e6cb20f6b9774c399594c17a96e907",
+    "results/mouse_stage/multisession/cache/ibl-UCLA033-2022-02-17-001_w1_b10.npz": "7a0a1b04f8c3c2aca77dbef11ece19c094bd4a5dad2f4d27daf18d3d415b1e5c",
+    "results/mouse_stage/multisession/cache/ibl-UCLA035-2022-02-24-001_w1_b10.npz": "1649121510e2282a911ed1aeb204278af4e7d1c0cbdc4795ead0d24865828483",
+    "results/mouse_stage/multisession/cache/ibl-UCLA037-2022-02-08-001_w1_b10.npz": "e32fc1172378ba153c2e9dfc6cee84c383f1053f324c00610cdf3f3f2ddc0a71",
+    "results/mouse_stage/multisession/cache/ibl-UCLA044-2022-04-14-001_w1_b10.npz": "6c5fd1f54013b21cc89ee1d2c81c2fba95c79391990feed50f0369579783c84d",
+    "results/mouse_stage/multisession/cache/ibl-UCLA049-2022-08-12-001_w1_b10.npz": "204746e68df32f32525f5fc8bae6e18096487325f59dbffaf6f2476b83dda090",
+    "results/mouse_stage/multisession/cache/ibl-ZFM-01576-2020-12-03-001_w1_b10.npz": "a49a8f0ba88c14969a8029d42a8a10913c5728a09a740c7880edc6bd8270b915",
+    "results/mouse_stage/multisession/cache/ibl-ZFM-02368-2021-06-01-001_w1_b10.npz": "17720dfae1d301407249da4d826d7e2235d91fabf406b99894c435e29211e7eb",
+    "results/mouse_stage/multisession/cache/ibl-ZFM-02370-2021-04-27-001_w1_b10.npz": "b068117a7fb9dd5000e9dbbf3245139eca5a6f479d6a6ad368562dbf08c755e6",
+    "results/mouse_stage/multisession/cache/ibl-ZM_2240-2020-01-24-001_w1_b10.npz": "39878e25d819ff35c4c36ca7a8287203ef8e528887c9ad62d1a7e327ea009efa",
+    "results/mouse_stage/multisession/cache/sub-Cori_ses-20161214T120000_w1_b10.npz": "63efe97854a1d068b9e851dc82d4686a8fd1870d7610ff1018fe0009739223ba",
+    "results/mouse_stage/multisession/cache/sub-Cori_ses-20161218T120000_w1_b10.npz": "10f3b88ef52bfc5156abda1cefdd6f12ecb2d8d04c80161a8c816ef153203b7b",
+    "results/mouse_stage/multisession/cache/sub-Forssmann_ses-20171102T120000_w1_b10.npz": "c594d02a08b88d93cf1afccec39642ab15269af46f996cb714a5421871143c7b",
+    "results/mouse_stage/multisession/cache/sub-Forssmann_ses-20171104T120000_w1_b10.npz": "daf6c40f1052d3afba49f99d8c0cdb3349ebca37dbea8700a0f104d4ff22c9d3",
+    "results/mouse_stage/multisession/cache/sub-Hench_ses-20170616T120000_w1_b10.npz": "0d8a2f1753cea75022c17e16c2de8d9c03f9d2c8491136f9f7e64c3d6d7a1a77",
+    "results/mouse_stage/multisession/cache/sub-Hench_ses-20170617T120000_w1_b10.npz": "b001548b9bf1c20577b6471f44e2175ee54e4df4df37f4533edd7f363ada257c",
+    "results/mouse_stage/multisession/cache/sub-Lederberg_ses-20171206T120000_w1_b10.npz": "cdbdc38e702f2272e7e7c00a3c0b4772a49b410dd4fde408be913dd08d21455c",
+    "results/mouse_stage/multisession/cache/sub-Moniz_ses-20170515T120000_w1_b10.npz": "0d7236cee555154de852fb6c03e8b63d8be5c5a4652ec1671cf4f5eae9e88350",
+    "results/mouse_stage/multisession/cache/sub-Radnitz_ses-20170108T120000_w1_b10.npz": "9a1543db24655668bfc49478adde5950ac8ef051ef50cbbeacdda6a88a99f5ad",
+    "results/mouse_stage/multisession/cache/sub-Tatum_ses-20171209T120000_w1_b10.npz": "ac823e24f125624d2a30a33f20975dc36b11debae7523d4d9ca980b391aebff4",
+    "results/mouse_stage/multisession/cache/sub-Theiler_ses-20171011T120000_w1_b10.npz": "e229bc0772343ab29ffdd330565ff3938b2a3d41fffc509737a02a2efc4d5433"
+  },
+  "outputs": {
+    "sessions.csv": "dc639235dfda36b917ef7cbb7f1fec6586702bf24fa7bbdd3482354075359f86",
+    "mice.csv": "4af5ffefa8e5deaa6a59985703efb056146efd3662390bd33cd46c9da2dc391a",
+    "paired.csv": "a2433630fac2db4616411666d1621d6b0ac761a7c924d45fd7b51871c4c1ec49",
+    "nominal_cycles.csv.gz": "0c4e2570ca40c20d36c5185b88c10987ef2b0eb8fefe635e9a692a52893463ab"
+  }
+}

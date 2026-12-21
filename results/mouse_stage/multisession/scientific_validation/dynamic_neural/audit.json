@@ -1,0 +1,11 @@
+{
+  "checked_manifest_files": 23,
+  "checked_cached_recordings": 197,
+  "loaded_model_seeds": [
+    42,
+    43,
+    44
+  ],
+  "worst_session_predictions_and_spike_errors_replayed": true,
+  "failure_diagnosis_sha256": "22d90b57e5f060a275c8e2568ee9fc1faf2224e27dfeec8193e059571bdf6fc0"
+}

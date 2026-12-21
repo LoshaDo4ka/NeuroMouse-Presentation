@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-16T18:14:14.499199+00:00",
+  "protocol_sha256": "d0471f8a876cff7fc287ccab3366be8212641ef1d284cb6bdc008ea7dc219442",
+  "sources_sha256": "300593b177487c1bfd811d7c83ccc4cd216b5ddc31b8e9d85b218bcb401a64fa",
+  "sessions": 229,
+  "mice": 100,
+  "historical_inventories": {
+    "results\\mouse_stage\\multisession\\scientific_validation\\wheel_feedback\\angelaki_evaluation\\source_inventory.csv": "8a1049e25f623e39bed618163779fc3beae2e0ec9715bfaffd1a628e7c6893d9",
+    "results\\mouse_stage\\multisession\\scientific_validation\\context_weights_sessions\\sources.csv": "8efd63931f82211afbb204fa2d46094243274f1fd3cda7ee801a4d4fa99b1603",
+    "results\\mouse_stage\\multisession\\scientific_validation\\context_weights_sessions\\raw_sha256.csv": "ebd596cb5df274e1ec344cf91252838fba80a34dddcda38913acc2dd44f2274f"
+  },
+  "status": "Local protocol and inventory freeze before target extraction and test evaluation"
+}

@@ -1,0 +1,29 @@
+{
+  "joint_success": true,
+  "primary": [
+    "state",
+    "bins"
+  ],
+  "cache_sha256": "b1b706374db32059734532260d351e1094c5c1e7d550edf60b329e054bb454df",
+  "choices": 93787,
+  "spike_trials": 20073,
+  "held_units": 20269,
+  "dimensions": {
+    "static": 20,
+    "state": 23,
+    "bins": 56,
+    "bins_state": 59,
+    "last": 23,
+    "smooth": 23
+  },
+  "sha256": {
+    "prefix_state_25ms_protocol.md": "bee6f6860cbbe22ac74e5f994a2af9b34972906e65b8d8230b9c0c131a0a78c2",
+    "prefix_state_25ms.py": "d31bec0529c001855b9a617ecc86c808318064ac899a55b5ecca45930e7dcc3b",
+    "run.json": "995f657a2cc902e46ec7de5a36f0d0edd2d7d42f89b6cb4930e7dd1c773033ea",
+    "sessions.csv": "dd4e325b90ecfa789e30415b488642483a5b8453a2d8dd34c3392a44e3de622c",
+    "predictions.csv.gz": "7f330b83efe692ac90de1187f4bd40d73a15495c7045cd65d44cef7ebf96fb4b",
+    "unit_mse.csv.gz": "0c1d4453ccbef46b424173dd5196e3a5870f43c5f37741e54aae9fc3a001e0df",
+    "paired.csv": "6aa32117d4f998a17c6264646c68dc67f3020be331f0f287726c554ba19997c2",
+    "mice.csv": "f163375222de4c4543c7502ae7beebc1e9f8f64e6b132392696817d2277492d0"
+  }
+}

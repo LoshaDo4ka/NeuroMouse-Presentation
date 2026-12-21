@@ -1,0 +1,75 @@
+{
+  "pilot_hz": [
+    1.210991232747562,
+    1.8297532067353797,
+    0.8050813601245067,
+    0.5512842425549407,
+    0.1777391471820905,
+    0.1288387855376874
+  ],
+  "reference_hz": 0.7839479958136945,
+  "scenarios": {
+    "nominal": [
+      0.75,
+      1,
+      1.0,
+      false
+    ],
+    "short": [
+      0.0,
+      1,
+      1.0,
+      false
+    ],
+    "weak": [
+      0.75,
+      1,
+      0.5,
+      false
+    ],
+    "strong": [
+      0.75,
+      1,
+      1.5,
+      false
+    ],
+    "delay": [
+      0.75,
+      4,
+      1.0,
+      false
+    ],
+    "positive": [
+      0.75,
+      1,
+      1.0,
+      true
+    ],
+    "diluted": [
+      0.0,
+      1,
+      0.04,
+      false
+    ]
+  },
+  "decoder": "dbf0f455f1d12fcca268befaa488ad6af1ea5029318e4d4a910e32f03ec81ed2",
+  "validation_max_difference": 1.9241601645347828e-08,
+  "inputs": {
+    "ca1_control.py": "07d7b56ba08c30a5bc3c53431c8f92c89b6266f8365ac48ba06636d8ccf8c556",
+    "ca1_control_protocol.md": "5b8d878d8a47e23ddd5fe1c8809e67b5ea311739467ce1bcb2cf6652fd709040",
+    "fast_model.json": "6c8ab5a065438ca5c5a7f13d9af08664ef9e4d42d9ac0ea2f2e3a347fbee4294",
+    "decoder.json": "0d8d00e4af99ea3e94cc4e4a3e873c4eece1e0b65e8d44895803be54534f9291",
+    "run.json": "dcbefb99b4410e4e96f66a521c142291c1961a6cef39299789b7fcce36ddeef8",
+    "hippocampal_calibration.py": "65496646f23207a4fa568ee46ade4794e1b16b77c896be3b7b52f230ecba687e",
+    "hippocampal_dynamics.py": "f383630973d756eadcae02a24d1b6f544b7c8f404047b9217f7be0260a9ad21a",
+    "predictor_replay.py": "0198e754388acb7fa351eb05e540eb2b0ed116ffdd45de86cdc2267eacd4f414",
+    "sessions.csv": "dc639235dfda36b917ef7cbb7f1fec6586702bf24fa7bbdd3482354075359f86"
+  },
+  "outputs": {
+    "animals.csv": "1d19f8d286d7d69f9c4211cb0d06767d7f9f21e1e31d57fc8e25a02754f00c29",
+    "packets.csv": "6e2ed08e4a19244fff261f0c35801eec1fb6bb0d98eff325f822cafd5ab5bada",
+    "sessions.csv": "e1be6c649a500200dd9d13646233c2fcee258b5cc9a2bb439331dac8bb6cf707",
+    "summary.csv": "9e37864b4ebfae0f06b58a766842d5fb8cb10d1c9e8249605ff8bec2e5eadf14",
+    "trace.csv": "b1ed7ef1b92899c2b9896a5b75d367d469f13b959b18dc614037357f0018147c"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-15T19:29:37.371740+00:00",
+  "n_mice": 16,
+  "protocol": "3465ea28b7a8b35ff0af372dd8cb8b3e166bab27d337a65266369fc64502cc44",
+  "cohort": "ae29042ee58bfebee1adb2a3b631a6da280a8d9414cccfc1987fb4edb7ddbd8a",
+  "sources": "22abb341f3a886a4d0e329e1098a7d64c80e56c8eb85581cfd53ee7bc34f00be",
+  "history": "767ac565b5aea5a5c51b8c5ab2458f82d481df90e9281e112431685286339c9b",
+  "metadata_overlap": "83770f8263159db708b6803c1b65de1006025be48c60a68799be2fb97c7454d6",
+  "selection": "metadata only, no new trial arrays or new test metrics read",
+  "mouse_overlap": [],
+  "session_overlap": []
+}

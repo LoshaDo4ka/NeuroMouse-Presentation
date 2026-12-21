@@ -1,0 +1,13 @@
+{
+  "thresholds": {
+    "behavior_wheel": 0.2744041011407467,
+    "behavior_wheel_spikes": 0.30371883766182567
+  },
+  "model_sha256": "3317b78b1e80f6271d702556eded5f00708a9872a3c8641080045cf079897913",
+  "development_mice": 133,
+  "development_trials": 67318,
+  "fpr": 0.05,
+  "deadline_s": 0.2,
+  "sources_sha256": "84b6fda54c63b02ac5a6e49e1fb3d9a5a6642501ed7580fbd72f14ab40d5e468",
+  "protocol_sha256": "fcba910af7b60149bd732b89aa2c9baf36ebc054e27628eeacb3b21bf5a28f48"
+}

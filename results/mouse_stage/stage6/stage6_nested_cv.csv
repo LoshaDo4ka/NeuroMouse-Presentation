@@ -1,0 +1,3 @@
+target,config,balanced_accuracy_mean,balanced_accuracy_std,accuracy_mean,n_folds,best_params
+stimulus,shrinkage=auto (fixed),0.5221,0.0596,0.5265,172,auto
+stimulus,shrinkage grid search (nested CV),0.5295,0.0713,0.5332,172,shrinkage=0.7

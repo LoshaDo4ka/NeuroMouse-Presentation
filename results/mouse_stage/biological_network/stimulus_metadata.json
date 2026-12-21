@@ -1,0 +1,22 @@
+{
+  "target": "stimulus",
+  "alignment": "visual stimulus onset",
+  "cache_files_seen": 178,
+  "sessions_with_target": 178,
+  "window_seconds": 1.0,
+  "n_bins": 10,
+  "method": "Within each session, mean firing rate over the aligned window is correlated between coarse regions across trials; session correlations are Fisher-z averaged.",
+  "interpretation": "Undirected functional coupling only; it does not estimate synapses, anatomical tracts, effective connectivity, or causality.",
+  "atlas": {
+    "name": "Allen Mouse Common Coordinate Framework v3 (2017)",
+    "annotation_url": "https://download.alleninstitute.org/informatics-archive/current-release/mouse_ccf/annotation/ccf_2017/annotation_100.nrrd",
+    "structure_graph_url": "https://api.brain-map.org/api/v2/structure_graph_download/1.json",
+    "resolution_um": 100,
+    "axis_order": [
+      "AP",
+      "DV",
+      "ML"
+    ]
+  },
+  "generated_at_utc": "2026-12-16T18:08:52.408256+00:00"
+}

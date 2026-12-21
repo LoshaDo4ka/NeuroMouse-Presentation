@@ -1,0 +1,304 @@
+{
+  "scenarios": {
+    "nominal": {
+      "kappa": 0.25,
+      "lag": 1,
+      "gain": 1.0,
+      "rho": 0.0
+    },
+    "inertia": {
+      "kappa": 0.25,
+      "lag": 1,
+      "gain": 1.0,
+      "rho": 0.8
+    },
+    "delay": {
+      "kappa": 0.25,
+      "lag": 4,
+      "gain": 1.0,
+      "rho": 0.0
+    },
+    "weak": {
+      "kappa": 0.25,
+      "lag": 1,
+      "gain": 0.5,
+      "rho": 0.0
+    },
+    "strong": {
+      "kappa": 0.25,
+      "lag": 1,
+      "gain": 1.5,
+      "rho": 0.0
+    },
+    "combined": {
+      "kappa": 0.1,
+      "lag": 4,
+      "gain": 0.5,
+      "rho": 0.8
+    }
+  },
+  "controller_constants": {
+    "DOWNLINK_GAIN": 0.3,
+    "DOWNLINK_INTEGRAL_GAIN": 0.03,
+    "DOWNLINK_INTEGRAL_MAX": 15.0,
+    "DOWNLINK_ACTUATOR_MAX": 3.0,
+    "DOWNLINK_ESTIMATE_ALPHA": 0.5,
+    "DOWNLINK_REAL_EFFECTOR_KAPPA": 0.25,
+    "DOWNLINK_ACTUATOR_LAG": 1,
+    "CONFIDENCE_THRESHOLD": 0.5,
+    "DOWNLINK_TRIALS": 600,
+    "DOWNLINK_REAL_MIN_TRIALS": 60,
+    "DOWNLINK_REAL_TARGET_SHIFT": 1.0
+  },
+  "n_sessions": 43,
+  "n_mice": 40,
+  "train_test_shared_animals": [
+    "Cori",
+    "Forssmann",
+    "Hench",
+    "Lederberg",
+    "Moniz",
+    "Radnitz",
+    "Tatum"
+  ],
+  "sessions": {
+    "ibl-CSH_ZAD_001-2020-01-16-001": {
+      "subject": "CSH_ZAD_001",
+      "windows_sha256": "872e7e89e06dac1d68b6edfa8587cc6d0b48de87f7d852f80ebc2c5a6bbe1543",
+      "trials": 750
+    },
+    "ibl-CSH_ZAD_011-2020-03-21-001": {
+      "subject": "CSH_ZAD_011",
+      "windows_sha256": "13c56b33d80e3eaddd793d788abb0145143ad749480ab334b4d1d091ae799cb7",
+      "trials": 512
+    },
+    "ibl-CSH_ZAD_022-2020-05-27-001": {
+      "subject": "CSH_ZAD_022",
+      "windows_sha256": "aa923823b4670cd6e1b780edb8d244d75b7137c6c6c663c16b53520c36cd1fc6",
+      "trials": 944
+    },
+    "ibl-CSH_ZAD_024-2020-06-08-001": {
+      "subject": "CSH_ZAD_024",
+      "windows_sha256": "308a4122129dbecb6b5e29f44c29a48db81954312f7ccd0d8c389c9b45f2f331",
+      "trials": 651
+    },
+    "ibl-DY_008-2020-03-03-001": {
+      "subject": "DY_008",
+      "windows_sha256": "d0e954b8d70d7dfac65e84fb47182aaabd40c84327c14f78b97cdbe27accf94e",
+      "trials": 421
+    },
+    "ibl-KS014-2019-12-07-001": {
+      "subject": "KS014",
+      "windows_sha256": "a37b3cba554974d6b9101f5ee55dd98c9b9bca66f36fdebcbc3e563905f7fdbb",
+      "trials": 582
+    },
+    "ibl-KS016-2019-12-05-001": {
+      "subject": "KS016",
+      "windows_sha256": "159f696cdb308062fa39148706734d11b49ff11f58e1a01bf155271246697e8d",
+      "trials": 391
+    },
+    "ibl-KS051-2021-05-12-001": {
+      "subject": "KS051",
+      "windows_sha256": "20388b30ad50aba5ed7963ceb0a519ce99572f58da7fe8e6ed36c6f10d075b3d",
+      "trials": 371
+    },
+    "ibl-MFD_07-2023-09-01-001": {
+      "subject": "MFD_07",
+      "windows_sha256": "6b6b3be8b65a633d0bf65aaacfb5d7868bcdffb0d489acc784d08f68a097e0c7",
+      "trials": 722
+    },
+    "ibl-NR_0028-2023-03-10-001": {
+      "subject": "NR_0028",
+      "windows_sha256": "e11365e9b9d3ebd3c93035127f60b489f8d6fb8e0faf704fc38ae61ca9ea5474",
+      "trials": 782
+    },
+    "ibl-NYU-11-2020-02-18-001": {
+      "subject": "NYU-11",
+      "windows_sha256": "1073d905b0584f0597b491c114806d061baf930d1081a022d4ec562c1699f1a3",
+      "trials": 500
+    },
+    "ibl-NYU-37-2021-02-01-001": {
+      "subject": "NYU-37",
+      "windows_sha256": "725970846233f36f5612c162fd7d48d4ddcc36fd0b3f043084a7556a71c04acb",
+      "trials": 489
+    },
+    "ibl-NYU-47-2021-06-24-003": {
+      "subject": "NYU-47",
+      "windows_sha256": "89d725ad288dc39bb781d70a7f4ef1248aa7cb7855e45eeb5975fdf7a0e43c14",
+      "trials": 446
+    },
+    "ibl-PL015-2022-02-22-001": {
+      "subject": "PL015",
+      "windows_sha256": "d58541541bf50b642784a4b87e6f1326d47b95c1eb8192ace596a7f00c7e7fb1",
+      "trials": 565
+    },
+    "ibl-PL017-2021-11-07-001": {
+      "subject": "PL017",
+      "windows_sha256": "b95d10f5029f2950299c09026fa86dda90d36a36b37a4622ca209d4e89e27f31",
+      "trials": 481
+    },
+    "ibl-PL024-2021-12-04-001": {
+      "subject": "PL024",
+      "windows_sha256": "60e80aaefd58773474369f85fadb15f10861ace096ec507726c5433d9981e0e8",
+      "trials": 362
+    },
+    "ibl-PL030-2022-10-17-002": {
+      "subject": "PL030",
+      "windows_sha256": "4f67ead13a899b0ea8705d5a3f20921d975bd5cb4a7e3b188e6acf1a7be2c229",
+      "trials": 390
+    },
+    "ibl-PL031-2022-11-19-001": {
+      "subject": "PL031",
+      "windows_sha256": "0f32a5e56d26792e8b2b21f9985b289645e86c50389a1f420b70d55895b0abd1",
+      "trials": 400
+    },
+    "ibl-SWC_054-2020-10-11-001": {
+      "subject": "SWC_054",
+      "windows_sha256": "253f974ac42eab74afbbab291f71016ef344f7646c6871b20597dce00ce7c247",
+      "trials": 575
+    },
+    "ibl-SWC_066-2022-04-28-001": {
+      "subject": "SWC_066",
+      "windows_sha256": "f1eb1c42d06bd411172be902850e9a76b8b4f957b0dcd5a19589951b446006ea",
+      "trials": 447
+    },
+    "ibl-UCLA014-2021-08-18-001": {
+      "subject": "UCLA014",
+      "windows_sha256": "629b16df7c6a60204cfd4016f222749918f9ea417e5c1af3bc8a38cba79abdb9",
+      "trials": 512
+    },
+    "ibl-UCLA033-2022-02-17-001": {
+      "subject": "UCLA033",
+      "windows_sha256": "040e8c8fb952e762a1c754741fc654607078542447be87cceaffeaad6442dfe3",
+      "trials": 561
+    },
+    "ibl-UCLA035-2022-02-24-001": {
+      "subject": "UCLA035",
+      "windows_sha256": "775763140a758075f065c6ea4ae346437b082c391e728143d78ed6774737b698",
+      "trials": 658
+    },
+    "ibl-UCLA037-2022-02-08-001": {
+      "subject": "UCLA037",
+      "windows_sha256": "183cb2be6feebc5acef9bd916827db8e0b2365d5b087776c388fb136547be173",
+      "trials": 413
+    },
+    "ibl-UCLA044-2022-04-14-001": {
+      "subject": "UCLA044",
+      "windows_sha256": "8aea0cb59b1acf37c94e3c4d53d7703c0f262e54ed274c7e189c9bde7c479578",
+      "trials": 606
+    },
+    "ibl-UCLA049-2022-08-12-001": {
+      "subject": "UCLA049",
+      "windows_sha256": "9b197787f3b52418aff34ec302ded12bc5a59be64c668f8394a03f5290740d65",
+      "trials": 354
+    },
+    "ibl-ZFM-01576-2020-12-03-001": {
+      "subject": "ZFM-01576",
+      "windows_sha256": "d325ef81ad2b0ec79d01e909fa8dbd32af5bbb16c6db1e6e2ca8ac09eccadcb2",
+      "trials": 886
+    },
+    "ibl-ZFM-02368-2021-06-01-001": {
+      "subject": "ZFM-02368",
+      "windows_sha256": "2f33255d294251cd3cbffc8b4a046b7bcff3a2cc4f4c7b3f19b50bb46d20c961",
+      "trials": 369
+    },
+    "ibl-ZFM-02370-2021-04-27-001": {
+      "subject": "ZFM-02370",
+      "windows_sha256": "7ab7eedd69a7c624fc79c0cfcc673157f82def1326dc49bf9d86b5091a310ce9",
+      "trials": 710
+    },
+    "ibl-ZM_2240-2020-01-24-001": {
+      "subject": "ZM_2240",
+      "windows_sha256": "07c243f03f8ec3f350796992fe11d3e27638b9ecea595ed8d4f670f0a89f0900",
+      "trials": 553
+    },
+    "ibl-ibl_witten_13-2019-11-27-001": {
+      "subject": "ibl_witten_13",
+      "windows_sha256": "945fea693370e48bbcfdfabe835819f88ae6d55879acbf0201764c210824b306",
+      "trials": 480
+    },
+    "ibl-ibl_witten_26-2021-01-29-001": {
+      "subject": "ibl_witten_26",
+      "windows_sha256": "081b014e14f53a6b50162de794f6664c0b7a8e78f754540fd46fbdfa3edfab05",
+      "trials": 414
+    },
+    "sub-Cori_ses-20161214T120000": {
+      "subject": "Cori",
+      "windows_sha256": "f7845058f5df38ec32c527af0cedcbc212f089be02b2a1099278a8d375a40209",
+      "trials": 156
+    },
+    "sub-Cori_ses-20161218T120000": {
+      "subject": "Cori",
+      "windows_sha256": "c742b8e8699ac70d15bd01d9691146c20fd449596e68988208c6d7c09d16ceea",
+      "trials": 130
+    },
+    "sub-Forssmann_ses-20171102T120000": {
+      "subject": "Forssmann",
+      "windows_sha256": "f2f006404800d4840883afc797b22440ee3bd2bcb299b5c0625e4df902a10655",
+      "trials": 159
+    },
+    "sub-Forssmann_ses-20171104T120000": {
+      "subject": "Forssmann",
+      "windows_sha256": "317a08b1b1ab77802fee4728bde1540533ba866be9970e0fab3e9225e82eba75",
+      "trials": 190
+    },
+    "sub-Hench_ses-20170616T120000": {
+      "subject": "Hench",
+      "windows_sha256": "699598472f85d81f7559fd2b51cb4937347cf708f6d59dacdd3a870475a8da8d",
+      "trials": 276
+    },
+    "sub-Hench_ses-20170617T120000": {
+      "subject": "Hench",
+      "windows_sha256": "056bf4a8d1c678834663dd04f2a91f75360992e816336ce8079b9cdc4ac14e36",
+      "trials": 301
+    },
+    "sub-Lederberg_ses-20171206T120000": {
+      "subject": "Lederberg",
+      "windows_sha256": "4e8783d309b5334ff5697f6850164505c0f23c0eea1d9e66158b31a59c875d22",
+      "trials": 203
+    },
+    "sub-Moniz_ses-20170515T120000": {
+      "subject": "Moniz",
+      "windows_sha256": "3cb8e17d41db64a38c8c7381e1c1f1283951bbf92b5dceb134c889c10ddf9efd",
+      "trials": 174
+    },
+    "sub-Radnitz_ses-20170108T120000": {
+      "subject": "Radnitz",
+      "windows_sha256": "dab0adee02ce8debbc614ef430754ac9e3de85d113d727f02e28f1be787c55f6",
+      "trials": 158
+    },
+    "sub-Tatum_ses-20171209T120000": {
+      "subject": "Tatum",
+      "windows_sha256": "6b26d1b0532718c05979138c38a06411ed2999c1b02276a11d5b501b3ef75574",
+      "trials": 145
+    },
+    "sub-Theiler_ses-20171011T120000": {
+      "subject": "Theiler",
+      "windows_sha256": "464235c162b92b16e0c8b2c927b8ee372f22fbe5942d8f189bca0a3f4bca4d4b",
+      "trials": 198
+    }
+  },
+  "calibration": {
+    "region_index": 1,
+    "region": "hippocampus",
+    "slope": -4.7472,
+    "intercept": -0.3449,
+    "sensitivity": 0.8364,
+    "level_std": 0.4916,
+    "region_weight_sum": -0.1762,
+    "calibration_residual": 0.8651
+  },
+  "nominal_replay_max_difference": 4.999908056535496e-05,
+  "joint_success": false,
+  "decoder_sha256": "dbf0f455f1d12fcca268befaa488ad6af1ea5029318e4d4a910e32f03ec81ed2",
+  "sha256": {
+    "dynamic_system_protocol.md": "cf8322c11180e42c17785523436aef5d36cf2d2c5418359b8d9c5b9ac4e86aa8",
+    "dynamic_control.py": "11aec0802f4f583164b0349aa6134dd51799a1ae7f8c44781e57f3b6e88ae20d",
+    "closed_loop.py": "8668fa4f2c80a19693ec7ae43f9975fee1813a96e505f3b811e52489fa5fb96d",
+    "mouse_multisession_decoder.py": "44894b52a9632c3b4b8c42742c9d39f699b9bde51fabcb99d6621eabaf2e85fe",
+    "sessions.csv": "c04e16841fd30e32cb6a7053b18bd31d8b1ae3bbf964bcc5341dda7b0c61f383",
+    "mice.csv": "99f739a1d9f95f3722cb14c9ef935bf5fbdbb16ad47be6cc357ea822bc631bc0",
+    "paired.csv": "6930a5f67b0d1d0d122b985379e8d674e049ae3bb0a23075c6d38bd78950dbbb",
+    "example_cycles.csv.gz": "8819bb44540a7956dc25b5cc00d86eeca3d9089d8ba366ed973799ecb6b7e78a"
+  }
+}

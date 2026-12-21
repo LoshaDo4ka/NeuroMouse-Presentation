@@ -1,0 +1,23 @@
+{
+  "n_sessions": 43,
+  "target_region_name": "hippocampus",
+  "error_reduction_pct_mean": 41.82,
+  "error_reduction_pct_sd": 38.51,
+  "error_reduction_pct_min": -132.08,
+  "error_reduction_pct_max": 83.55,
+  "hit_rate_closed_mean": 0.5749,
+  "hit_rate_closed_sd": 0.2108,
+  "hit_rate_open_mean": 0.1356,
+  "estimate_true_corr_mean": 0.2794,
+  "convergence_cycles_median": 8.0,
+  "identification": {
+    "region_index": 1,
+    "region": "hippocampus",
+    "slope": -4.7472,
+    "intercept": -0.3449,
+    "sensitivity": 0.8364,
+    "level_std": 0.4916,
+    "region_weight_sum": -0.1762,
+    "calibration_residual": 0.8651
+  }
+}

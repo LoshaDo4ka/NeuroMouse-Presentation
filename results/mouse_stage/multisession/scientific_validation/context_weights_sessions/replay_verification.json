@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-15T20:35:45.335741+00:00",
+  "passed": true,
+  "mice": 37,
+  "trial_target_checks": 22489,
+  "zero_context_checks": 2725,
+  "admitted_trials_without_late_first_movement": 15208,
+  "coefficient_replay_predictions": 81117,
+  "max_probability_difference": 0.0,
+  "max_loss_difference": 0.0,
+  "summary_and_bootstrap_reproduced": true,
+  "same_inputs_after_future_deletion": true,
+  "anatomical_mean_denominators_verified": true,
+  "prediction_file_sha256": "07827c8e11bfeceb6a922e3a8000d686c463b8e6aac37f66a58fa3a07be65c08",
+  "models_sha256": "ef24b8186268964945ce4b0d643cb871a62bcf16bccf69db19a4be3cf6b2c1b7",
+  "original_audit_sha256": "c6673fb9d0e3bf8852a34e307ea71aa5acb00cd7903f107432ceab5c0e0e0665",
+  "script_sha256": "e1423021f7a56e0e5e6a84d9aac0a447f9372e0d916a154c9a84969c6f01ecc6"
+}

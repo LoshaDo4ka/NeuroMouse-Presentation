@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-15T20:22:11.329047+00:00",
+  "old_mice": 6,
+  "old_sessions": [
+    "572a95d1-39ca-42e1-8424-5c9ffcb2df87",
+    "5dcee0eb-b34d-4652-acc3-d10afc6eae68",
+    "754b74d5-7a06-4004-ae0c-72a10b6ed2e6",
+    "c7248e09-8c0d-40f2-9eb4-700a8973d8c8",
+    "c7bf2d49-4937-4597-b307-9f39cb1c7b16",
+    "d04feec7-d0b7-4f35-af89-0232dd975bf0"
+  ],
+  "sd_interaction": 0.01148767579539558,
+  "sd_behavior": 0.014534813127713412,
+  "interaction_threshold": 0.002,
+  "behavior_target": 0.01,
+  "n_interaction": 259,
+  "n_behavior": 20,
+  "protocol_sha256": "a984691fe4b788d2c10859ee9502303e2e94e0b7e7f5d102eb90f1bdfa43ae6e",
+  "source_sha256": "272c72454d8cacf114c422d23daa988a85cf6067a9e3ec67e6879743560effe7",
+  "extraction_sha256": "cb4867fcad2f996d6f0cea4fc591dc5601423837c610cac7c9b9ea648b64ee77",
+  "old_inventory_sha256": "7c9b4647428cc523f7ab5472d4e1b62e4aa003ed81e86a24c58cbf590c222edf",
+  "driver_sha256": "515328f826296221f027bdafa2678a570533dd0f9e79cc16db8572c5d915f044",
+  "coverage_amendment_sha256": "ac5f54fbe46a02184fd0b3905a6391891c42a9ed4f6fe8111d3e0dee6445d7aa",
+  "precoverage_calibration_sha256": "5fff445abfe6d9e04bff7eca4ff9cbbb7199268360ffb8715233815e9faff130"
+}

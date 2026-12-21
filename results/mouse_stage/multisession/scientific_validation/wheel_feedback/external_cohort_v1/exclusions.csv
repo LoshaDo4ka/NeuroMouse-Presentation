@@ -1,0 +1,17 @@
+subject,session,lab,task,date,projects,wheel,trials,sorted_probe,missing
+CSP003,bc776ebe-cec8-40c6-b1e1-58adc04df14d,angelakilab,_iblrig_tasks_ephysChoiceWorld6.1.3,2019-11-21,angelaki_mouseASD,False,False,False,"wheel,trials,sorted_probe"
+CSP005,028314c1-cca1-4d82-bdc0-9e8d725f32a3,angelakilab,_iblrig_tasks_ephysChoiceWorld6.1.3,2019-12-04,angelaki_mouseASD,True,True,False,sorted_probe
+CSP005,6e74f892-04fb-4136-93fb-4505f872d4c4,angelakilab,_iblrig_tasks_ephysChoiceWorld6.1.3,2019-12-05,angelaki_mouseASD,False,False,False,"wheel,trials,sorted_probe"
+CSP005,8275b304-1fe6-4349-93e5-74a01e7127dd,angelakilab,_iblrig_tasks_ephysChoiceWorld6.1.3,2019-12-05,angelaki_mouseASD,True,True,False,sorted_probe
+CSP005,4f463dec-ce7f-4f89-a750-864fc710a877,angelakilab,_iblrig_tasks_ephysChoiceWorld6.1.3,2019-12-06,angelaki_mouseASD,True,True,False,sorted_probe
+CSP018,c7832bca-5cfb-4676-a1ec-f87cd7640ae5,angelakilab,_iblrig_tasks_ephysChoiceWorld6.4.2,2021-01-19,angelaki_mouseASD,True,True,False,sorted_probe
+FMR010,cec86b93-04e0-4e63-846b-8568417cf90c,angelakilab,_iblrig_tasks_ephysChoiceWorld6.4.2,2021-01-25,angelaki_mouseASD,True,True,False,sorted_probe
+NYU-38,a17ca6af-e68a-45e1-bf25-4a51dedbed9b,angelakilab,_iblrig_tasks_ephysChoiceWorld6.4.2,2021-02-09,angelaki_mouseASD,True,True,False,sorted_probe
+NYU-42,ac04c780-d328-4200-8c69-a8dfe1bcda99,angelakilab,_iblrig_tasks_ephysChoiceWorld6.4.2,2021-05-10,angelaki_mouseASD,True,True,False,sorted_probe
+SH006,6ef27a5b-7be9-4fc0-bc67-2368305906fb,angelakilab,_iblrig_tasks_ephysChoiceWorld6.2.5,2020-02-21,angelaki_mouseASD,True,True,False,sorted_probe
+SH008,dc9d5336-5fba-4bbd-b69b-f33f4be15a7f,angelakilab,_iblrig_tasks_ephysChoiceWorld6.2.5,2020-03-03,angelaki_mouseASD,True,True,False,sorted_probe
+SH011,52c2a3fd-34f0-4e14-bd9c-f16445da1a4b,angelakilab,_iblrig_tasks_ephysChoiceWorld6.2.5,2020-02-05,angelaki_mouseASD,True,True,False,sorted_probe
+SH011,ccffff9f-c432-4377-b228-e2710bc109b6,angelakilab,_iblrig_tasks_ephysChoiceWorld6.2.5,2020-02-06,angelaki_mouseASD,True,False,True,trials
+SH012,110de25e-4eed-4ec8-804a-b77d17635c3a,angelakilab,_iblrig_tasks_ephysChoiceWorld6.2.5,2020-01-29,angelaki_mouseASD,True,False,True,trials
+SH012,50ddfe75-0337-4ecb-8a05-fac65ebf3a12,angelakilab,_iblrig_tasks_ephysChoiceWorld6.2.5,2020-01-30,angelaki_mouseASD,True,False,True,trials
+SH012,b9cc9f7b-f689-41d3-ab83-5ba5520e5dca,angelakilab,_iblrig_tasks_ephysChoiceWorld6.2.5,2020-01-31,angelaki_mouseASD,True,False,True,trials

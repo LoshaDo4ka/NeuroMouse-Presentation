@@ -1,0 +1,13 @@
+session,subject,used,exclusion,total,invalid_stimulus,already_closed,unknown_outcome,wheel_uncovered,mapped_units
+25863f4c-20d6-43e1-903d-088bcbfdc441,SWC_NM_018,0,trial table HTTP 404 on both mirrors,,,,,,
+2a7d673c-abfb-41cf-bff5-5c3b9b06a952,SWC_NM_022,0,trial table HTTP 404 on both mirrors,,,,,,
+a1902c51-f1b3-4388-a984-c612b139a364,SWC_NM_020,0,trial table HTTP 404 on both mirrors,,,,,,
+c1aa1b68-72a0-444c-ba39-e14a5b6fadb8,SWC_NM_021,0,trial table HTTP 404 on both mirrors,,,,,,
+38d95489-2e82-412a-8c1a-c5377b5f1555,SWC_023,40,,50.0,9.0,0.0,1.0,0.0,133.0
+572a95d1-39ca-42e1-8424-5c9ffcb2df87,KS020,302,,339.0,34.0,3.0,0.0,0.0,595.0
+5dcee0eb-b34d-4652-acc3-d10afc6eae68,KS075,720,,828.0,99.0,9.0,0.0,0.0,273.0
+614e1937-4b24-4ad3-9055-c8253d089919,SWC_014,164,,195.0,26.0,0.0,5.0,0.0,804.0
+754b74d5-7a06-4004-ae0c-72a10b6ed2e6,NYU-29,832,,1028.0,123.0,72.0,1.0,0.0,924.0
+c7248e09-8c0d-40f2-9eb4-700a8973d8c8,ZM_3001,663,,780.0,91.0,25.0,1.0,0.0,853.0
+c7bf2d49-4937-4597-b307-9f39cb1c7b16,KS074,500,,587.0,70.0,17.0,0.0,0.0,365.0
+d04feec7-d0b7-4f35-af89-0232dd975bf0,KS089,347,,402.0,50.0,5.0,0.0,0.0,449.0

@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-16T18:45:52.031424+00:00",
+  "code": "23d0b36660c8321bd207fe8b06b3ada55abdd24f69b3eb7eedee69b5f77c681b",
+  "models": "805287c4ce47b0b235ded0641f92fb6bdfb631faa081c76f190e1aaf88763c2a",
+  "resamples": 20000,
+  "seed": 20261216,
+  "threshold": 0.0005,
+  "pairs": 16720146
+}

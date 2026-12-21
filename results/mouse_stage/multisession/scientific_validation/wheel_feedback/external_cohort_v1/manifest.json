@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "frozen_utc": "2026-11-19T18:28:06.133486+00:00",
+  "project": "angelaki_mouseASD",
+  "source": "Previously reserved OpenAlyx inventory; metadata only",
+  "eligibility": "All reserved sessions with wheel, trials and an anatomically mapped sorted probe",
+  "comparison": "All three frozen models on the same eligible trials; high error score triggers alert",
+  "exclusions": "Record any subsequent technical exclusions; do not replace mice or sessions",
+  "thresholds": {
+    "behavior": 0.1888629470298954,
+    "behavior_wheel": 0.21817191112413484,
+    "behavior_wheel_spikes": 0.2034468792196065
+  },
+  "false_alarm_budget": 0.1,
+  "deadline_s": 0.2,
+  "candidate_sessions": 205,
+  "n_sessions": 189,
+  "n_subjects": 60,
+  "excluded_sessions": 16,
+  "source_sha256": {
+    "reserved_cohort.csv": "dd8129b0c733d2ce53ebac550a49121c5337c7b31be16c86ab2d3b82fe687199",
+    "external_availability.csv": "3576b2f575b8167f046896d8effb5af94b1393c55013af911c7749939165de17"
+  },
+  "sha256": {
+    "cohort.csv": "ec9fd776ec09c5060c3c923000dd6bb521a21b4289fa9bdd5646360784507211",
+    "development_models.joblib": "3317b78b1e80f6271d702556eded5f00708a9872a3c8641080045cf079897913",
+    "exclusions.csv": "5ae47ac7e9b4680920a7efc315d08978c44bb5a0e9fa7c423e00a3499d9f8222",
+    "model_manifest.json": "02cdf0b4a873786f12671c0a9902190529d76d99d3a3b87332cb2388613f33a0"
+  }
+}

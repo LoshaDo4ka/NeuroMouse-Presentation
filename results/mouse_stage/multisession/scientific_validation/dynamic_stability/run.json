@@ -1,0 +1,106 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "primary_seed": 42,
+  "primary_model": "bounded",
+  "scale_floor": 0.25,
+  "clip": 4.0,
+  "cache_sha256": "b1b706374db32059734532260d351e1094c5c1e7d550edf60b329e054bb454df",
+  "internal_split": "leave_one_development_mouse_out",
+  "results": {
+    "42": {
+      "internal_passed": {
+        "bounded:raw": false,
+        "bounded:static": false,
+        "bounded:state": false,
+        "floor:raw": false,
+        "bounded:floor": false
+      },
+      "external_passed": {
+        "bounded:raw": false,
+        "bounded:static": false,
+        "bounded:state": false,
+        "floor:raw": false,
+        "bounded:floor": false
+      },
+      "choices": 93787,
+      "spike_trials": 20073,
+      "held_units": 20269
+    },
+    "43": {
+      "internal_passed": {
+        "bounded:raw": false,
+        "bounded:static": false,
+        "bounded:state": false,
+        "floor:raw": false,
+        "bounded:floor": false
+      },
+      "external_passed": {
+        "bounded:raw": false,
+        "bounded:static": false,
+        "bounded:state": false,
+        "floor:raw": false,
+        "bounded:floor": false
+      },
+      "choices": 93787,
+      "spike_trials": 20073,
+      "held_units": 20269
+    },
+    "44": {
+      "internal_passed": {
+        "bounded:raw": false,
+        "bounded:static": false,
+        "bounded:state": false,
+        "floor:raw": false,
+        "bounded:floor": false
+      },
+      "external_passed": {
+        "bounded:raw": false,
+        "bounded:static": false,
+        "bounded:state": false,
+        "floor:raw": false,
+        "bounded:floor": false
+      },
+      "choices": 93787,
+      "spike_trials": 20073,
+      "held_units": 20269
+    }
+  },
+  "training_subjects": [
+    "KS020",
+    "KS074",
+    "KS075",
+    "KS089",
+    "NYU-29",
+    "SWC_014",
+    "SWC_023",
+    "ZM_3001"
+  ],
+  "sha256": {
+    "docs\\dynamic_stability_protocol.md": "2f60c21beff3b680032367e6ba7ea68433b19464c6ea188263f0a54cbb94f995",
+    "src\\dynamic_stability.py": "50ad4093b7b1f24d716c5bd30779195e173f7b73bd9be589adef6f565c60638d",
+    "src\\dynamic_neural.py": "8ef525c8252a48506ce1fd00847d2a83f8f32d10e8e001c3b84684a0a013a42e",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_neural\\run.json": "c4733f1235b88b6819d9cf6c3462b181a64efc0eecb19619749386f07cd3c5a1",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_neural\\predictions_42.csv.gz": "08ff219a9f0e08eff9f7da04a8d669e545c31aa1d8e3525f87a7ea8fb876a86d",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_neural\\predictions_43.csv.gz": "05442072a2efd4f5ceb45ca9fd9cfc6ea0c42073ea0ce6db9d8faeae84b14d3c",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_neural\\predictions_44.csv.gz": "0bc1b0ebe9120d8c342458bb8253dbf11c01e33a177605636564d576da9f864b",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\diagnostics.csv": "b82bf74f336612135ca2a561868b78b7c4e4178b8cdff8d1507055e1eee226b7",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\internal_predictions_42.csv.gz": "bcd038006eae2980f22399c6f18eacd6213da0ac15ebe6ca5df0bddea73d22ae",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\internal_predictions_43.csv.gz": "43ca0aeaad79640161354bea5ca0424ebcda461f820e4651af3fe18548b007d6",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\internal_predictions_44.csv.gz": "bbdeabf23e2025832e77624d3fb0723099463f1e23c43e2a45adc6a732a2a165",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\mice.csv": "e51d45f4ad986a84a9351dfcd59829fa12f31005f26db80a5e181c703c0338f5",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\models_42.joblib": "cc27e4fee6c4e7d4685632992fc4a9515215d0c37e0f7054907204594cfa6833",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\models_43.joblib": "a17f009137c5e78a3067f4d7f0b4afc4bd5638cc3f8b10f91ccc6b8ec572b39b",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\models_44.joblib": "910f7442d8fd48370c3897823c4ec7952dc9360c0d0a605a297a4093c9c6ca97",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\paired.csv": "477fb4d066a4a187924dbf4e40cd4c902ebb1765bdf2570f55e2b521a2f165d3",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\predictions_42.csv.gz": "f5c764e874a42e1727b399c5643892c9809f1a251464db13aa8aaaf0a38593fe",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\predictions_43.csv.gz": "8b4b4a6f1ad87b5259305bbb1ca9da8a194be8f5e9ea066e41d3c31b1276cc04",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\predictions_44.csv.gz": "6cc887a2fa9d3df6772e298a753183b2214d00347ca110fc100143bb1050b4af",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\unit_mse_42.csv.gz": "4f9aa1d8adeb5a101be72e439bc88cd3d56d22aeb5ba719ca65fba37343f1b91",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\unit_mse_43.csv.gz": "a98431f4117d8155e72abeb79c65079fdae1236ead0039ed959e3a8a846579f3",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_stability\\unit_mse_44.csv.gz": "1bb9d0cf3a649aea6602e97603fcd004cc08f5777526a18c9af87f2df79445c1"
+  }
+}

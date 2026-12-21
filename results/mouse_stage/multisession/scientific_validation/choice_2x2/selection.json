@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-16T18:29:44.760198+00:00",
+  "available": 280,
+  "subjects": 98,
+  "selected": 32,
+  "spike_bytes": 9287432748,
+  "prior_sessions": 0,
+  "subjects_in_old_metadata": 32,
+  "anatomy": "52264a93db9c332c6108ddb016c7b8a604e0f29828460bd851f90ff96961a029",
+  "meta": "37fa6c4b9fdd06ca1a203ad20a7cf2a22a03e362d0f85f04576b3662e553282a",
+  "history.json": "900e1986cb1037238b83d23dc358ef79a3d17c0dbc726c885260bdc6892ae92d",
+  "overlap.csv": "625e68866bd39357753003a80c8b5297b6dc58374932dd3cc4d42c5d53342544",
+  "cohort.csv": "687c752f05d6aea5d635c1f2dd8bbb44f1fda436c061cb0935531b87ba52ed93"
+}

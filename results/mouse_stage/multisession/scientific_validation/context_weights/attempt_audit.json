@@ -1,0 +1,15 @@
+{
+  "status": "No eligible sessions; no new test models fitted or test metrics computed",
+  "frozen_mice": 16,
+  "included_mice": 0,
+  "http404": 8,
+  "no_target_context": 8,
+  "protocol_sha256": "3465ea28b7a8b35ff0af372dd8cb8b3e166bab27d337a65266369fc64502cc44",
+  "freeze_sha256": "51b29b1cc33ec9e650d1052d19c2b2ca73f1f251cc7e1d6a62dcac7ccdfb6b25",
+  "calibration_sha256": "6ed7f568b0c3f82ad70ab6de182dffce3262b50bdd9296a7049c84605b425dbe",
+  "decisions": {
+    "spikes": "not estimable",
+    "context_weights": "not estimable",
+    "transfer": "not estimable"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "synthetic": {
+    "n_cycles": 600,
+    "n_responses": 600,
+    "n_abstain": 0,
+    "response_rate": 1.0,
+    "accuracy_responded": 0.9817,
+    "balanced_accuracy_responded": 0.9814,
+    "accuracy_all": 0.9817,
+    "latency_mean_ms": 0.1665,
+    "latency_p50_ms": 0.1583,
+    "latency_p95_ms": 0.2036,
+    "latency_max_ms": 0.4109,
+    "deadline_miss_count": 0,
+    "deadline_miss_rate": 0.0,
+    "budget_ms": 100.0,
+    "cold_start_cycles": 20
+  },
+  "replay": {
+    "n_cycles": 19387,
+    "n_responses": 19387,
+    "n_abstain": 0,
+    "response_rate": 1.0,
+    "accuracy_responded": 0.5166,
+    "balanced_accuracy_responded": 0.5143,
+    "accuracy_all": 0.5166,
+    "latency_mean_ms": 0.1731,
+    "latency_p50_ms": 0.1614,
+    "latency_p95_ms": 0.2294,
+    "latency_max_ms": 1.9448,
+    "deadline_miss_count": 0,
+    "deadline_miss_rate": 0.0,
+    "budget_ms": 100.0,
+    "cold_start_cycles": 860,
+    "replay_info": {
+      "target": "stimulus",
+      "n_train_trials": 58865,
+      "n_stream_trials": 19387,
+      "n_test_sessions": 43,
+      "n_test_subjects": 40,
+      "n_features": 60
+    }
+  }
+}

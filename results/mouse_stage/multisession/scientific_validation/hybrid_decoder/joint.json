@@ -1,0 +1,16 @@
+{
+  "choice_weight": 0.45,
+  "spike_weight": 0.8500000000000001,
+  "cache_sha256": "b1b706374db32059734532260d351e1094c5c1e7d550edf60b329e054bb454df",
+  "source": "e6ce83de4d3d17d17518a13dfe2aa90cf2debc4109965ef7970ecbbd8440bf78",
+  "development": [
+    "SWC_023",
+    "KS020",
+    "KS075",
+    "SWC_014",
+    "NYU-29",
+    "ZM_3001",
+    "KS074",
+    "KS089"
+  ]
+}

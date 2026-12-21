@@ -1,0 +1,165 @@
+{
+  "seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019
+  ],
+  "noises": {
+    "low": 0.05,
+    "high": 0.8651
+  },
+  "scenarios": {
+    "nominal": {
+      "kappa": 0.25,
+      "lag": 1,
+      "gain": 1.0,
+      "rho": 0.0
+    },
+    "inertia": {
+      "kappa": 0.25,
+      "lag": 1,
+      "gain": 1.0,
+      "rho": 0.8
+    },
+    "delay": {
+      "kappa": 0.25,
+      "lag": 4,
+      "gain": 1.0,
+      "rho": 0.0
+    },
+    "weak": {
+      "kappa": 0.25,
+      "lag": 1,
+      "gain": 0.5,
+      "rho": 0.0
+    },
+    "strong": {
+      "kappa": 0.25,
+      "lag": 1,
+      "gain": 1.5,
+      "rho": 0.0
+    },
+    "combined": {
+      "kappa": 0.1,
+      "lag": 4,
+      "gain": 0.5,
+      "rho": 0.8
+    }
+  },
+  "arms": {
+    "oracle_pi": [
+      "oracle",
+      "pi"
+    ],
+    "raw_pi": [
+      "raw",
+      "pi"
+    ],
+    "corrected_pi": [
+      "corrected",
+      "pi"
+    ],
+    "oracle_predictive": [
+      "oracle",
+      "predictive_pi"
+    ],
+    "raw_predictive": [
+      "raw",
+      "predictive_pi"
+    ],
+    "corrected_predictive": [
+      "corrected",
+      "predictive_pi"
+    ],
+    "oracle_identified": [
+      "oracle",
+      "identified"
+    ]
+  },
+  "sensor_true_gain": 0.8364566400000001,
+  "sensor_true_bias": 0.15,
+  "sensor_calibrations": {
+    "low": {
+      "gain": 0.8369504745963309,
+      "bias": 0.1521356070692443
+    },
+    "high": {
+      "gain": 0.8450009661857173,
+      "bias": 0.1869502735120662
+    }
+  },
+  "identified_models": {
+    "nominal": {
+      "a1": 0.7499999999999998,
+      "a2": 1.1713140429939378e-16,
+      "b": 1.0000000000000007,
+      "lag": 1
+    },
+    "inertia": {
+      "a1": 1.5500000000000007,
+      "a2": -0.6000000000000003,
+      "b": 0.20000000000000007,
+      "lag": 1
+    },
+    "delay": {
+      "a1": 0.7499999999999999,
+      "a2": 5.062688628108667e-16,
+      "b": 1.0000000000000004,
+      "lag": 4
+    },
+    "weak": {
+      "a1": 0.7500000000000003,
+      "a2": -7.48874774546397e-17,
+      "b": 0.5000000000000003,
+      "lag": 1
+    },
+    "strong": {
+      "a1": 0.7500000000000001,
+      "a2": -2.6000297252772673e-16,
+      "b": 1.5000000000000002,
+      "lag": 1
+    },
+    "combined": {
+      "a1": 1.7000000000000008,
+      "a2": -0.7200000000000006,
+      "b": 0.10000000000000013,
+      "lag": 4
+    }
+  },
+  "calibration_seeds": {
+    "commands": 100,
+    "command_noise": 101,
+    "sensor": 300
+  },
+  "test_command_seed": 200,
+  "interpretation": "Known-state virtual objects and synthetic sensor; no biological validation",
+  "sha256": {
+    "docs\\dynamic_stability_protocol.md": "2f60c21beff3b680032367e6ba7ea68433b19464c6ea188263f0a54cbb94f995",
+    "src\\effector_validation.py": "92dc00886aedd10e40f338d5673e9635152c2928fd2b31dad510210a9649fa12",
+    "src\\dynamic_control.py": "11aec0802f4f583164b0349aa6134dd51799a1ae7f8c44781e57f3b6e88ae20d",
+    "results\\mouse_stage\\multisession\\scientific_validation\\dynamic_control\\run.json": "92997acdd8667fc19941201e76e7867950740746731945afab73a0da51b42540",
+    "results\\mouse_stage\\multisession\\scientific_validation\\effector_validation\\calibration.npz": "c14706dc031c6e67fe3362119a6e912ec539e588999add6ab331d8e89b0b389c",
+    "results\\mouse_stage\\multisession\\scientific_validation\\effector_validation\\example_cycles.csv.gz": "ac06a7a3e77d5354841fb6b9eb17d60077186390e8ab1c9e16d6d8f59568b7d8",
+    "results\\mouse_stage\\multisession\\scientific_validation\\effector_validation\\free_response.csv": "4f8cbd5cae951717a30da2cab0f8d31b09410b447772c60a3570020ed969fce8",
+    "results\\mouse_stage\\multisession\\scientific_validation\\effector_validation\\identification.csv": "f281790932d7816e1e135a8896c41f51e77b76258559e2576112332b34ec0315",
+    "results\\mouse_stage\\multisession\\scientific_validation\\effector_validation\\paired.csv": "77f721e48afa79dc1b688d73d42227cf5a797751658db16dfb362860cc0f79d9",
+    "results\\mouse_stage\\multisession\\scientific_validation\\effector_validation\\runs.csv": "d58fb3060dc46346bec7112dabab380a5238b40877cac10f5d4f8287bd20dc1f"
+  }
+}

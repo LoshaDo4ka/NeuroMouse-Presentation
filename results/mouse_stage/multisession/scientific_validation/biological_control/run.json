@@ -1,0 +1,91 @@
+{
+  "sessions": 43,
+  "subjects": 40,
+  "cycles": 18078,
+  "sessions_with_units": 26,
+  "max_residual": 4.440892098500626e-16,
+  "mouse_means": {
+    "recorded_error": 0.9596713428712317,
+    "pi_error": 0.5100183229904518,
+    "fixed_error": 0.4734961339535276
+  },
+  "status": "NeuroMouse biological control unverified",
+  "source_sha256": {
+    "https://cdn.elifesciences.org/articles/38346/elife-38346-fig3-data1-v2.xlsx": "748fe27ed85c6c96b9312395f04ea9e04a6626cec9d106cafc5d254ba6cf5a96",
+    "https://cdn.elifesciences.org/articles/38346/elife-38346-fig4-data1-v2.xlsx": "4939db23226e9cf9fb8235e4578eff42c7d13e0c9ece9c771aeb19a5ed8611cf"
+  },
+  "replay_manifest_sha256": "3f825c21e5b674887923a2801d87c99834f3fedb4992c410bfdb6ad98ca69eca",
+  "code_sha256": "f73d929c7d388efaa17834fcbecaccde1f7ac65faac08f38ee19c59e4d063efe",
+  "results_sha256": {
+    "gamma_bins.csv": "ee5a07e997f1cc5b0f2e2d362e988f042b31bcf4ecf3becfce3ddea3f69e616e",
+    "gamma_experiments.csv": "7d72d0231d07d62a6f0c46a422db81d357b7b5b7eaf0cabf91b62f06dfb9a096",
+    "spike_summary.csv": "9a1975959e38cd9a477d07a3f5bf05db75fa82f34a106a80f80dcca208a1cf89",
+    "spike_observations.csv": "c40ca181ee7b5b8c0dd07ec75f5bc211226150cd5fa8a46f931f499f879bfd66",
+    "replay_decomposition.csv": "cd1d2509090d8c70346c339d369f96350e79e6dd580a47b68b03151f317a88d3"
+  },
+  "cache_schemas": {
+    "choice__X,choice__counts,choice__regions,choice__y,feedback__X,feedback__counts,feedback__regions,feedback__y,n_units,session,stimulus__X,stimulus__counts,stimulus__regions,stimulus__y,subject": 178
+  },
+  "nwb_groups": {
+    "mouse_allen_probe729445654.nwb": {
+      "stimulus/presentation": [],
+      "intervals": [],
+      "intervals/trials": [],
+      "acquisition": [
+        "probe_729445654_lfp",
+        "probe_729445654_lfp_data"
+      ],
+      "processing": [
+        "current_source_density"
+      ]
+    },
+    "mouse_allen_probe729445658.nwb": {
+      "stimulus/presentation": [],
+      "intervals": [],
+      "intervals/trials": [],
+      "acquisition": [
+        "probe_729445658_lfp",
+        "probe_729445658_lfp_data"
+      ],
+      "processing": [
+        "current_source_density"
+      ]
+    },
+    "mouse_steinmetz_ses20171031.nwb": {
+      "stimulus/presentation": [
+        "passive_beeps",
+        "passive_click_times",
+        "passive_left_contrast",
+        "passive_right_contrast",
+        "passive_white_noise",
+        "receptive_field_mapping_sparse_noise"
+      ],
+      "intervals": [
+        "spontaneous",
+        "trials"
+      ],
+      "intervals/trials": [
+        "feedback_time",
+        "feedback_type",
+        "go_cue",
+        "id",
+        "included",
+        "rep_num",
+        "response_choice",
+        "response_time",
+        "start_time",
+        "stop_time",
+        "visual_stimulus_left_contrast",
+        "visual_stimulus_right_contrast",
+        "visual_stimulus_time"
+      ],
+      "acquisition": [
+        "lickPiezo",
+        "wheel_position"
+      ],
+      "processing": [
+        "behavior"
+      ]
+    }
+  }
+}

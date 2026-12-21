@@ -1,0 +1,12 @@
+{
+  "joint_success": false,
+  "cache_sha256": "b1b706374db32059734532260d351e1094c5c1e7d550edf60b329e054bb454df",
+  "sha256": {
+    "prefix_state_protocol.md": "29b514d594f84931445e1eff769418131266c1336dd35f778f69d309cbc2773d",
+    "prefix_state.py": "e1185d28032142eaa1d15b3d65bed092d27bfdf14dd43484f02ef09d3ad98a51",
+    "prefix_state_data.py": "aeb500743a5727a76f154b4a75cd69216bd4ed232f3e5521a91d3bfbc668ccfa",
+    "cohort.csv": "ec9fd776ec09c5060c3c923000dd6bb521a21b4289fa9bdd5646360784507211",
+    "sources.csv": "84b6fda54c63b02ac5a6e49e1fb3d9a5a6642501ed7580fbd72f14ab40d5e468",
+    "source_inventory.csv": "8a1049e25f623e39bed618163779fc3beae2e0ec9715bfaffd1a628e7c6893d9"
+  }
+}

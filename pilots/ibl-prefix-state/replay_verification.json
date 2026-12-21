@@ -1,0 +1,21 @@
+{
+  "mice.csv": {
+    "rows": 300,
+    "maximum_absolute_difference": 1.4988010832439613e-15
+  },
+  "paired.csv": {
+    "rows": 26,
+    "maximum_absolute_difference": 3.3306690738754696e-16
+  },
+  "predictions.csv.gz": {
+    "rows": 93787,
+    "maximum_absolute_difference": 1.2212453270876722e-14
+  },
+  "unit_mse.csv.gz": {
+    "rows": 20269,
+    "maximum_absolute_difference": 0.0
+  },
+  "tests": "81 passed in archive branch",
+  "relative_tolerance": 1e-10,
+  "absolute_tolerance": 1e-10
+}

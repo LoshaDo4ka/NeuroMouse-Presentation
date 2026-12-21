@@ -1,0 +1,67 @@
+{
+  "task": "error",
+  "budget": 0.1,
+  "deadline_s": 0.2,
+  "n_trials": 67335,
+  "n_mice": 133,
+  "model_sha256": "3317b78b1e80f6271d702556eded5f00708a9872a3c8641080045cf079897913",
+  "development_sha256": "6525b1fb4c53a6c64354330d7dbe2d3dba9c1e9f297e9831f4a503156c7bbe58",
+  "sklearn_version": "1.9.1",
+  "features": {
+    "behavior": [
+      "choice",
+      "left_contrast",
+      "right_contrast",
+      "response_latency",
+      "choice_x_contrast"
+    ],
+    "behavior_wheel": [
+      "choice",
+      "left_contrast",
+      "right_contrast",
+      "response_latency",
+      "choice_x_contrast",
+      "signed_speed_100ms",
+      "signed_speed_200ms",
+      "absolute_speed_100ms",
+      "absolute_speed_200ms",
+      "speed_x_side_100ms",
+      "speed_x_side_200ms"
+    ],
+    "behavior_wheel_spikes": [
+      "choice",
+      "left_contrast",
+      "right_contrast",
+      "response_latency",
+      "choice_x_contrast",
+      "signed_speed_100ms",
+      "signed_speed_200ms",
+      "absolute_speed_100ms",
+      "absolute_speed_200ms",
+      "speed_x_side_100ms",
+      "speed_x_side_200ms",
+      "cortex_100ms",
+      "cortex_200ms",
+      "hippocampus_100ms",
+      "hippocampus_200ms",
+      "limbic_100ms",
+      "limbic_200ms",
+      "midbrain_100ms",
+      "midbrain_200ms",
+      "striatum_100ms",
+      "striatum_200ms",
+      "thalamus_100ms",
+      "thalamus_200ms"
+    ]
+  },
+  "thresholds": {
+    "behavior": 0.1888629470298954,
+    "behavior_wheel": 0.21817191112413484,
+    "behavior_wheel_spikes": 0.2034468792196065
+  },
+  "text_sha256_lf": {
+    "wheel_feedback.py": "3d1ff169d06a8e5d0e40496bcd7da636090164da267433e39a2fb483351179d9",
+    "wheel_inventory.csv": "4f2cf29292bc7d36b76edc4024d40fea1940d82b78a215d79dde8252e46d7435",
+    "reserved_cohort.csv": "dd8129b0c733d2ce53ebac550a49121c5337c7b31be16c86ab2d3b82fe687199"
+  }
+}

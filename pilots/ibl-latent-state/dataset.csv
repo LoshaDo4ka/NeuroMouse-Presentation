@@ -1,0 +1,9 @@
+mouse,session,all_trials,bad_stimulus,already_closed,eligible,without_wheel_prefix,unlabeled_after_cutoff,used,minus,plus,probes,outside_all_spike_event_ranges,outside_some_spike_event_ranges,suffix_audits,cortex,hippocampus,limbic,midbrain,striatum,thalamus
+SWC_023,38d95489-2e82-412a-8c1a-c5377b5f1555,50,0,0,50,0,35,15,5,10,1,0,0,5,5,43,0,0,0,85
+KS020,572a95d1-39ca-42e1-8424-5c9ffcb2df87,339,0,3,336,0,7,329,100,229,1,0,0,5,134,122,0,0,0,339
+KS075,5dcee0eb-b34d-4652-acc3-d10afc6eae68,828,0,9,819,0,0,819,354,465,1,0,0,5,54,59,0,0,0,160
+SWC_014,614e1937-4b24-4ad3-9055-c8253d089919,195,3,0,192,0,4,188,157,31,1,0,0,5,127,260,0,0,0,417
+NYU-29,754b74d5-7a06-4004-ae0c-72a10b6ed2e6,1028,1,79,948,0,9,939,593,346,1,0,0,5,172,222,0,0,0,530
+ZM_3001,c7248e09-8c0d-40f2-9eb4-700a8973d8c8,780,0,27,753,0,0,753,312,441,1,0,0,5,245,133,0,0,0,475
+KS074,c7bf2d49-4937-4597-b307-9f39cb1c7b16,587,0,25,562,0,0,562,50,512,1,0,0,5,41,51,0,0,0,273
+KS089,d04feec7-d0b7-4f35-af89-0232dd975bf0,402,0,6,396,0,18,378,221,157,1,0,0,5,178,109,0,0,0,162

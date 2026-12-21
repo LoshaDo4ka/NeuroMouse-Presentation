@@ -1,0 +1,21 @@
+{
+  "n_cycles": 600,
+  "setpoint": 7.0,
+  "target_region": 3,
+  "convergence_cycles": 4,
+  "hit_rate_closed": 0.76,
+  "hit_rate_open": 0.0,
+  "overshoot": 1.2821,
+  "steady_state_error_closed": 0.3395,
+  "steady_state_error_open": 2.0431,
+  "error_reduction_pct": 83.38,
+  "actuation_mean_abs": 0.5046,
+  "actuation_saturated_fraction": 0.0,
+  "response_rate": 1.0,
+  "control_latency_p50_ms": 0.4698,
+  "control_latency_p95_ms": 0.6575,
+  "control_latency_max_ms": 1.1373,
+  "steady_state_std_closed": 0.4063,
+  "bounded": true,
+  "actuator_lag_cycles": 1
+}

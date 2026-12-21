@@ -1,0 +1,31 @@
+{
+  "plan": "68a512fed176c4c7fc73a0453c2f1c77af986ddfbcfb087b5e09e6ee8fb85054",
+  "source": "58b7384a472c775d87a703e6d727a04368c417fae6cb0fae50ee8b92ee30feb1",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "regions": [
+    "cortex",
+    "hippocampus",
+    "limbic",
+    "midbrain",
+    "striatum",
+    "thalamus"
+  ],
+  "warmup": 50,
+  "input_sha256": "5d70521eb073ee1a13334acdaa22f5dbfcb185075e6f24e20f13afd83b8770b0",
+  "shared_animals": [
+    "Cori",
+    "Forssmann",
+    "Hench",
+    "Lederberg",
+    "Moniz",
+    "Radnitz",
+    "Tatum"
+  ],
+  "frozen_lda": "dbf0f455f1d12fcca268befaa488ad6af1ea5029318e4d4a910e32f03ec81ed2",
+  "offline_weight": 1.0,
+  "offline_control_weight": 1.0
+}

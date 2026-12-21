@@ -1,0 +1,52 @@
+{
+  "result": {
+    "early_with_margin": true,
+    "early_strict": false,
+    "final_superior": false,
+    "joint_superior": false,
+    "controls_sha256": "7f330b83efe692ac90de1187f4bd40d73a15495c7045cd65d44cef7ebf96fb4b",
+    "memory_minus_static_mse": -0.022309069063382078,
+    "interval": [
+      -0.035524836605106455,
+      -0.012753656829133249
+    ],
+    "both_improved": 19
+  },
+  "audit_sha256": "412df260f93d8d6989f59847e9983a9e9fe046f66abded7089466e040351cbb5",
+  "python": "3.12.15",
+  "numpy": "2.5.4",
+  "pandas": "3.1.0",
+  "sklearn": "1.9.1",
+  "sha256": {
+    "comparison.png": "640a91dc17c1f5a1cf8c84299936314a7cd120bce5a74828b1d398ad57b622c1",
+    "decisions.csv": "17b26f5bae9e74fb1b6a7f96bc0b934a9bb26b89544ebccf40b0446d73b2ee42",
+    "groups.csv": "25cdd8d4d0586c1a719569f849e2e4051a8c8245af7ad497b7aea2f27c93abd2",
+    "history.json": "7a9d14e9131e8acb5b88ffcfc05e9ad5a4bc98194f30a429ab04da644dfa1659",
+    "history_100.csv.gz": "528397eb67133d0bc2aee0cc2d0da34ed0cfa6f9513525e7aa04fb1f98e3a6ef",
+    "history_1000.csv.gz": "c60f1f7490c751cd73bfbc620635217845a7a6683c3fc815e16accf31f325285",
+    "history_200.csv.gz": "43364a15d706eacb8ed59c31e1d450e87df3a1b36b16fbfaa9c8bccae48ad76a",
+    "history_300.csv.gz": "107dbc90ff8d0a2fb0f610921f1e9697b87bbb464cf9b51f9ae21233bf53c133",
+    "history_500.csv.gz": "0f130fb5c9b10c7251fca5d9eaaad2565e5f5774b6cbd91ac19b07b8fe2d6877",
+    "history_coefficients.csv": "70ccd89e8798b97c6a44d2432b4fcf9a616e537cf37c4f457c653f475c9c2867",
+    "history_mice.csv": "7e48bd19447d0b70e9c716d6eb40601d3245840b4c726a18da6bcbbbd0211927",
+    "history_summary.csv": "d348c629baceeb4c26f12905e67244cf7b8bc67d0af90cd7624ad99754b10802",
+    "joint.json": "e6469d9366dfe3068c63a655e5ee379febb3b936723d238ae63e786c2b38e56a",
+    "joint_development.csv.gz": "374e60ccf69d76400119b54d4137b709d063ace2a6e1e2d3b7de4522c61b6e51",
+    "joint_mice.csv": "0c24f31b1f7f84251e0f013a88d64032c825b00fb9545c175cb9670ef0cc9975",
+    "joint_predictions.csv.gz": "2620603fdc020426e1744091abc8a9152c17704a481f6a2ee9d375bba56665c4",
+    "joint_summary.csv": "49639d642e791d53b111e7ae29a322d61f0b9a32d2a53523abe566ae9714df94",
+    "offline.csv.gz": "4e54d0683bdb3e84ef47ea1ec1c06103f58c9cb0d3260843339a3c67be87f9ab",
+    "shifted_labels.csv": "d0fd6f11f49dd3a2ff4c7852ba2ec080e5accba8c1bf449f82df6ae0435e0d59",
+    "stimulus.json": "a8f52757bef9d5888aa3ec0ca40e3e2983c5777cadba4ea25373cf1e0f1e43af",
+    "stimulus_100.csv.gz": "c2b30b99d9d71d955a9d5be161a62f3f134eeb9ff3b3d9c84e6fa81ec32480fe",
+    "stimulus_1000.csv.gz": "ca2541b2e835c497f760c55b9a4be0bc1fb4594255280969d992b232083ae4f6",
+    "stimulus_200.csv.gz": "6bf7f5135de604ab8d5dc555642ecdc4261f2a6cd503c8d507fd406256d46f8d",
+    "stimulus_300.csv.gz": "d7ad70ec68e0631d359e8f0fe7b98a94dd928b255e775caab80b147a6bf39630",
+    "stimulus_500.csv.gz": "9eab82b263c79f4ec821d59960492d7e6b3a7349aca712743c488b0ad11e92f5",
+    "stimulus_mice.csv": "86cbbf6b7fcbcf43c7a1b1027f4ca279a6e04809475fde915a2a23c539493e2d",
+    "stimulus_summary.csv": "c17ecaed6e68c656422b408fd155c95747694f1b81d0553e6cf356cbf1caecbe",
+    "temporal_controls.csv": "3b59a0283ab261716733334b93423209ad44c4ffcaab8e1dc2c12f7823ff132d",
+    "versus_lda.csv": "ffabcc6a42703094180acf88e2294bdb9ee0a72a70989d0d05944bc28fc587c3",
+    "weights.csv": "05aaf8eb1dd40ab684f864038c32b5062eab1ca0092a7399e88897692c98b136"
+  }
+}

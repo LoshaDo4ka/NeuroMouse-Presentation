@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-15T20:22:11.329047+00:00",
+  "protocol_amendment_sha256": "ac5f54fbe46a02184fd0b3905a6391891c42a9ed4f6fe8111d3e0dee6445d7aa",
+  "original_analysis_sha256": "9e1455141901d5ef0f889c3998fff698fce52932b2a4840b4e0e3edac6d44647",
+  "current_analysis_sha256": "272c72454d8cacf114c422d23daa988a85cf6067a9e3ec67e6879743560effe7",
+  "calibration_sha256": "71bce24dfe41cba1f9c8d8688aef2d5c966265bdd80534e15104fb29b73cf9f9",
+  "recalibration_script_sha256": "d989eb5a8d4d69ccb9e28cb2b09d97190461a5157675afe78988eb88d19a7f3f",
+  "new_test_predictions_opened": false,
+  "new_test_metrics_opened": false,
+  "change": "Same train-centered zero by coverage-mask controls added to B/Add/Ctx; six neural inputs unchanged"
+}

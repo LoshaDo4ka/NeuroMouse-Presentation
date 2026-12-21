@@ -1,0 +1,35 @@
+{
+  "stimulus": {
+    "n_sessions": 172,
+    "n_subjects": 143,
+    "n_trials": 78252,
+    "n_features": 60,
+    "n_regions": 6,
+    "class_balance": [
+      40363,
+      37889
+    ]
+  },
+  "choice": {
+    "n_sessions": 172,
+    "n_subjects": 143,
+    "n_trials": 87137,
+    "n_features": 60,
+    "n_regions": 6,
+    "class_balance": [
+      42306,
+      44831
+    ]
+  },
+  "feedback": {
+    "n_sessions": 172,
+    "n_subjects": 143,
+    "n_trials": 91093,
+    "n_features": 60,
+    "n_regions": 6,
+    "class_balance": [
+      18481,
+      72612
+    ]
+  }
+}

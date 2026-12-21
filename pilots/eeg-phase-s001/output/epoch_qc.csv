@@ -1,0 +1,31 @@
+zero_based_epoch,start_seconds,end_seconds,status,channels_and_reason
+0,0.0,2.0,edge guard,
+1,2.0,4.0,clean,
+2,4.0,6.0,clean,
+3,6.0,8.0,clean,
+4,8.0,10.0,artifact,"Fp1,Fpz,Fp2,AF7,AF3,AF8"
+5,10.0,12.0,near artifact,
+6,12.0,14.0,clean,
+7,14.0,16.0,clean,
+8,16.0,18.0,clean,
+9,18.0,20.0,clean,
+10,20.0,22.0,clean,
+11,22.0,24.0,near artifact,
+12,24.0,26.0,artifact,"Fp1,Fpz,Fp2,AF7,AF3,AF8"
+13,26.0,28.0,clean,
+14,28.0,30.0,clean,
+15,30.0,32.0,artifact,"AF7,AF3"
+16,32.0,34.0,clean,
+17,34.0,36.0,clean,
+18,36.0,38.0,artifact,"Fp1,AF7,AF3,F7"
+19,38.0,40.0,near artifact,
+20,40.0,42.0,artifact,"Fp1,Fpz,Fp2,AF7,AF3,AF8"
+21,42.0,44.0,clean,
+22,44.0,46.0,clean,
+23,46.0,48.0,artifact,"AF7,AF3,F7"
+24,48.0,50.0,near artifact,
+25,50.0,52.0,clean,
+26,52.0,54.0,clean,
+27,54.0,56.0,clean,
+28,56.0,58.0,clean,
+29,58.0,60.0,edge guard,

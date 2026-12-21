@@ -1,0 +1,17 @@
+{
+  "model": "behavior_wheel_spikes",
+  "calibration_trials": 100,
+  "min_correct": 30,
+  "budget": 0.1,
+  "source_manifest": "3871b908dc5613444f7daec1f16b08ea81477dbcfd1f393ff84d99a228c37f32",
+  "protocol_sha256": "5cabb76481e7c650a8b9e332a679d472b2a4d48a62c1a4793528c4b1f1a83482",
+  "script_sha256": "6a5d8056fbb93aeb0095991ee0da1b22dc30921612f7fa663262f709c5ea7495",
+  "threshold_code_sha256": "3d1ff169d06a8e5d0e40496bcd7da636090164da267433e39a2fb483351179d9",
+  "sha256": {
+    "paired.csv": "23fb3cad41cf1290c83d11c4b3cea31a873cd05e84e2899eafddde5eb36dd592",
+    "per_mouse.csv": "84e0023071e985fe287d549dcdc1258f69765917851bfc13054044759c429b5a",
+    "predictions.csv.gz": "2c7341db2bc6775cd361ad1d466ee6b258d55c272262b72dad64d1d62d3cda53",
+    "sessions.csv": "3e3b6aa346444d3c4c48dc7648196caed7e6b74b0e8858fc685c67381a91b9b2",
+    "summary.csv": "5da0997530d4fa80e948d55a5af10351d5b813b4156520abde25b5a98b64d5c3"
+  }
+}

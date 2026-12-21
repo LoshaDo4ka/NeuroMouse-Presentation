@@ -1,0 +1,1355 @@
+{
+  "created_utc": "2026-11-18T07:31:50.296146+00:00",
+  "sha256": {
+    "docs/feedback_windows.md": "0fd9f68be93fdafdfaa4e9916df076295e98d2e5e86efbd7d3a84ac8dfac24cc",
+    "src/feedback_windows.py": "3ea728da867705c4ea0046f3a0346976ae43f73a4de583302513ca22a9fa787b",
+    "src/ibl_decoder.py": "911adb67e6c43e0881470210307e2c7be66a5954628e6543980788fc0425484c",
+    "src/scientific_validation.py": "5b7c0fae93f30feb1cb4b982af16a03d03b54c892357db9106eab4b8a56387b9",
+    "src/independent_holdout.py": "8cf304b10d697567feeaf194eec5690c49e6a046a0f37cfd7fcc1a394c2648ad",
+    "src/mouse_multisession_decoder.py": "44894b52a9632c3b4b8c42742c9d39f699b9bde51fabcb99d6621eabaf2e85fe"
+  },
+  "cohort_sha256": "1ee519f2dd028b255dad6a17a110bc27e2bb08c181d8165d07f28ec07be4fb05",
+  "development_manifest_sha256": "9ca8682418c3da87d651e3ff53d14e06e6431be99110a897981cc6da4b76713f",
+  "regions": [
+    "cortex",
+    "hippocampus",
+    "limbic",
+    "midbrain",
+    "striatum",
+    "thalamus"
+  ],
+  "bin_seconds": 0.1,
+  "models_sha256": "d2c6379ed210ec14a99322305f2d864136052afbc7daeae54c8e9d956f8b0054",
+  "training": [
+    {
+      "session": "ibl-CSHL047-2020-01-21-001",
+      "subject": "CSHL047",
+      "total": 700,
+      "included": 560,
+      "positive": 530,
+      "trial_key": "data/churchlandlab/Subjects/CSHL047/2020-01-21/001/alf/#2025-03-03#/_ibl_trials.table.dfe0df41-e1b3-48dd-83ca-9f3223ee5e88.pqt",
+      "trial_sha256": "9c06189cd28c37fe5483f5c7abcf98b6f0a75cf97e2701bfbfc20009cdecb4da",
+      "cache_sha256": "0d4da8a4667be9c9434cd886c97ba6ec988db129b50409cf2be7d7a10d701d3a"
+    },
+    {
+      "session": "ibl-CSHL049-2020-01-09-001",
+      "subject": "CSHL049",
+      "total": 642,
+      "included": 470,
+      "positive": 429,
+      "trial_key": "data/churchlandlab/Subjects/CSHL049/2020-01-09/001/alf/#2025-03-03#/_ibl_trials.table.26f9766d-d7f7-4a16-b3bc-ac5f222f3386.pqt",
+      "trial_sha256": "428c81143240a894a9074ed909f9479047f6a55f9df0896162b133aa2f88eac2",
+      "cache_sha256": "2a73c6161650a8923b0d2d2a2a8fae33e6f71ff385a90ad6d857ea49c145bce3"
+    },
+    {
+      "session": "ibl-CSHL051-2020-02-05-001",
+      "subject": "CSHL051",
+      "total": 510,
+      "included": 431,
+      "positive": 354,
+      "trial_key": "data/churchlandlab/Subjects/CSHL051/2020-02-05/001/alf/#2025-03-03#/_ibl_trials.table.c0dd5d90-7685-4306-959b-f50d7d11c321.pqt",
+      "trial_sha256": "ba7dcbd38345376970fa32801fbe4c646c633d746613252639b2aa4353710b41",
+      "cache_sha256": "073a37fcc48dc67316bcb6fe42d974149050217d59b7abc4de2f8dff073016a4"
+    },
+    {
+      "session": "ibl-CSHL052-2020-02-18-002",
+      "subject": "CSHL052",
+      "total": 770,
+      "included": 531,
+      "positive": 465,
+      "trial_key": "data/churchlandlab/Subjects/CSHL052/2020-02-18/002/alf/#2025-03-03#/_ibl_trials.table.a87964bb-0d30-4365-b6d7-22b45eb32b3e.pqt",
+      "trial_sha256": "cbbd973877e8808cbd72755667ffc70a4bbc662119247d4c4442fd37f92e9408",
+      "cache_sha256": "a1e1acb0eec54caa3e542ff5864d13e49e9ee8f35c7695c179af534438a6ef33"
+    },
+    {
+      "session": "ibl-CSHL053-2020-01-29-001",
+      "subject": "CSHL053",
+      "total": 907,
+      "included": 692,
+      "positive": 635,
+      "trial_key": "data/churchlandlab/Subjects/CSHL053/2020-01-29/001/alf/#2025-03-03#/_ibl_trials.table.63e0d1ab-018d-4a2e-aef1-4fa081829cbb.pqt",
+      "trial_sha256": "e0563390e87cd0e5fb5235ae90c1b4d234ce005066a7236a968eaa0f31bfb20c",
+      "cache_sha256": "ec67383eda0b5a338ff6afa0e03482a9fd5b9fc41f7ce679d0b6a50d20c7a9cc"
+    },
+    {
+      "session": "ibl-CSHL054-2020-02-11-001",
+      "subject": "CSHL054",
+      "total": 855,
+      "included": 714,
+      "positive": 558,
+      "trial_key": "data/churchlandlab/Subjects/CSHL054/2020-02-11/001/alf/#2025-03-03#/_ibl_trials.table.c834f534-8736-444f-9097-fb99524e7ef5.pqt",
+      "trial_sha256": "8a3e3e020c03c6ba7c694593f2d3e9d6c8d0d74a784966513a2aadcca18df945",
+      "cache_sha256": "e8ab8f354d5a5e90d49a9c2b8af1bc51d96ed8125c79ec804642d9bdffce6096"
+    },
+    {
+      "session": "ibl-CSHL055-2020-02-17-001",
+      "subject": "CSHL055",
+      "total": 771,
+      "included": 567,
+      "positive": 432,
+      "trial_key": "data/churchlandlab/Subjects/CSHL055/2020-02-17/001/alf/#2025-03-03#/_ibl_trials.table.484e9de7-dbe2-4708-bde1-4181a0e8e559.pqt",
+      "trial_sha256": "a0d102c07fae27c1201b40397fb18577f6f24d27c61eeb9c67aa51e5df8e3a4f",
+      "cache_sha256": "9b097cf9d81ff33f3a58233a92e931d8e83d3571e01a8e8b3cb9f27af33949a3"
+    },
+    {
+      "session": "ibl-CSHL058-2020-07-08-001",
+      "subject": "CSHL058",
+      "total": 649,
+      "included": 544,
+      "positive": 459,
+      "trial_key": "data/churchlandlab/Subjects/CSHL058/2020-07-08/001/alf/#2025-03-03#/_ibl_trials.table.c889fbba-11c5-4cf1-9724-da50f6c555af.pqt",
+      "trial_sha256": "8ad1be98a629ff2af1ac53cd823c9ff3d13746b408ba05023d9d5fb48b6ac7db",
+      "cache_sha256": "345d3f245240a1f96db0474e342a3e41c291e9696c7a7af36f542b5c7e244db0"
+    },
+    {
+      "session": "ibl-CSHL059-2020-03-07-002",
+      "subject": "CSHL059",
+      "total": 449,
+      "included": 375,
+      "positive": 352,
+      "trial_key": "data/churchlandlab/Subjects/CSHL059/2020-03-07/002/alf/#2025-03-03#/_ibl_trials.table.b3a1449a-da0d-497c-8672-3bf76e3c27dd.pqt",
+      "trial_sha256": "c929ac01cd820b3560c67ed197af42c76c330a9b7c8dca67f59519057b4931c8",
+      "cache_sha256": "58e4e6c9747fcac9cdff0a8d7a66a0e0f495eea91a1b726c0fe64c42eb1a532d"
+    },
+    {
+      "session": "ibl-CSHL060-2020-03-14-003",
+      "subject": "CSHL060",
+      "total": 629,
+      "included": 489,
+      "positive": 409,
+      "trial_key": "data/churchlandlab/Subjects/CSHL060/2020-03-14/003/alf/#2025-03-03#/_ibl_trials.table.05cd546c-48e1-43e3-9e6e-468b29951a97.pqt",
+      "trial_sha256": "d2d760a0eb1552ff1c309dbf5c1eb186f8b87e13c6023266d5618b806ab9b06f",
+      "cache_sha256": "322ed85f69259dbd51f032a1fc64580e589680eb5a0cdddaa711dab8ff4a685b"
+    },
+    {
+      "session": "ibl-CSH_ZAD_001-2020-01-16-001",
+      "subject": "CSH_ZAD_001",
+      "total": 854,
+      "included": 679,
+      "positive": 629,
+      "trial_key": "data/zadorlab/Subjects/CSH_ZAD_001/2020-01-16/001/alf/#2024-07-15#/_ibl_trials.table.4cb4730d-f44a-4e1d-804c-72588ce1fc54.pqt",
+      "trial_sha256": "aec3ff9c7fa73eb3487fb4ae60c44de2e5ad021badb0d70cdbc60854b123327f",
+      "cache_sha256": "0fdd4869b160c87d8daebedaf984c97f0df384e95f75887618ceb9d9c7cb51fb"
+    },
+    {
+      "session": "ibl-CSH_ZAD_011-2020-03-21-001",
+      "subject": "CSH_ZAD_011",
+      "total": 591,
+      "included": 508,
+      "positive": 470,
+      "trial_key": "data/zadorlab/Subjects/CSH_ZAD_011/2020-03-21/001/alf/#2024-07-15#/_ibl_trials.table.f4c1ed9b-8a1d-432f-bbcd-90bf55cba637.pqt",
+      "trial_sha256": "01d46fae063588ccbb221ca45570948af2acd1346401790582d47b45b59cbe2e",
+      "cache_sha256": "f2c30b9ecc2bbe8beacc6dae4564f5303fde3b6fb4c66a0597f87044bb335211"
+    },
+    {
+      "session": "ibl-CSH_ZAD_019-2020-08-19-001",
+      "subject": "CSH_ZAD_019",
+      "total": 891,
+      "included": 576,
+      "positive": 530,
+      "trial_key": "data/zadorlab/Subjects/CSH_ZAD_019/2020-08-19/001/alf/#2025-03-03#/_ibl_trials.table.626a70e7-a65b-4eae-8fba-93e58803073e.pqt",
+      "trial_sha256": "1fdb04e9516704e5be9f0b7d4111dffd40eb2a0ba70604e3e317d226c9e5b821",
+      "cache_sha256": "ee1c7b0c672a07ab3b007140c252f1e221230fb71c8f110e709cc4126e1e16c2"
+    },
+    {
+      "session": "ibl-CSH_ZAD_022-2020-05-27-001",
+      "subject": "CSH_ZAD_022",
+      "total": 1074,
+      "included": 755,
+      "positive": 632,
+      "trial_key": "data/zadorlab/Subjects/CSH_ZAD_022/2020-05-27/001/alf/#2025-03-03#/_ibl_trials.table.a1eefd67-989f-4e1f-8be7-743696312f6a.pqt",
+      "trial_sha256": "719147d94ee4a89e1356086310d72a692c47734f8be75a3015d09ff629f3f273",
+      "cache_sha256": "8edc7126e5dd6f08bbdada63ee22db4db6fd85366b3fe790e5b56eff34e7aaba"
+    },
+    {
+      "session": "ibl-CSH_ZAD_024-2020-06-08-001",
+      "subject": "CSH_ZAD_024",
+      "total": 751,
+      "included": 649,
+      "positive": 595,
+      "trial_key": "data/zadorlab/Subjects/CSH_ZAD_024/2020-06-08/001/alf/#2025-03-03#/_ibl_trials.table.d9abca3a-1c3b-4193-b6f1-9976b05d813e.pqt",
+      "trial_sha256": "7b28bcf0097342abe8df790420555027086b48ccb9097859f234cf42a843d9e9",
+      "cache_sha256": "d640d86e6ac57083c2fe00370b65b456004107a3ae799bfced481af90719cd10"
+    },
+    {
+      "session": "ibl-CSH_ZAD_025-2020-07-31-001",
+      "subject": "CSH_ZAD_025",
+      "total": 804,
+      "included": 702,
+      "positive": 596,
+      "trial_key": "data/zadorlab/Subjects/CSH_ZAD_025/2020-07-31/001/alf/#2025-03-03#/_ibl_trials.table.a5bcd512-28df-42af-aa32-349ed607b7fa.pqt",
+      "trial_sha256": "240d43d61229ae313808cabef25f06f64940c542a50939bb6a8012fc2a0aaa60",
+      "cache_sha256": "08eb8ceb078c5518d5957b34fcd9da3d007459ac2335cc3413371f545e5039d5"
+    },
+    {
+      "session": "ibl-CSH_ZAD_026-2020-09-04-001",
+      "subject": "CSH_ZAD_026",
+      "total": 894,
+      "included": 781,
+      "positive": 710,
+      "trial_key": "data/zadorlab/Subjects/CSH_ZAD_026/2020-09-04/001/alf/#2024-07-15#/_ibl_trials.table.556ec30c-d994-454f-9258-2fabeb7cabbc.pqt",
+      "trial_sha256": "5232d1630bef1e37aa1fc6b1a694723ff4d2e42992a71bea8d8983203866936b",
+      "cache_sha256": "30377935b69fa384f47263a50b2d9938e40a395cd32d2dcbf470bdce12d59363"
+    },
+    {
+      "session": "ibl-CSH_ZAD_029-2020-09-19-001",
+      "subject": "CSH_ZAD_029",
+      "total": 1213,
+      "included": 1074,
+      "positive": 993,
+      "trial_key": "data/zadorlab/Subjects/CSH_ZAD_029/2020-09-19/001/alf/#2024-02-20#/_ibl_trials.table.593c3356-fdda-489b-ac19-895960fb1da7.pqt",
+      "trial_sha256": "5ae09b1e8a93e44318a44fc4543f345301b8ace8545a6a8016ed360de062c4df",
+      "cache_sha256": "1f3bfcecf18934168c7741b03bf5bf1c5bf8efa436037dd02c3c40915e8f5c55"
+    },
+    {
+      "session": "ibl-DY_008-2020-03-03-001",
+      "subject": "DY_008",
+      "total": 471,
+      "included": 391,
+      "positive": 340,
+      "trial_key": "data/danlab/Subjects/DY_008/2020-03-03/001/alf/#2025-03-03#/_ibl_trials.table.1c16774c-267b-4e4b-8c37-6dc12bce4a48.pqt",
+      "trial_sha256": "3b3f30af91d012093ea85831623ac91ed10c316328088b24700d448e10cecb01",
+      "cache_sha256": "579500e4337179525d2cd7d9fb90cae3c169f05e82a5e0f41e5a66a5717b2a4d"
+    },
+    {
+      "session": "ibl-DY_009-2020-02-27-001",
+      "subject": "DY_009",
+      "total": 402,
+      "included": 345,
+      "positive": 304,
+      "trial_key": "data/danlab/Subjects/DY_009/2020-02-27/001/alf/#2025-03-03#/_ibl_trials.table.e0633707-0ec9-4cec-ae07-0288fa704b6a.pqt",
+      "trial_sha256": "897d21694eee4ccb5a039de6223ba53d58436d0a7687def600a23a6f39db0206",
+      "cache_sha256": "6356cab3bf99fd99a6c335ee0f87f6040fbd54692099c0664344423257bd6288"
+    },
+    {
+      "session": "ibl-DY_010-2020-01-24-001",
+      "subject": "DY_010",
+      "total": 415,
+      "included": 360,
+      "positive": 257,
+      "trial_key": "data/danlab/Subjects/DY_010/2020-01-24/001/alf/#2025-03-03#/_ibl_trials.table.875530df-57a1-4d6a-b2cf-6664067e4025.pqt",
+      "trial_sha256": "5225ce0307f72a14ba437831e58be20108a615f334c4e1961e4ef49e4b2f5b1a",
+      "cache_sha256": "bdf80d01e7411632643e642337af082fe06c73dbbc8554dc42526e50aa5994f3"
+    },
+    {
+      "session": "ibl-DY_011-2020-02-08-001",
+      "subject": "DY_011",
+      "total": 402,
+      "included": 356,
+      "positive": 282,
+      "trial_key": "data/danlab/Subjects/DY_011/2020-02-08/001/alf/#2025-03-03#/_ibl_trials.table.085bfb35-2634-4142-b692-47aa3abbae78.pqt",
+      "trial_sha256": "1b18dd8a9fa6d1120c8a3422ebca7646fc6314430913dd693011ee4fdb21c409",
+      "cache_sha256": "2649db4440ad8443c3c4498274fd434682a0efcce7fcc46a9195a9a0ccdcbad8"
+    },
+    {
+      "session": "ibl-DY_013-2020-03-07-001",
+      "subject": "DY_013",
+      "total": 401,
+      "included": 338,
+      "positive": 292,
+      "trial_key": "data/danlab/Subjects/DY_013/2020-03-07/001/alf/#2025-03-03#/_ibl_trials.table.01f2e49d-48a6-4f6f-833c-73f08871b2ef.pqt",
+      "trial_sha256": "8b72f45a07c98b6df6b6d6e841d47c729a6527358d93d615a1cd3c3cb9a83455",
+      "cache_sha256": "3862fa7c0ea9f466b774bec8e478775181c11b5ba95f5c31083d18a3e35db147"
+    },
+    {
+      "session": "ibl-DY_014-2020-07-13-001",
+      "subject": "DY_014",
+      "total": 403,
+      "included": 344,
+      "positive": 269,
+      "trial_key": "data/danlab/Subjects/DY_014/2020-07-13/001/alf/#2025-03-03#/_ibl_trials.table.f67aec0d-e447-42bf-a2dc-f7505cf48ac6.pqt",
+      "trial_sha256": "b1fc5c402d93ab5e7800ca5385a9cb1e13256f820fa1cf6543a90a9a9ececb2f",
+      "cache_sha256": "5031663e44fb6a7bbf925648b3764711a47c4bdaec02940e0ca2a2dcc9e7347e"
+    },
+    {
+      "session": "ibl-DY_016-2020-09-14-001",
+      "subject": "DY_016",
+      "total": 519,
+      "included": 431,
+      "positive": 324,
+      "trial_key": "data/danlab/Subjects/DY_016/2020-09-14/001/alf/#2025-03-03#/_ibl_trials.table.cd14f4ba-9f92-41a6-a6d2-732b58d289bc.pqt",
+      "trial_sha256": "d1389618fb44b832c296caed5b81e0e3be4e2a5f058173f52c926f6230a49812",
+      "cache_sha256": "3938275c62423b61466ac66ed5fc3e68abd1bf8080c58f8f337543a5cf1dfef4"
+    },
+    {
+      "session": "ibl-DY_018-2020-10-20-001",
+      "subject": "DY_018",
+      "total": 508,
+      "included": 423,
+      "positive": 310,
+      "trial_key": "data/danlab/Subjects/DY_018/2020-10-20/001/alf/#2025-03-03#/_ibl_trials.table.b19a4f46-588c-4d39-98b6-14e6e4e30a6d.pqt",
+      "trial_sha256": "c4c3e120090fda42372d59d2b378f10e0d56ab1f4ff09e6332d3e4c96aacccd9",
+      "cache_sha256": "e2e8db486b0acea5fb7553d230851b8d724a8fe03c32c481d4126f1fa391566d"
+    },
+    {
+      "session": "ibl-DY_020-2020-09-30-001",
+      "subject": "DY_020",
+      "total": 402,
+      "included": 358,
+      "positive": 302,
+      "trial_key": "data/danlab/Subjects/DY_020/2020-09-30/001/alf/#2025-03-03#/_ibl_trials.table.3c2507ee-b046-4e90-8bcd-93471bb80628.pqt",
+      "trial_sha256": "90aca1d224e0b047993710e46e349393cceaa2202723033f798904431f345c11",
+      "cache_sha256": "d61a6009e0921ba3149d451269d4c27fc949503c650f97d4c9bf3abc8fc575ec"
+    },
+    {
+      "session": "ibl-KS014-2019-12-07-001",
+      "subject": "KS014",
+      "total": 657,
+      "included": 577,
+      "positive": 502,
+      "trial_key": "data/cortexlab/Subjects/KS014/2019-12-07/001/alf/#2025-03-03#/_ibl_trials.table.d31aad43-7384-444a-9876-c559937fa551.pqt",
+      "trial_sha256": "52058951adadc2706d2f19c1f4508e4ee08c3aea1b4c2ed6a88feb6b0c63923b",
+      "cache_sha256": "5185be891d236e4c7e9e25a95ba9d02c1b21a5b34764a6304f124ecffcc99e36"
+    },
+    {
+      "session": "ibl-KS016-2019-12-05-001",
+      "subject": "KS016",
+      "total": 445,
+      "included": 380,
+      "positive": 339,
+      "trial_key": "data/cortexlab/Subjects/KS016/2019-12-05/001/alf/#2024-07-15#/_ibl_trials.table.0e1253fe-87cf-45da-820d-611ce9f21ac4.pqt",
+      "trial_sha256": "c488b97351a3c1c844561d956a855cf23de6577ae0be77a859f77cd07a40fc41",
+      "cache_sha256": "d9f50c204a5f3b5eece470e33f1576c8417198332c4c4b2ba214f5c37f325b4c"
+    },
+    {
+      "session": "ibl-KS022-2019-12-09-001",
+      "subject": "KS022",
+      "total": 826,
+      "included": 681,
+      "positive": 599,
+      "trial_key": "data/cortexlab/Subjects/KS022/2019-12-09/001/alf/#2024-07-15#/_ibl_trials.table.27cc79d8-9681-4082-9624-c5420fecd4e6.pqt",
+      "trial_sha256": "4d99c4132ccf6747316d948b9287b5084616f7f174f1d15098573a39fadde8a0",
+      "cache_sha256": "38731826ca2615f3cbb3e0d8e5cb59f89d28b8b28978d6b70baa3fb09fe588da"
+    },
+    {
+      "session": "ibl-KS023-2019-12-10-001",
+      "subject": "KS023",
+      "total": 641,
+      "included": 560,
+      "positive": 510,
+      "trial_key": "data/cortexlab/Subjects/KS023/2019-12-10/001/alf/#2025-03-03#/_ibl_trials.table.f73aa802-35bb-48ec-b018-19335ec554a1.pqt",
+      "trial_sha256": "090d482ac67daa9c5f3b2a60c578155434cf729a12b9e85d7863a4c90499d959",
+      "cache_sha256": "137ac2c3a9d08500685d9597b696c863bf0c770b13e500d0c7d0abc19b1450a2"
+    },
+    {
+      "session": "ibl-KS042-2020-11-23-001",
+      "subject": "KS042",
+      "total": 457,
+      "included": 372,
+      "positive": 250,
+      "trial_key": "data/cortexlab/Subjects/KS042/2020-11-23/001/alf/#2025-03-03#/_ibl_trials.table.560c32d8-5aac-4ed0-b0bc-5728664b74eb.pqt",
+      "trial_sha256": "19193f8bb8b7d0d87cbd0e164871c7f68fab9b514af5a6d6725e4d5ce9dc1e8a",
+      "cache_sha256": "ad8bd05d12c3eb0f8e34dfbec9aca3a6a696ae978be7415c3795e7138c7b1f24"
+    },
+    {
+      "session": "ibl-KS043-2020-12-07-001",
+      "subject": "KS043",
+      "total": 581,
+      "included": 502,
+      "positive": 454,
+      "trial_key": "data/cortexlab/Subjects/KS043/2020-12-07/001/alf/#2025-03-03#/_ibl_trials.table.1d7db297-9d63-4140-a59a-4469640a442a.pqt",
+      "trial_sha256": "491b4482c223a49737fa1e7407a5ebcc813df7ce9dff021ed45a158dd0a8bea7",
+      "cache_sha256": "b0ed52ac5c8dd154052ae3a456ecca0a0e315261a5503db322eb46b8e727ecaa"
+    },
+    {
+      "session": "ibl-KS044-2020-12-09-001",
+      "subject": "KS044",
+      "total": 471,
+      "included": 413,
+      "positive": 330,
+      "trial_key": "data/cortexlab/Subjects/KS044/2020-12-09/001/alf/#2024-07-15#/_ibl_trials.table.8ef77281-dc1e-4afc-9c06-ff3671c97eeb.pqt",
+      "trial_sha256": "21bc2f6eebc35fc0d8a6e73c25c49220db00b9b58c7b30a1b6f4254f6e09e615",
+      "cache_sha256": "d40d5e87ff1d58d473dec68fbef1be62861a696c395c75e894e0fdf5742170d3"
+    },
+    {
+      "session": "ibl-KS045-2020-12-06-002",
+      "subject": "KS045",
+      "total": 404,
+      "included": 342,
+      "positive": 271,
+      "trial_key": "data/cortexlab/Subjects/KS045/2020-12-06/002/alf/#2024-07-15#/_ibl_trials.table.dba05dc2-254b-427a-8574-7066f13c9a98.pqt",
+      "trial_sha256": "2fc970b6a5fe1f3d2ef47bd188f07744427cabf42bf4fe0d7e3b7b293914d492",
+      "cache_sha256": "66b0f839ded9af83ab1637177cd50dfaf2fa5a4b16c3746cd7bcb73a59879a74"
+    },
+    {
+      "session": "ibl-KS046-2020-12-02-001",
+      "subject": "KS046",
+      "total": 841,
+      "included": 662,
+      "positive": 526,
+      "trial_key": "data/cortexlab/Subjects/KS046/2020-12-02/001/alf/#2024-07-15#/_ibl_trials.table.a40126c1-34c8-4f42-a8e5-9bf1a28303cc.pqt",
+      "trial_sha256": "3f65da66285825a16662189fc76379628bb7bca0ac951bce42f8176a1b9fc5bc",
+      "cache_sha256": "05a4478034be9c8916db6499338d381dff96db9df30c25fc20a1105e0ba1388d"
+    },
+    {
+      "session": "ibl-KS051-2021-05-12-001",
+      "subject": "KS051",
+      "total": 415,
+      "included": 370,
+      "positive": 291,
+      "trial_key": "data/cortexlab/Subjects/KS051/2021-05-12/001/alf/#2024-07-15#/_ibl_trials.table.05380614-c940-4537-8de8-48b6d1967427.pqt",
+      "trial_sha256": "af56003f8d0013d6a645227be4d8bae48f087044a586693adf3e649682d87abe",
+      "cache_sha256": "2e5ef353b8f2968a36e9055c63156b23c5544e55371ce365b005ce8b2e099c37"
+    },
+    {
+      "session": "ibl-KS052-2021-05-13-001",
+      "subject": "KS052",
+      "total": 691,
+      "included": 600,
+      "positive": 498,
+      "trial_key": "data/cortexlab/Subjects/KS052/2021-05-13/001/alf/#2025-03-03#/_ibl_trials.table.af4ad867-2a98-4d93-979c-dd48df21e55e.pqt",
+      "trial_sha256": "9ad7e83d5a52cbac334f9b654183a87f02c2664fda1d34e133d7706f739e2623",
+      "cache_sha256": "860b2260558c52dbb7d96fa08220e86029efa3c7b695b11c6020510a83e8e6a9"
+    },
+    {
+      "session": "ibl-KS055-2021-05-02-001",
+      "subject": "KS055",
+      "total": 480,
+      "included": 386,
+      "positive": 284,
+      "trial_key": "data/cortexlab/Subjects/KS055/2021-05-02/001/alf/#2025-03-03#/_ibl_trials.table.ebfe6efe-aa90-457f-853d-2d4b6a8b1545.pqt",
+      "trial_sha256": "c69adcb61f66e8bd91d294ca57a466b5b77dad7ae657a9c67dadadda06bda8b6",
+      "cache_sha256": "3d57804820bdb308951abcb5fd8709b3e6399df36c90d5a91e2d2880e1416eec"
+    },
+    {
+      "session": "ibl-KS084-2022-01-31-001",
+      "subject": "KS084",
+      "total": 437,
+      "included": 389,
+      "positive": 271,
+      "trial_key": "data/cortexlab/Subjects/KS084/2022-01-31/001/alf/#2024-07-15#/_ibl_trials.table.2f9bb02e-f694-4f98-9d1f-eb757f1bb99b.pqt",
+      "trial_sha256": "60cafd79ab11bfeff7b6a55e5a53dbc65fbc60ba4b2c648e01720bfc657968a5",
+      "cache_sha256": "0df19a09200cd0848d6a9a71d310b2b492bd53146bc685523c65b4103ba0365c"
+    },
+    {
+      "session": "ibl-KS086-2022-03-16-001",
+      "subject": "KS086",
+      "total": 578,
+      "included": 503,
+      "positive": 409,
+      "trial_key": "data/cortexlab/Subjects/KS086/2022-03-16/001/alf/#2025-03-03#/_ibl_trials.table.14aebb44-3c89-4ed9-946b-c935aadfa4a2.pqt",
+      "trial_sha256": "c723be3a05a71a78cbff788834ab2082fa17b38f1226cdb4574f53d0f21d6192",
+      "cache_sha256": "ed7530802158de56b8fe32a0ab8acad8c49efacc27460640d0f8541e7b1d223f"
+    },
+    {
+      "session": "ibl-KS091-2022-07-05-001",
+      "subject": "KS091",
+      "total": 600,
+      "included": 511,
+      "positive": 393,
+      "trial_key": "data/cortexlab/Subjects/KS091/2022-07-05/001/alf/#2024-07-15#/_ibl_trials.table.01aa53ea-13b3-4c55-86aa-77e13af3ca5f.pqt",
+      "trial_sha256": "64942f508601e108b230e25eae1c3d503e485f939e86eed5cb9e9387046925f3",
+      "cache_sha256": "4d911e2b51251c778d2a5ec709755c6996af50e5e9cca7a6f67e80c33b66cfc3"
+    },
+    {
+      "session": "ibl-KS094-2022-06-20-001",
+      "subject": "KS094",
+      "total": 480,
+      "included": 421,
+      "positive": 368,
+      "trial_key": "data/cortexlab/Subjects/KS094/2022-06-20/001/alf/#2025-03-03#/_ibl_trials.table.daad9726-5845-4268-b3a2-5843a396ead5.pqt",
+      "trial_sha256": "0a50c8dfc9046df1300e197b7b2c8984da12dc86393fc41d4e1b8161b0daef57",
+      "cache_sha256": "6a8325e345d2f9753848181b80316d19f557be9cd92d75ad5496511d789a8724"
+    },
+    {
+      "session": "ibl-KS096-2022-06-21-001",
+      "subject": "KS096",
+      "total": 515,
+      "included": 460,
+      "positive": 392,
+      "trial_key": "data/cortexlab/Subjects/KS096/2022-06-21/001/alf/#2025-03-03#/_ibl_trials.table.2e54a88e-3cde-4efa-ab45-7d78205ccf32.pqt",
+      "trial_sha256": "ee5ac001048c1cc0c17a372b0fc5c21fdf70705f25b2def244c2c9b61be954e0",
+      "cache_sha256": "fabd13f6a164e064e44de6d46fb06ceb97c7b0930479b91d0ac6caee1feaebac"
+    },
+    {
+      "session": "ibl-MFD_05-2023-08-16-001",
+      "subject": "MFD_05",
+      "total": 620,
+      "included": 489,
+      "positive": 400,
+      "trial_key": "data/churchlandlab_ucla/Subjects/MFD_05/2023-08-16/001/alf/#2025-03-03#/_ibl_trials.table.2c54c32b-e4b4-4f87-b512-975169bb2e5c.pqt",
+      "trial_sha256": "5bd99148e0191c95c3eade7456180616817df40eca2c13f52c430e25e9eba58e",
+      "cache_sha256": "541087691de30df725b757087f17a8f5bf265e832fd328030d31271fb7a09185"
+    },
+    {
+      "session": "ibl-MFD_06-2023-08-24-001",
+      "subject": "MFD_06",
+      "total": 741,
+      "included": 617,
+      "positive": 525,
+      "trial_key": "data/churchlandlab_ucla/Subjects/MFD_06/2023-08-24/001/alf/#2025-03-03#/_ibl_trials.table.a446d3f0-57ab-48e6-90be-741daee4c8fd.pqt",
+      "trial_sha256": "66f7ecf552bcfb2190c6a185088f6aeb6b4d2fe10767a911ad44a3268c562c53",
+      "cache_sha256": "e70c87bb5e926e2a9eac7077d9e52701ff8899240699bed68974367f8dfad619"
+    },
+    {
+      "session": "ibl-MFD_07-2023-09-01-001",
+      "subject": "MFD_07",
+      "total": 816,
+      "included": 712,
+      "positive": 567,
+      "trial_key": "data/churchlandlab_ucla/Subjects/MFD_07/2023-09-01/001/alf/#2024-07-15#/_ibl_trials.table.27dab580-d4d5-4712-8c81-7a2895bce44d.pqt",
+      "trial_sha256": "559e362dd0bd43fbe0685b10563edf4e4f2e2fa9ccb12c439fe607ebf2b898b0",
+      "cache_sha256": "8fcf79127635494f7fe361b7089a2d01696865bddd3e79813b6386c9954ae1ae"
+    },
+    {
+      "session": "ibl-MFD_08-2023-09-07-001",
+      "subject": "MFD_08",
+      "total": 740,
+      "included": 625,
+      "positive": 496,
+      "trial_key": "data/churchlandlab_ucla/Subjects/MFD_08/2023-09-07/001/alf/#2024-07-15#/_ibl_trials.table.2456c3b0-05e3-4c5e-87a2-4ac686a25b05.pqt",
+      "trial_sha256": "ac9bd0cbd6754959ead552de0326f5b782d3414e8a3f069057e91fdb46d39f5a",
+      "cache_sha256": "0322b924d6a6685aad9207d4e9b3d15fc6bfe98f3e2bda3074171485bfb882c8"
+    },
+    {
+      "session": "ibl-MFD_09-2023-10-19-001",
+      "subject": "MFD_09",
+      "total": 569,
+      "included": 499,
+      "positive": 355,
+      "trial_key": "data/churchlandlab_ucla/Subjects/MFD_09/2023-10-19/001/alf/#2025-03-03#/_ibl_trials.table.91928c8f-8278-47d9-bc69-a4805d3924ec.pqt",
+      "trial_sha256": "c5187dd59a2ff11ac7834111a395c8d26a7a1dd2ace792cb9e497b185f9c5e32",
+      "cache_sha256": "61336f110607c20e2ce5cce0482d070b8cf24974f7265beac20443a3ccc36d1d"
+    },
+    {
+      "session": "ibl-NR_0017-2022-03-22-001",
+      "subject": "NR_0017",
+      "total": 911,
+      "included": 702,
+      "positive": 613,
+      "trial_key": "data/steinmetzlab/Subjects/NR_0017/2022-03-22/001/alf/#2025-03-03#/_ibl_trials.table.938d5e54-b3ae-4405-969e-490ed4bb10d1.pqt",
+      "trial_sha256": "244a808331902f566a72f9c856e8f3a0d0796a7483e19bf96c7496b75b5f7f8b",
+      "cache_sha256": "c08c819d3b8a85535ccab30866f548e34f5f5aa80e6d9b3972522deca93f8fa7"
+    },
+    {
+      "session": "ibl-NR_0019-2022-04-29-001",
+      "subject": "NR_0019",
+      "total": 581,
+      "included": 488,
+      "positive": 456,
+      "trial_key": "data/steinmetzlab/Subjects/NR_0019/2022-04-29/001/alf/#2025-03-03#/_ibl_trials.table.b5977d21-f2bc-47b9-8ef6-1ac7733ab090.pqt",
+      "trial_sha256": "261ff8489d0d1a7eff542165e8165c3026a112fadb0bd0987e8adf2a5fe44713",
+      "cache_sha256": "83c9e4cfe7f25cd640bc288b558252e5e17275901a8fe4332b734a96549cb6df"
+    },
+    {
+      "session": "ibl-NR_0020-2022-05-10-001",
+      "subject": "NR_0020",
+      "total": 773,
+      "included": 646,
+      "positive": 608,
+      "trial_key": "data/steinmetzlab/Subjects/NR_0020/2022-05-10/001/alf/#2024-07-15#/_ibl_trials.table.e7556b3c-a1de-4bf3-ae27-a004b9b87823.pqt",
+      "trial_sha256": "5e304f6ac637b0719fd8ef160d9d9bf49f98888bf230bbdb80178b9163df1ea8",
+      "cache_sha256": "f42b6343e88adf30c7178a8de176c3a2aa16a8894d7df75ab988d2a0c4bf072e"
+    },
+    {
+      "session": "ibl-NR_0021-2022-07-08-001",
+      "subject": "NR_0021",
+      "total": 474,
+      "included": 406,
+      "positive": 353,
+      "trial_key": "data/steinmetzlab/Subjects/NR_0021/2022-07-08/001/alf/#2025-03-03#/_ibl_trials.table.bfea0b38-ca7e-4d33-9209-7281cf3104a1.pqt",
+      "trial_sha256": "decf16a1cc9629483fd9fab9b04cde6200154b4aed81f25ce560cbb0048325af",
+      "cache_sha256": "ef127a47673193c0f507887991729a6ce6ff565114a41778018df2c32a0e3ad9"
+    },
+    {
+      "session": "ibl-NR_0024-2023-02-03-001",
+      "subject": "NR_0024",
+      "total": 678,
+      "included": 547,
+      "positive": 517,
+      "trial_key": "data/steinmetzlab/Subjects/NR_0024/2023-02-03/001/alf/#2024-07-15#/_ibl_trials.table.2b3559e9-422d-4cc1-a498-69457de5a48f.pqt",
+      "trial_sha256": "16a5cbab14e0e303a2737c0236eb1dc0906d0cd170572c7c0a6549e091ba6c49",
+      "cache_sha256": "7a469a5e12af08fdc5718f5a7c1eb4b56a5731ba5b6c81841fc8f7bdeeee9429"
+    },
+    {
+      "session": "ibl-NR_0027-2022-08-20-001",
+      "subject": "NR_0027",
+      "total": 1037,
+      "included": 864,
+      "positive": 682,
+      "trial_key": "data/steinmetzlab/Subjects/NR_0027/2022-08-20/001/alf/#2024-07-15#/_ibl_trials.table.b076284a-780b-4dc3-b72d-c2d6c83a4c54.pqt",
+      "trial_sha256": "62db5054177dc9eddee5d6e630ada68222a620393f9e72ae90c745c6f716b8e2",
+      "cache_sha256": "5d28c2fc7d1b4561b9b20a7b869413c1cdb599b0a983ec3f19fcd40e6889894e"
+    },
+    {
+      "session": "ibl-NR_0028-2023-03-10-001",
+      "subject": "NR_0028",
+      "total": 906,
+      "included": 695,
+      "positive": 626,
+      "trial_key": "data/steinmetzlab/Subjects/NR_0028/2023-03-10/001/alf/#2024-07-15#/_ibl_trials.table.6e468737-859d-4f91-83f5-25b5ef67e309.pqt",
+      "trial_sha256": "8ed49164ea0d36f7407776bd302c135ad97f6ba58a9ba418537cd1ad82c1bf4c",
+      "cache_sha256": "8670e8155ff5e8ec954967d77b2423f4ba0949de4ecbe20391a35a55e6f92a99"
+    },
+    {
+      "session": "ibl-NR_0029-2023-09-07-001",
+      "subject": "NR_0029",
+      "total": 401,
+      "included": 348,
+      "positive": 282,
+      "trial_key": "data/steinmetzlab/Subjects/NR_0029/2023-09-07/001/alf/#2024-07-15#/_ibl_trials.table.d1333259-a00a-4df3-a4be-0513d69139de.pqt",
+      "trial_sha256": "7170784d8065a6d42e60f2d840ece8cf7733ad378c2026886047ba98560bd904",
+      "cache_sha256": "dea7630d8a68e40d5e18d0676fdd03465bd3dff0916189b5c3ce76f921d4925a"
+    },
+    {
+      "session": "ibl-NR_0031-2023-07-14-001",
+      "subject": "NR_0031",
+      "total": 404,
+      "included": 337,
+      "positive": 296,
+      "trial_key": "data/steinmetzlab/Subjects/NR_0031/2023-07-14/001/alf/#2025-03-03#/_ibl_trials.table.50dd56a3-fd6a-45d3-ab47-e67143970351.pqt",
+      "trial_sha256": "d757b907618f62ee5c5ff32142787aebd9898ff0714e2964e5142ef1362db4ee",
+      "cache_sha256": "6dc4053fb45edead59fe8688470df01fe5b3443eb7c32e0dd19d15aa120e99df"
+    },
+    {
+      "session": "ibl-NYU-11-2020-02-18-001",
+      "subject": "NYU-11",
+      "total": 565,
+      "included": 484,
+      "positive": 429,
+      "trial_key": "data/angelakilab/Subjects/NYU-11/2020-02-18/001/alf/#2024-07-15#/_ibl_trials.table.7d6a5365-5f2e-4aea-853d-e16f00c6c67a.pqt",
+      "trial_sha256": "c1e498f23769bd95528e4f432ad6102e29bebf90fa5a6327f0c156519ffe23df",
+      "cache_sha256": "7d6e7c18e82b4552de4cd88230a91f2fa1e7fc33dc61787189d612936c74157d"
+    },
+    {
+      "session": "ibl-NYU-12-2020-01-20-001",
+      "subject": "NYU-12",
+      "total": 557,
+      "included": 452,
+      "positive": 396,
+      "trial_key": "data/angelakilab/Subjects/NYU-12/2020-01-20/001/alf/#2024-07-15#/_ibl_trials.table.99adf0e2-8105-4056-943b-2207d940650e.pqt",
+      "trial_sha256": "5fa6eb220cbef045370a7e80b9a19a2d78584b5782006efb39a80ba28feb6ab8",
+      "cache_sha256": "534b7ba59da1057a16456188c09de5b936dc07e355d8970d912d646d438ff7b7"
+    },
+    {
+      "session": "ibl-NYU-21-2020-08-19-001",
+      "subject": "NYU-21",
+      "total": 672,
+      "included": 533,
+      "positive": 456,
+      "trial_key": "data/angelakilab/Subjects/NYU-21/2020-08-19/001/alf/#2025-03-03#/_ibl_trials.table.2de5058f-ee6b-4770-b790-245f4a187db5.pqt",
+      "trial_sha256": "191730d2092fabce3dfd63d74f13b83e50cd8187db6cbef2da4093ffd7c09584",
+      "cache_sha256": "a1ae8c039597b9e2256f40aa0f0413a84ca0902c61cd20415540f94a2879019a"
+    },
+    {
+      "session": "ibl-NYU-30-2020-10-21-001",
+      "subject": "NYU-30",
+      "total": 717,
+      "included": 624,
+      "positive": 580,
+      "trial_key": "data/angelakilab/Subjects/NYU-30/2020-10-21/001/alf/#2024-07-15#/_ibl_trials.table.00e354b8-b7a9-491d-85da-67ac9c69a78a.pqt",
+      "trial_sha256": "0f12304a2f8bccc53947b8400c8b189db7ab116c91ea41b7dc75283620241731",
+      "cache_sha256": "7b5b5375194e1fcd75e4056f887336fd472a6a9a9ffd10c2d77e3bcd014f8de9"
+    },
+    {
+      "session": "ibl-NYU-37-2021-02-01-001",
+      "subject": "NYU-37",
+      "total": 548,
+      "included": 462,
+      "positive": 377,
+      "trial_key": "data/angelakilab/Subjects/NYU-37/2021-02-01/001/alf/#2025-03-03#/_ibl_trials.table.6ffcbaa3-2b80-4831-8775-62bb3be42447.pqt",
+      "trial_sha256": "5f3ac30ee26dff354700b832a69afc542cb6bc0972d0030606f64ce56aa4a568",
+      "cache_sha256": "a3fe8f98ac11fd2b2651371a3a8d4b4499480a5b80a618252479d6f054471ad1"
+    },
+    {
+      "session": "ibl-NYU-39-2021-05-14-001",
+      "subject": "NYU-39",
+      "total": 508,
+      "included": 441,
+      "positive": 388,
+      "trial_key": "data/angelakilab/Subjects/NYU-39/2021-05-14/001/alf/#2025-03-03#/_ibl_trials.table.180c11c8-3bfd-4dd0-b227-02c9d60f4918.pqt",
+      "trial_sha256": "8e4cba483cfe1ca6bdc4007259f888c6221acdf4564b56268b46335fc133db85",
+      "cache_sha256": "a8db26396d45e8876ca50a7456f9470afcc088f7978d3754c4a68bac3e66864f"
+    },
+    {
+      "session": "ibl-NYU-40-2021-04-14-001",
+      "subject": "NYU-40",
+      "total": 546,
+      "included": 458,
+      "positive": 423,
+      "trial_key": "data/angelakilab/Subjects/NYU-40/2021-04-14/001/alf/#2025-03-03#/_ibl_trials.table.d37ef8d8-2533-4da8-bcec-1aca910763a8.pqt",
+      "trial_sha256": "6c65c80e317a6eceae04602a12a620e9dea639b7e8e96b331dd224d1db599c44",
+      "cache_sha256": "8d8322d5f22c0e4b60142d3d76d162a94df4cec7852706d1282f615bb039990b"
+    },
+    {
+      "session": "ibl-NYU-45-2021-07-19-001",
+      "subject": "NYU-45",
+      "total": 505,
+      "included": 427,
+      "positive": 419,
+      "trial_key": "data/angelakilab/Subjects/NYU-45/2021-07-19/001/alf/#2024-07-15#/_ibl_trials.table.eb733aae-f747-4991-9e50-7ace29f96aee.pqt",
+      "trial_sha256": "db51949477cef4a2ea6853fca789ef5135c63df2c37c39b35dfa1b8a1ed82867",
+      "cache_sha256": "9974ce64e87db425140048f1cbc52aa7ad9cef9a4ed82a22cacec02298517278"
+    },
+    {
+      "session": "ibl-NYU-46-2021-06-25-001",
+      "subject": "NYU-46",
+      "total": 533,
+      "included": 455,
+      "positive": 407,
+      "trial_key": "data/angelakilab/Subjects/NYU-46/2021-06-25/001/alf/#2024-07-15#/_ibl_trials.table.068146df-7dbc-4fbb-8f81-cf827dc05de5.pqt",
+      "trial_sha256": "ec114f913c3978c7c145768bea5fa2b7d785af4dc92f8b7ba4057d53b9c82fd5",
+      "cache_sha256": "2543d2863111290dcd18b7b93ac43ea3b38fe362640f1e762b10c73f3bf35e8c"
+    },
+    {
+      "session": "ibl-NYU-47-2021-06-24-003",
+      "subject": "NYU-47",
+      "total": 503,
+      "included": 435,
+      "positive": 359,
+      "trial_key": "data/angelakilab/Subjects/NYU-47/2021-06-24/003/alf/#2024-07-15#/_ibl_trials.table.8eef0ed7-9a65-4867-84b2-cc54262f0468.pqt",
+      "trial_sha256": "97ee46403b77923182f7fca854996b78c4766ac5c9ac2e9d1be2bce0c7861411",
+      "cache_sha256": "8b52b577c65de8234941e18c48b22cd553e07a9583601d11d381351ac5782289"
+    },
+    {
+      "session": "ibl-NYU-48-2021-06-29-001",
+      "subject": "NYU-48",
+      "total": 615,
+      "included": 539,
+      "positive": 508,
+      "trial_key": "data/angelakilab/Subjects/NYU-48/2021-06-29/001/alf/#2025-03-03#/_ibl_trials.table.996b253c-f0b3-4b35-a7a8-3c9a69a44a91.pqt",
+      "trial_sha256": "0305931f9fdc8160bedf7fb60c6e524f313607e79d20e0001f4aa5d921d82853",
+      "cache_sha256": "f36b5c0a88af947aa95501d0193d8595a0f1f1b18c6bddc4ff303f7ddab3d373"
+    },
+    {
+      "session": "ibl-NYU-65-2022-09-12-002",
+      "subject": "NYU-65",
+      "total": 411,
+      "included": 365,
+      "positive": 313,
+      "trial_key": "data/angelakilab/Subjects/NYU-65/2022-09-12/002/alf/#2025-03-03#/_ibl_trials.table.b18743fb-8758-43f4-a82c-a35b353e8dd8.pqt",
+      "trial_sha256": "1aa0219d6435cbd97f482ea0d70d11821aa2d2c5c5daeef8b2e22d8fcda3566f",
+      "cache_sha256": "e110a786fe726402c1c2f1aef0078967efd2e0e719e8c186750f41a73a380b3f"
+    },
+    {
+      "session": "ibl-PL015-2022-02-22-001",
+      "subject": "PL015",
+      "total": 630,
+      "included": 531,
+      "positive": 507,
+      "trial_key": "data/hausserlab/Subjects/PL015/2022-02-22/001/alf/#2025-03-03#/_ibl_trials.table.f766c626-03a5-442f-8919-6992188f8f84.pqt",
+      "trial_sha256": "3046e2915d385d887ebcf2fe064e7c5dbe3c559d5d1b662c910530f0730a8b33",
+      "cache_sha256": "e2beb814f8021b5fc999ad67de0dec57adf2b3e751baeb675bd87444ce928bf1"
+    },
+    {
+      "session": "ibl-PL016-2022-01-17-001",
+      "subject": "PL016",
+      "total": 426,
+      "included": 344,
+      "positive": 287,
+      "trial_key": "data/hausserlab/Subjects/PL016/2022-01-17/001/alf/#2024-07-15#/_ibl_trials.table.89aba881-a3f6-4d3c-8132-e94c810273aa.pqt",
+      "trial_sha256": "c9d8187869ca4b17d9d95c661dce85581996b29ce7a0b82071b815ae96dba705",
+      "cache_sha256": "73c32dfa68ac1a6e2caeb009014b17b5a0ddb00d7fe456d4f702baf212bfac0c"
+    },
+    {
+      "session": "ibl-PL017-2021-11-07-001",
+      "subject": "PL017",
+      "total": 546,
+      "included": 436,
+      "positive": 389,
+      "trial_key": "data/hausserlab/Subjects/PL017/2021-11-07/001/alf/#2025-03-03#/_ibl_trials.table.e37eab6a-d2a2-4c69-80a6-f9d9b53d0cfa.pqt",
+      "trial_sha256": "6495d70fb7ad293c63ff5c5a6a865ad56a5bf8f70bb3b2549b44d1dee9fb87c2",
+      "cache_sha256": "d12b08d27ade2cf3c9c29f4945be6645ffd055fc81c14e9c15ba24151519214a"
+    },
+    {
+      "session": "ibl-PL024-2021-12-04-001",
+      "subject": "PL024",
+      "total": 416,
+      "included": 361,
+      "positive": 343,
+      "trial_key": "data/hausserlab/Subjects/PL024/2021-12-04/001/alf/#2024-07-15#/_ibl_trials.table.af7fbaa5-8398-4022-8c8e-a83e9473b8f3.pqt",
+      "trial_sha256": "1ad423f0e4436681aa102f909fbbb489c1e0cba4eac41827aea0e3cc9fcb52f0",
+      "cache_sha256": "5fc443dd2670c2c4cdcf08daf20c47a3dd8a0da3cb9f825a1c7d0666a0c6d96d"
+    },
+    {
+      "session": "ibl-PL030-2022-10-17-002",
+      "subject": "PL030",
+      "total": 444,
+      "included": 386,
+      "positive": 351,
+      "trial_key": "data/hausserlab/Subjects/PL030/2022-10-17/002/alf/#2025-03-03#/_ibl_trials.table.9eeb810a-9016-41ed-8218-4c8d3e0bd989.pqt",
+      "trial_sha256": "e1c10549fdd8b131bd2d966b8da8479498ed42e8f2d5ba7e66951b55c6922d64",
+      "cache_sha256": "fc447b5fc061a8d7d451eb6dc93987ee9a672b4f44457bd5cf3516cdb448c79f"
+    },
+    {
+      "session": "ibl-PL031-2022-11-19-001",
+      "subject": "PL031",
+      "total": 457,
+      "included": 330,
+      "positive": 293,
+      "trial_key": "data/hausserlab/Subjects/PL031/2022-11-19/001/alf/#2025-03-03#/_ibl_trials.table.d5797e58-1714-4b6a-9f52-ac9dd1f89ae6.pqt",
+      "trial_sha256": "e2d48c6cab5347076a611063129613e945cb89d43f550db3da2509cbe9d1c24b",
+      "cache_sha256": "d1965b97521e7cf12a37f1e5751d015703ac3449a4fb10de3ec3ac573c11c843"
+    },
+    {
+      "session": "ibl-PL033-2022-10-05-001",
+      "subject": "PL033",
+      "total": 550,
+      "included": 403,
+      "positive": 384,
+      "trial_key": "data/hausserlab/Subjects/PL033/2022-10-05/001/alf/#2024-07-15#/_ibl_trials.table.8431c2d0-12a0-45a3-900f-59abe3ccdeee.pqt",
+      "trial_sha256": "a9aff16a045792e0963e9f9a63e7a7b8fe25270e1845d28a93803c5c1050edd3",
+      "cache_sha256": "d279f5ada9d8add3fdabbbc71e8b5af826a877ff9dfee06d687fed67f29dad4c"
+    },
+    {
+      "session": "ibl-PL034-2022-10-18-001",
+      "subject": "PL034",
+      "total": 926,
+      "included": 792,
+      "positive": 722,
+      "trial_key": "data/hausserlab/Subjects/PL034/2022-10-18/001/alf/#2025-03-03#/_ibl_trials.table.48dab3f5-7d7e-45ac-ae6a-ada730779dd6.pqt",
+      "trial_sha256": "2540eec0d3eef4c0137209997d3bf598cd0d80656c94f37d6dc426464940db6d",
+      "cache_sha256": "f67c0afb36802668e99c179190547ad0c838144eb86e61d5b506835e22345713"
+    },
+    {
+      "session": "ibl-PL035-2023-04-13-001",
+      "subject": "PL035",
+      "total": 512,
+      "included": 348,
+      "positive": 316,
+      "trial_key": "data/hausserlab/Subjects/PL035/2023-04-13/001/alf/#2024-07-15#/_ibl_trials.table.4a59a2e3-35af-42fb-9c11-c7634a9d70e0.pqt",
+      "trial_sha256": "2df2a686838f70a8bd1bb50a8a66462438d2aaf568077a339261eaa9f346d09d",
+      "cache_sha256": "9b318e9c65b9a38930b69228ead9e8421c23a5e8fe463d79d3f079c1c6ce3004"
+    },
+    {
+      "session": "ibl-PL037-2023-04-14-001",
+      "subject": "PL037",
+      "total": 632,
+      "included": 445,
+      "positive": 417,
+      "trial_key": "data/hausserlab/Subjects/PL037/2023-04-14/001/alf/#2024-07-15#/_ibl_trials.table.729f96aa-db4d-492a-9724-e79406efe2f6.pqt",
+      "trial_sha256": "9d226bc7c584b992995c2965520d0eb57baec41a6c2f100977dcaee31d6f4716",
+      "cache_sha256": "17eb58996536ec6492a6a06338d8c9804ba19eb58f0277885e528e811aed0cc8"
+    },
+    {
+      "session": "ibl-PL050-2023-06-07-001",
+      "subject": "PL050",
+      "total": 702,
+      "included": 603,
+      "positive": 538,
+      "trial_key": "data/hausserlab/Subjects/PL050/2023-06-07/001/alf/#2025-03-03#/_ibl_trials.table.f7141d34-71d7-4899-a35c-995a6c491994.pqt",
+      "trial_sha256": "6cbe834b0e7d8a67f36069cfca0a79103266a9c4c6eadee51a127bfed14dbc96",
+      "cache_sha256": "6c602ee6b1a414cd7fb4f1b4f3d14fad0d2ed3b11ca0ca5c1a57cc5f3e5d948c"
+    },
+    {
+      "session": "ibl-SWC_038-2020-08-01-001",
+      "subject": "SWC_038",
+      "total": 867,
+      "included": 661,
+      "positive": 529,
+      "trial_key": "data/mrsicflogellab/Subjects/SWC_038/2020-08-01/001/alf/#2024-07-15#/_ibl_trials.table.162fe3af-1337-494b-a8ad-3c392751e2fb.pqt",
+      "trial_sha256": "6256435bff38aeb846d599a3e60ff96c9edeeeced6eb4b9f851666286ea9cf12",
+      "cache_sha256": "842b71a4fef45157461295757be0d8ce5a7127dbf9de137e0503ed2918f96b50"
+    },
+    {
+      "session": "ibl-SWC_039-2020-09-10-001",
+      "subject": "SWC_039",
+      "total": 403,
+      "included": 342,
+      "positive": 283,
+      "trial_key": "data/mrsicflogellab/Subjects/SWC_039/2020-09-10/001/alf/#2024-07-15#/_ibl_trials.table.a7fe9a86-847e-496e-af63-ca969d7d3980.pqt",
+      "trial_sha256": "5180d284730689205834f35a9a7b65fc88132dde15319f69bfccddaae517b7e2",
+      "cache_sha256": "d8f0e330942034399062ab3f9906e3f7dfd04b1d8098735b4aed7ff45a3c0331"
+    },
+    {
+      "session": "ibl-SWC_042-2020-07-13-001",
+      "subject": "SWC_042",
+      "total": 564,
+      "included": 499,
+      "positive": 394,
+      "trial_key": "data/hoferlab/Subjects/SWC_042/2020-07-13/001/alf/#2024-07-15#/_ibl_trials.table.53fe0713-ed0a-4ff1-9605-2583b8ba944b.pqt",
+      "trial_sha256": "0e958e9086838d563a7decfdf2cd3b05b5e2e36b0607a5c7b23a0001ae03ba51",
+      "cache_sha256": "a86ec873947131f7eb02e928805365ac65a8b28ef705a2ceaf03751cbf6d8775"
+    },
+    {
+      "session": "ibl-SWC_043-2020-09-18-001",
+      "subject": "SWC_043",
+      "total": 508,
+      "included": 421,
+      "positive": 352,
+      "trial_key": "data/hoferlab/Subjects/SWC_043/2020-09-18/001/alf/#2024-07-15#/_ibl_trials.table.2689a585-a0cd-47ae-bf8f-43df4c98254c.pqt",
+      "trial_sha256": "1db11f09073e83842078827732591262fdf7cbb587cd5a6f8be5f7441184026f",
+      "cache_sha256": "f510d05919b2e482519df9ade174d79e10cbe7c05ce597b76e5c21bbfc715a51"
+    },
+    {
+      "session": "ibl-SWC_053-2020-11-12-001",
+      "subject": "SWC_053",
+      "total": 426,
+      "included": 381,
+      "positive": 296,
+      "trial_key": "data/mrsicflogellab/Subjects/SWC_053/2020-11-12/001/alf/#2025-03-03#/_ibl_trials.table.ed1bf7aa-2081-409c-b019-064ba844404e.pqt",
+      "trial_sha256": "d7bb68fc3cc650bd481faab60702fbb47406405cf45d5224c8ebd9caa4a76914",
+      "cache_sha256": "1d7ed8187f0c63908302dd07fe6da57ec888a026e802b29e9472364bf533bc18"
+    },
+    {
+      "session": "ibl-SWC_054-2020-10-11-001",
+      "subject": "SWC_054",
+      "total": 651,
+      "included": 534,
+      "positive": 394,
+      "trial_key": "data/mrsicflogellab/Subjects/SWC_054/2020-10-11/001/alf/#2024-07-15#/_ibl_trials.table.25282dd8-abff-406f-b0b9-c399601a1d47.pqt",
+      "trial_sha256": "fd70ef75da536a0484df6e9555ec8ff182183a87a457c8f405a8eb4bed8d31fa",
+      "cache_sha256": "97080cc15e050251c7d1602fb067755ae2bdd2be125ece4376f49dea18431cc8"
+    },
+    {
+      "session": "ibl-SWC_058-2020-12-07-001",
+      "subject": "SWC_058",
+      "total": 695,
+      "included": 607,
+      "positive": 441,
+      "trial_key": "data/mrsicflogellab/Subjects/SWC_058/2020-12-07/001/alf/#2024-07-15#/_ibl_trials.table.b44eb6e6-8961-4816-a0db-bd6ece16a89c.pqt",
+      "trial_sha256": "c3b1bb3af4ae465e921219fb9a6070e0f38153c481e33aa4da04566cb40eef67",
+      "cache_sha256": "97709254ee17807351e3c35252c29548b676c65329dcc1c56bcfeb8736ed5b42"
+    },
+    {
+      "session": "ibl-SWC_060-2020-11-24-001",
+      "subject": "SWC_060",
+      "total": 501,
+      "included": 443,
+      "positive": 354,
+      "trial_key": "data/hoferlab/Subjects/SWC_060/2020-11-24/001/alf/#2025-03-03#/_ibl_trials.table.b91c33c8-0813-4393-9fca-a4a57b7137e1.pqt",
+      "trial_sha256": "e86640741875665d045479c979284ded079d8670203edd590cac8e50a782d7c1",
+      "cache_sha256": "b5089bad7cb28887c13dc49031cd4fd013f348ad5f5f0e1bcde55b916258654e"
+    },
+    {
+      "session": "ibl-SWC_061-2020-11-30-001",
+      "subject": "SWC_061",
+      "total": 490,
+      "included": 426,
+      "positive": 326,
+      "trial_key": "data/hoferlab/Subjects/SWC_061/2020-11-30/001/alf/#2025-03-03#/_ibl_trials.table.754aacad-48ff-4daa-bedd-9c89dcd3790e.pqt",
+      "trial_sha256": "9a9e5df91330035993acf7584694730091c12d9a63281cd669b0c338cea6318a",
+      "cache_sha256": "b32a3101dceb98cc68a0a0d81c7155622a3107ca08c8993a308e78fa40b3020a"
+    },
+    {
+      "session": "ibl-SWC_066-2022-04-28-001",
+      "subject": "SWC_066",
+      "total": 504,
+      "included": 442,
+      "positive": 340,
+      "trial_key": "data/hoferlab/Subjects/SWC_066/2022-04-28/001/alf/#2025-03-03#/_ibl_trials.table.cf22334e-fdca-48b2-91ed-87a710dc97a1.pqt",
+      "trial_sha256": "5f7efd7c26dc008d9581823ce2eaa94a3afa03302520c374469805478d884118",
+      "cache_sha256": "3c5eda8e4e35ab37ab6013d6d0f60643054424387a1d9b14a07599ec1bc43e04"
+    },
+    {
+      "session": "ibl-UCLA005-2021-08-02-001",
+      "subject": "UCLA005",
+      "total": 772,
+      "included": 655,
+      "positive": 546,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA005/2021-08-02/001/alf/#2025-03-03#/_ibl_trials.table.9a216db2-ee6b-436c-88fc-d172b99d676c.pqt",
+      "trial_sha256": "ad59145b8e54b31c579eba9845c41653401da25110e72ab8b15d8de808e7c3aa",
+      "cache_sha256": "17a54b7ecf510ab15cb93d01d80ec53e23309af9e682e0992bd934fe9fe5a067"
+    },
+    {
+      "session": "ibl-UCLA006-2021-12-08-001",
+      "subject": "UCLA006",
+      "total": 748,
+      "included": 599,
+      "positive": 527,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA006/2021-12-08/001/alf/#2025-03-03#/_ibl_trials.table.38ddb4e2-c162-4026-bbd3-971980a525a6.pqt",
+      "trial_sha256": "d1dc4cb07b7f9c7dd8d8213657e1192524ece46bf80c7405137fe265b6564d86",
+      "cache_sha256": "391ae1477b1217f19b5bbe396f515fd07152ea404e31b9bca345d36ef5c710fc"
+    },
+    {
+      "session": "ibl-UCLA011-2021-07-20-001",
+      "subject": "UCLA011",
+      "total": 764,
+      "included": 643,
+      "positive": 515,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA011/2021-07-20/001/alf/#2025-03-03#/_ibl_trials.table.2d9db16a-81e1-4108-bc60-52eb504290f0.pqt",
+      "trial_sha256": "ba8ba7ab44572b3c806783a9b4920aad933f9bb7423290cff6c7cc904c42c8be",
+      "cache_sha256": "613386022b22318624e33a20529a5b7a505d7fdd0987fbfcd84166cd21981b51"
+    },
+    {
+      "session": "ibl-UCLA012-2021-07-07-002",
+      "subject": "UCLA012",
+      "total": 719,
+      "included": 616,
+      "positive": 494,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA012/2021-07-07/002/alf/#2025-03-03#/_ibl_trials.table.8a898519-441c-4c6b-b1d5-8aaef216e1b1.pqt",
+      "trial_sha256": "26f0dbd824a96fc3e1c6c599a2ee0324f473bad42e6636467004b88326c57188",
+      "cache_sha256": "febdb1993c0556f17fd8a2f58f9dd1c2fdf34cc16a791b06d42ca671285cd604"
+    },
+    {
+      "session": "ibl-UCLA014-2021-08-18-001",
+      "subject": "UCLA014",
+      "total": 581,
+      "included": 512,
+      "positive": 402,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA014/2021-08-18/001/alf/#2025-03-03#/_ibl_trials.table.fbc00774-e39c-422c-a947-6a1e4bcfbe97.pqt",
+      "trial_sha256": "edde8e15e8e4349a3b32cb7d7104599f27ba85c23954873a59b4230aec95387c",
+      "cache_sha256": "dace27cad0b40a21db13520539495a7f39e6cb20f6b9774c399594c17a96e907"
+    },
+    {
+      "session": "ibl-UCLA015-2022-03-31-001",
+      "subject": "UCLA015",
+      "total": 610,
+      "included": 533,
+      "positive": 439,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA015/2022-03-31/001/alf/#2025-03-03#/_ibl_trials.table.01d2e3fd-2c5d-4e7e-b028-68aa9df74c7e.pqt",
+      "trial_sha256": "a52896997c86b57c418cce7c95e5b2ef0d7abba1154be2a491b71c798012a4e9",
+      "cache_sha256": "01e6ac5072e573de75b5741c08f872f7feee85c5879209c825ae8994b5620c7d"
+    },
+    {
+      "session": "ibl-UCLA017-2021-11-16-002",
+      "subject": "UCLA017",
+      "total": 665,
+      "included": 575,
+      "positive": 485,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA017/2021-11-16/002/alf/#2025-03-03#/_ibl_trials.table.0f8ec8f3-4f42-4374-ad25-5fed3cd446b1.pqt",
+      "trial_sha256": "aa67b4021fcc9b2c2d1fb83871b3828ef0557e7840cec2e6bd9e9056eb64b6c4",
+      "cache_sha256": "6e93de64c3f293b2d34e4ff489d10fc5ef6cfab5c7b1bcf20ebf521f9e8fe074"
+    },
+    {
+      "session": "ibl-UCLA030-2022-05-03-001",
+      "subject": "UCLA030",
+      "total": 505,
+      "included": 435,
+      "positive": 314,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA030/2022-05-03/001/alf/#2025-03-03#/_ibl_trials.table.497e85ec-35af-4500-8b3d-10f0f328604f.pqt",
+      "trial_sha256": "b94ebf82eaa3e1dcdd58818d3466bc50a5ce3dd47ca2f90952dcce1e9c0f5a45",
+      "cache_sha256": "8c5ba3c01cae5feb31cb14a39974939bbd0790a4c3c70d3925badd409988d51c"
+    },
+    {
+      "session": "ibl-UCLA033-2022-02-17-001",
+      "subject": "UCLA033",
+      "total": 634,
+      "included": 507,
+      "positive": 375,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA033/2022-02-17/001/alf/#2024-07-15#/_ibl_trials.table.7970ad70-fa5f-44eb-a079-889ba7b1f10a.pqt",
+      "trial_sha256": "4cadc23535a4d62d9e5e678f7d6487b25f8d2832d2f684af25ed254a41d4338e",
+      "cache_sha256": "7a0a1b04f8c3c2aca77dbef11ece19c094bd4a5dad2f4d27daf18d3d415b1e5c"
+    },
+    {
+      "session": "ibl-UCLA034-2022-01-28-001",
+      "subject": "UCLA034",
+      "total": 503,
+      "included": 441,
+      "positive": 342,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA034/2022-01-28/001/alf/#2024-07-15#/_ibl_trials.table.5e30f85f-f402-4746-ad6e-58ffcb9c9be3.pqt",
+      "trial_sha256": "2ed04a9af375b9ec0ec87b10eacdef4ebb184c3e5f58801410908f642718002b",
+      "cache_sha256": "3ca0b357c011da7e31be63d85c87db358772e72b2b37ef00afc888da9386d2d6"
+    },
+    {
+      "session": "ibl-UCLA035-2022-02-24-001",
+      "subject": "UCLA035",
+      "total": 748,
+      "included": 638,
+      "positive": 541,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA035/2022-02-24/001/alf/#2025-03-03#/_ibl_trials.table.4bd81f89-85a9-439a-bd96-0f0abe447380.pqt",
+      "trial_sha256": "1dee10a4156e04ad3fdf83b0c7b7262402d2fb686b7c1a2962a325d2990da8a9",
+      "cache_sha256": "1649121510e2282a911ed1aeb204278af4e7d1c0cbdc4795ead0d24865828483"
+    },
+    {
+      "session": "ibl-UCLA036-2022-03-09-001",
+      "subject": "UCLA036",
+      "total": 476,
+      "included": 414,
+      "positive": 322,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA036/2022-03-09/001/alf/#2025-03-03#/_ibl_trials.table.71b8d67b-c913-4f46-94af-2483128b825d.pqt",
+      "trial_sha256": "e2f9908cb213bc7242946774eaf7b073318f5b25b4400386707a4bab102d75be",
+      "cache_sha256": "0bce9804f9f81d7ec12ad677c791e3746c644abc0a3b7c5f5b6181f9dbe3be28"
+    },
+    {
+      "session": "ibl-UCLA037-2022-02-08-001",
+      "subject": "UCLA037",
+      "total": 459,
+      "included": 404,
+      "positive": 353,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA037/2022-02-08/001/alf/#2025-03-03#/_ibl_trials.table.e462ee1c-ac1c-4796-99d9-dec65e8eed48.pqt",
+      "trial_sha256": "f7d0b41001cf37ae4f9d2cbd3042a7dc54ccade618e4692b4552a899cf6f4342",
+      "cache_sha256": "e32fc1172378ba153c2e9dfc6cee84c383f1053f324c00610cdf3f3f2ddc0a71"
+    },
+    {
+      "session": "ibl-UCLA044-2022-04-14-001",
+      "subject": "UCLA044",
+      "total": 699,
+      "included": 538,
+      "positive": 435,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA044/2022-04-14/001/alf/#2025-03-03#/_ibl_trials.table.c750b03b-48ef-431f-95c6-c0a69fa0d371.pqt",
+      "trial_sha256": "d2619ae25cb29a35a57dffa745a21a29918c82c3773ff99c01769f0fcd690151",
+      "cache_sha256": "6c5fd1f54013b21cc89ee1d2c81c2fba95c79391990feed50f0369579783c84d"
+    },
+    {
+      "session": "ibl-UCLA048-2022-08-16-001",
+      "subject": "UCLA048",
+      "total": 458,
+      "included": 390,
+      "positive": 246,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA048/2022-08-16/001/alf/#2025-03-03#/_ibl_trials.table.ee894866-35f8-4cd2-b51b-ba503128b8d2.pqt",
+      "trial_sha256": "9c1bb4345bffa4bf3f96186d0852905ece3a0e38f3ca066b09084a003aa03860",
+      "cache_sha256": "1040b7fd294abd1d5f4c9a0387359848f5e837f5dd97c91c45312b6cb641f6bd"
+    },
+    {
+      "session": "ibl-UCLA049-2022-08-12-001",
+      "subject": "UCLA049",
+      "total": 405,
+      "included": 350,
+      "positive": 244,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA049/2022-08-12/001/alf/#2025-03-03#/_ibl_trials.table.28dc71ff-030b-499e-ad22-25a6886733ec.pqt",
+      "trial_sha256": "ab681a2f81345ea692cbc915b0357f699a5ddc097ef7bb654dbfd21fe1c96b09",
+      "cache_sha256": "204746e68df32f32525f5fc8bae6e18096487325f59dbffaf6f2476b83dda090"
+    },
+    {
+      "session": "ibl-UCLA052-2022-07-12-001",
+      "subject": "UCLA052",
+      "total": 436,
+      "included": 384,
+      "positive": 319,
+      "trial_key": "data/churchlandlab_ucla/Subjects/UCLA052/2022-07-12/001/alf/#2024-07-15#/_ibl_trials.table.e21bdde2-eb7c-4ad3-b84c-71adaf64f185.pqt",
+      "trial_sha256": "b9d457688fd5ca20fa2e9a9a5597af9105dc2bbebfbe343c7368bbd4e49aa05d",
+      "cache_sha256": "fe2fecf0affc8fe09aa5b83d922a5f3e8af9cc0226c764a38924d3562b858595"
+    },
+    {
+      "session": "ibl-ZFM-01576-2020-12-03-001",
+      "subject": "ZFM-01576",
+      "total": 1007,
+      "included": 707,
+      "positive": 623,
+      "trial_key": "data/mainenlab/Subjects/ZFM-01576/2020-12-03/001/alf/#2025-03-03#/_ibl_trials.table.d94824f7-fc54-47c5-9f2f-d8bccb315896.pqt",
+      "trial_sha256": "08c2736bed6dbf76e80f8d85217ed269b5c19df33df15c495cf993fdbcffced1",
+      "cache_sha256": "a49a8f0ba88c14969a8029d42a8a10913c5728a09a740c7880edc6bd8270b915"
+    },
+    {
+      "session": "ibl-ZFM-01577-2020-10-30-001",
+      "subject": "ZFM-01577",
+      "total": 456,
+      "included": 405,
+      "positive": 350,
+      "trial_key": "data/mainenlab/Subjects/ZFM-01577/2020-10-30/001/alf/#2024-07-15#/_ibl_trials.table.b9757365-6ef8-43ca-a1e0-7b1e9d77c368.pqt",
+      "trial_sha256": "129c2087e00982220c81179e4b37940b9e9f9e83a87752ee622dd9b93761a5c8",
+      "cache_sha256": "b6f1b0d013e0c296f1e0acf09d181572ed00a2bcba34ea9f326c8541763f7ba3"
+    },
+    {
+      "session": "ibl-ZFM-01935-2021-02-04-001",
+      "subject": "ZFM-01935",
+      "total": 785,
+      "included": 641,
+      "positive": 518,
+      "trial_key": "data/mainenlab/Subjects/ZFM-01935/2021-02-04/001/alf/#2025-03-03#/_ibl_trials.table.98b71ab7-5f3b-4ad6-ac83-dc7cb5565e59.pqt",
+      "trial_sha256": "a8f3376779384e24d98612ffe6f4586ef90cad9320d700064d30b8807aba8645",
+      "cache_sha256": "0e852a07898989bec75bbd3cfc8260cad685be8c5e97de801542b23adaaf63a4"
+    },
+    {
+      "session": "ibl-ZFM-01936-2021-01-24-001",
+      "subject": "ZFM-01936",
+      "total": 401,
+      "included": 320,
+      "positive": 274,
+      "trial_key": "data/mainenlab/Subjects/ZFM-01936/2021-01-24/001/alf/#2024-07-15#/_ibl_trials.table.6f122a99-a366-4cb7-a46d-e9253c703c57.pqt",
+      "trial_sha256": "e8334a470db5fe8e742f896ae1b7b7123a1161e6a511ac67639b4a96d1f9e880",
+      "cache_sha256": "365a3abf80678b4d8e83aed6143b7c26324445cf62779fd604bf32a9b02af420"
+    },
+    {
+      "session": "ibl-ZFM-01937-2021-04-08-001",
+      "subject": "ZFM-01937",
+      "total": 436,
+      "included": 387,
+      "positive": 323,
+      "trial_key": "data/mainenlab/Subjects/ZFM-01937/2021-04-08/001/alf/#2025-03-03#/_ibl_trials.table.1812c471-22cb-4c34-a837-cc237b59a59d.pqt",
+      "trial_sha256": "57598c960b6f7e7538bd0f104cf7500b8816b9eb1c42b63e9316435a50fa7259",
+      "cache_sha256": "c8fd2bc0daf4260b8d9c6a2c043d69c34e6dece6c045d601fbf992b580f3718a"
+    },
+    {
+      "session": "ibl-ZFM-02368-2021-06-01-001",
+      "subject": "ZFM-02368",
+      "total": 408,
+      "included": 363,
+      "positive": 306,
+      "trial_key": "data/mainenlab/Subjects/ZFM-02368/2021-06-01/001/alf/#2025-03-03#/_ibl_trials.table.5870043c-364a-4842-9a90-7f97c1d94e64.pqt",
+      "trial_sha256": "f491fae3f694ddcabae7392e46c9511827dd82f569607d858cef08a954d8257e",
+      "cache_sha256": "17720dfae1d301407249da4d826d7e2235d91fabf406b99894c435e29211e7eb"
+    },
+    {
+      "session": "ibl-ZFM-02369-2021-05-19-001",
+      "subject": "ZFM-02369",
+      "total": 733,
+      "included": 629,
+      "positive": 535,
+      "trial_key": "data/mainenlab/Subjects/ZFM-02369/2021-05-19/001/alf/#2024-07-15#/_ibl_trials.table.38d345f8-4c87-4751-a114-cf7687cf0be8.pqt",
+      "trial_sha256": "28f7d9df4e5b7fb7d5b0039b548f04d682e60499384183a32e40fcb510c63624",
+      "cache_sha256": "1a45fa0dd72485ef28804bfd5a3367a44651bc2c3d7937273f73efa0b33cfb69"
+    },
+    {
+      "session": "ibl-ZFM-02370-2021-04-27-001",
+      "subject": "ZFM-02370",
+      "total": 815,
+      "included": 629,
+      "positive": 562,
+      "trial_key": "data/mainenlab/Subjects/ZFM-02370/2021-04-27/001/alf/#2025-03-03#/_ibl_trials.table.688260e5-cc53-45c3-8577-6952f9c7730b.pqt",
+      "trial_sha256": "7da5a389e4df383189a0f5205fde94d239edf8fbff7871b3199efbc2f5bac017",
+      "cache_sha256": "b068117a7fb9dd5000e9dbbf3245139eca5a6f479d6a6ad368562dbf08c755e6"
+    },
+    {
+      "session": "ibl-ZFM-02372-2021-06-02-002",
+      "subject": "ZFM-02372",
+      "total": 616,
+      "included": 537,
+      "positive": 460,
+      "trial_key": "data/mainenlab/Subjects/ZFM-02372/2021-06-02/002/alf/#2024-07-15#/_ibl_trials.table.4af8166e-4573-45af-8073-8565765b7671.pqt",
+      "trial_sha256": "ab78d9feeb3cb4ac4a5d43e08cf55daad6e45ac00eaa553db29a28cd9ef5e5c6",
+      "cache_sha256": "edcac2b72505b3905f14f634fabf7a5b29f71956a896a6252d7bb02bac32d7e4"
+    },
+    {
+      "session": "ibl-ZFM-02373-2021-06-23-001",
+      "subject": "ZFM-02373",
+      "total": 424,
+      "included": 351,
+      "positive": 288,
+      "trial_key": "data/mainenlab/Subjects/ZFM-02373/2021-06-23/001/alf/#2024-07-15#/_ibl_trials.table.0d2c5d9c-8504-49f5-9869-01deafadffab.pqt",
+      "trial_sha256": "b56a60c9c21bb5ced12fc87d31b3ac1512752db3bb3f75759dd5f3e7d89936d5",
+      "cache_sha256": "40024e8a4f9fc13e878939675be8201d38255739c66e04b207cd0878e3f79d1b"
+    },
+    {
+      "session": "ibl-ZM_1897-2019-12-06-001",
+      "subject": "ZM_1897",
+      "total": 548,
+      "included": 465,
+      "positive": 419,
+      "trial_key": "data/mainenlab/Subjects/ZM_1897/2019-12-06/001/alf/#2025-03-03#/_ibl_trials.table.e6c51adb-91dd-4411-a4e4-bcbc7c467cdc.pqt",
+      "trial_sha256": "af488a06006ba63b29a83fa149a55178ad187a7cca3f86730ee88ed6a91743e9",
+      "cache_sha256": "2f30bc9f028d58521c866dbf232c15a5a8641c39c11232f3136b498694ab32e3"
+    },
+    {
+      "session": "ibl-ZM_1898-2019-12-11-002",
+      "subject": "ZM_1898",
+      "total": 596,
+      "included": 427,
+      "positive": 367,
+      "trial_key": "data/mainenlab/Subjects/ZM_1898/2019-12-11/002/alf/#2025-03-03#/_ibl_trials.table.909e07b2-e5a5-4d22-99db-d3203dddfde6.pqt",
+      "trial_sha256": "cac6307f84f69138a70828c222f0cbd5866bdda70d2b0181f7e644764eff0f35",
+      "cache_sha256": "30d6f29dc0032999eb4c4d1e57293afc1d9ea4a55775c8149efb1c80bbe2803e"
+    },
+    {
+      "session": "ibl-ZM_2240-2020-01-24-001",
+      "subject": "ZM_2240",
+      "total": 629,
+      "included": 550,
+      "positive": 487,
+      "trial_key": "data/mainenlab/Subjects/ZM_2240/2020-01-24/001/alf/#2025-03-03#/_ibl_trials.table.aa15cc43-34a2-4fa0-8be6-7c05037b5b2a.pqt",
+      "trial_sha256": "310e42058bb17331420e9215fd412144a12287f229e0a36c922bcbef6bc9f5e3",
+      "cache_sha256": "39878e25d819ff35c4c36ca7a8287203ef8e528887c9ad62d1a7e327ea009efa"
+    },
+    {
+      "session": "ibl-ZM_2241-2020-01-29-008",
+      "subject": "ZM_2241",
+      "total": 510,
+      "included": 449,
+      "positive": 395,
+      "trial_key": "data/mainenlab/Subjects/ZM_2241/2020-01-29/008/alf/#2025-03-03#/_ibl_trials.table.2e14141a-227b-4069-836d-3912291ac281.pqt",
+      "trial_sha256": "34314c8e93e75959c1e34a2fcc22eb630bf057cc157b8e801a0765dfa85f56a8",
+      "cache_sha256": "cf6ba28e68671b3d06c66e8bf6b6078cc84244843b760633c8635fb16bc991d5"
+    },
+    {
+      "session": "ibl-ZM_2245-2020-01-21-002",
+      "subject": "ZM_2245",
+      "total": 872,
+      "included": 761,
+      "positive": 675,
+      "trial_key": "data/mainenlab/Subjects/ZM_2245/2020-01-21/002/alf/#2025-03-03#/_ibl_trials.table.a92cb1c7-5412-43a7-ba29-c3efd63c3b60.pqt",
+      "trial_sha256": "618bd2270b071c62cdbc9038cf3321d9ac15d69dab483b31b3118f18d5d0d00c",
+      "cache_sha256": "7fd8959192860a566595dde2ac9effcfd9252532556cd621f43571d7c0aca021"
+    },
+    {
+      "session": "ibl-ZM_3003-2020-07-27-001",
+      "subject": "ZM_3003",
+      "total": 688,
+      "included": 563,
+      "positive": 478,
+      "trial_key": "data/mainenlab/Subjects/ZM_3003/2020-07-27/001/alf/#2025-03-03#/_ibl_trials.table.22ad7d06-6d4e-4fb2-80c0-3b2d3748e426.pqt",
+      "trial_sha256": "9a82d6c79c1644aeed8a9471d8aea18130710a2d49ac7630d796e1966cd62a95",
+      "cache_sha256": "e2d4758120e9a8783a72fab813ba37f130be3c2b6d8816bb895e93ba88f5a98a"
+    },
+    {
+      "session": "ibl-ibl_witten_13-2019-11-27-001",
+      "subject": "ibl_witten_13",
+      "total": 544,
+      "included": 480,
+      "positive": 434,
+      "trial_key": "data/wittenlab/Subjects/ibl_witten_13/2019-11-27/001/alf/#2025-03-03#/_ibl_trials.table.962735ac-e844-40b9-a2c8-a664ce9b823a.pqt",
+      "trial_sha256": "835fa79e363267b008ea05680bfed59f86d9ffc57eca448555283bd234550524",
+      "cache_sha256": "426f0771dd7ce3977cf5fb16f069f185664e772597b37f6a70e7aa6b2eb7f276"
+    },
+    {
+      "session": "ibl-ibl_witten_17-2020-07-23-001",
+      "subject": "ibl_witten_17",
+      "total": 681,
+      "included": 545,
+      "positive": 442,
+      "trial_key": "data/wittenlab/Subjects/ibl_witten_17/2020-07-23/001/alf/#2025-03-03#/_ibl_trials.table.9cb55848-72a6-4905-b6f6-69412781987d.pqt",
+      "trial_sha256": "5442cb65398d7bf72f391f3163293c39bbbb2053a21ed774f18bc8b1af10f3cd",
+      "cache_sha256": "f90f6681b5cea7122f335c18ec77c861bee03f8a3300fa83ce9019f8fa771448"
+    },
+    {
+      "session": "ibl-ibl_witten_18-2020-09-03-002",
+      "subject": "ibl_witten_18",
+      "total": 1014,
+      "included": 850,
+      "positive": 668,
+      "trial_key": "data/wittenlab/Subjects/ibl_witten_18/2020-09-03/002/alf/#2025-03-03#/_ibl_trials.table.2260997f-913a-45c5-9456-96c05b81d6d1.pqt",
+      "trial_sha256": "37ce6bd512d36ef84a53be694ed3c847eafd11d18448271e28645b9650560da3",
+      "cache_sha256": "c53d24826ee6ca1da0a25034f14f9148eedbf1e64d93999339d113c63e1ec963"
+    },
+    {
+      "session": "ibl-ibl_witten_19-2020-07-22-001",
+      "subject": "ibl_witten_19",
+      "total": 508,
+      "included": 438,
+      "positive": 358,
+      "trial_key": "data/wittenlab/Subjects/ibl_witten_19/2020-07-22/001/alf/#2025-03-03#/_ibl_trials.table.1879a2da-cfbc-4d91-9878-4ce538194113.pqt",
+      "trial_sha256": "e5f0963f11dadd69244357f81fa8b5cbb4c86b4a6eb3e5bc7a3ba103759bb99c",
+      "cache_sha256": "dbaa92f5e5f2bf434092d766faeb37d5ae2616646863c446c22a43bb3a03178e"
+    },
+    {
+      "session": "ibl-ibl_witten_25-2020-12-08-001",
+      "subject": "ibl_witten_25",
+      "total": 563,
+      "included": 494,
+      "positive": 423,
+      "trial_key": "data/wittenlab/Subjects/ibl_witten_25/2020-12-08/001/alf/#2025-03-03#/_ibl_trials.table.b2e558a7-b175-4ca6-8a13-c546e1f04cbc.pqt",
+      "trial_sha256": "1b258c5dc7a6749278a9c180f2621af8b373803908525b0eff47a56bf8fde0ca",
+      "cache_sha256": "7337cae98c5a188b3ef7cbe7e4649948830481f887689ba04acbc7b98d641933"
+    },
+    {
+      "session": "ibl-ibl_witten_26-2021-01-29-001",
+      "subject": "ibl_witten_26",
+      "total": 471,
+      "included": 372,
+      "positive": 304,
+      "trial_key": "data/wittenlab/Subjects/ibl_witten_26/2021-01-29/001/alf/#2025-03-03#/_ibl_trials.table.89c13d12-d8de-44c8-a7be-07db65352844.pqt",
+      "trial_sha256": "c28e64f800e2da8ad06393987623b27c3a95cf8e1cbd99fd2e6ca574f16c8eec",
+      "cache_sha256": "76cee2cb9016634b9ee6fd79d326590bf85e1d0502f8b069a1cc96a8798dd200"
+    },
+    {
+      "session": "ibl-ibl_witten_27-2021-01-21-001",
+      "subject": "ibl_witten_27",
+      "total": 625,
+      "included": 530,
+      "positive": 430,
+      "trial_key": "data/wittenlab/Subjects/ibl_witten_27/2021-01-21/001/alf/#2025-03-03#/_ibl_trials.table.5e878866-d3d6-45e2-b59a-86e6be717b49.pqt",
+      "trial_sha256": "ccab088399e2bd849fe058ed1c10aa4e6490fdebc7df0bae752bc913c144e194",
+      "cache_sha256": "90d35805aec0426ec37fc7d87562666280a4f7faf85def4ae6316b7a5333e2df"
+    },
+    {
+      "session": "ibl-ibl_witten_29-2021-06-17-001",
+      "subject": "ibl_witten_29",
+      "total": 596,
+      "included": 494,
+      "positive": 451,
+      "trial_key": "data/wittenlab/Subjects/ibl_witten_29/2021-06-17/001/alf/#2024-07-15#/_ibl_trials.table.2e7e8e5e-879d-4cdb-bd01-eb6a3bd3e06e.pqt",
+      "trial_sha256": "f84511705f5f2cc8b8caf7f4c4230089adfe5fd83c5e6ac2c89e2978e941419c",
+      "cache_sha256": "5ba3569310f823f0eb21216823a215b4249104c33e33a6a46814c5a15e27dac9"
+    },
+    {
+      "session": "ibl-ibl_witten_32-2021-07-21-002",
+      "subject": "ibl_witten_32",
+      "total": 406,
+      "included": 358,
+      "positive": 276,
+      "trial_key": "data/wittenlab/Subjects/ibl_witten_32/2021-07-21/002/alf/#2024-07-15#/_ibl_trials.table.49dbc87a-3643-4584-b740-ddf9ed8f1231.pqt",
+      "trial_sha256": "b7cf522f632698d0770487776c18c69ccda0349ad1524aa0564d8c95787dbc2b",
+      "cache_sha256": "7dace88e82df998f17581b74ea7a6c16f31dc6a52a75cf2cd0f7f4fb486168fd"
+    }
+  ]
+}

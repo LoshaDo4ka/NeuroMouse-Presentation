@@ -1,0 +1,42 @@
+{
+  "utc": "2026-12-15T21:43:16.594298+00:00",
+  "freeze_sha256": "ed6d533a413eadab22680ff848b217077cea3c1b6070263dd41092f94bc40f68",
+  "same_test_trials_targets_and_conditions": true,
+  "reference_max_probability_errors": {
+    "within_B": 0.0,
+    "within_Add": 0.0,
+    "within_Ctx": 0.0,
+    "units_secondary_B": 9.874434603318605e-12,
+    "units_secondary_Add": 0.0,
+    "units_secondary_Ctx": 0.0
+  },
+  "pca_train_only": true,
+  "n_mice": 37,
+  "n_test": 9013,
+  "zero": 1161,
+  "cutoff_max_change": 0.0,
+  "cutoff_source": "Archived inputs recalculated with future events deleted",
+  "n_predictions": 216312,
+  "grid_rows": 45399,
+  "archived_controls": "standard behavior, regions, units. One common B from within.",
+  "replay": {
+    "verified_probabilities": 216312,
+    "max_probability_difference": 4.884981308350689e-15,
+    "train_only_scaling": true,
+    "pca_matches_top_training_eigenvalues": true,
+    "truncated_inputs_replayed": true
+  },
+  "validation_grid_verified": true,
+  "test_already_seen_in_parent": true,
+  "control_replay": {
+    "within_B": 0.0,
+    "within_Add": 0.0,
+    "within_Ctx": 0.0,
+    "units_secondary_B": 9.874434603318605e-12,
+    "units_secondary_Add": 0.0,
+    "units_secondary_Ctx": 0.0
+  },
+  "replay_utc": "2026-12-15T21:43:26.676860+00:00",
+  "pairs": "Reference minus model, within mouse, paired percentile interval",
+  "confidence": "max(p, 1-p). Wrong99 requires predicted probability of truth <=0.01"
+}

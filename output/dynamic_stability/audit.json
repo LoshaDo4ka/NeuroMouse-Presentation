@@ -1,0 +1,16 @@
+{
+  "verified_manifest_files": 39,
+  "verified_cached_sessions": 197,
+  "worst_session_choice_and_unit_errors_replayed_for_seeds": [
+    42,
+    43,
+    44
+  ],
+  "state_coordinate_max": 4.0,
+  "zero_disturbance_final_levels": {
+    "pi": 0.9999999999999997,
+    "legacy": 1.3333333333333073,
+    "fixed_nominal": 0.9999999999999993
+  },
+  "independent_post_diagnostic_control_seeds": true
+}

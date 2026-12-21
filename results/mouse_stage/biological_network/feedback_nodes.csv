@@ -1,0 +1,7 @@
+region,units,n_sessions,ap_um,dv_um,ml_um,hemisphere
+cortex,48751,141,5803,2598,5691,bilateral
+hippocampus,30115,112,8503,3671,5694,bilateral
+limbic,7284,42,4056,5381,5694,bilateral
+midbrain,27466,72,9071,3349,5694,bilateral
+striatum,16990,59,5203,4916,5694,bilateral
+thalamus,29378,91,7008,4018,5694,bilateral

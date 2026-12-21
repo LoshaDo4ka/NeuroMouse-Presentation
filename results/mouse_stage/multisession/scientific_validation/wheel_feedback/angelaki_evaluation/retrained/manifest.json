@@ -1,0 +1,31 @@
+{
+  "stage": "retrained",
+  "completed_utc": "2026-11-19T22:10:48.398006+00:00",
+  "data_sha256": "0ecb33face314f0e6584fd804f86a6fdc68a6f74c5a6b41dd008b6634bfa26d0",
+  "frozen_manifest_sha256": "aa928b1619884f454a77dbf8886105142262ab26020aa9b0d5a6d61fea5f1e7e",
+  "source_inventory_sha256": "8a1049e25f623e39bed618163779fc3beae2e0ec9715bfaffd1a628e7c6893d9",
+  "analysis_sha256": {
+    "wheel_cohort_training.py": "0718b9dea619b7e9eb68dacf28865353389b8c0c9b1d4690ac1cdba681ed6d78",
+    "wheel_feedback.py": "3d1ff169d06a8e5d0e40496bcd7da636090164da267433e39a2fb483351179d9",
+    "feedback_windows.py": "3ea728da867705c4ea0046f3a0346976ae43f73a4de583302513ca22a9fa787b"
+  },
+  "previous_external_result_sha256": "9115ce3990d6ec24063b62195736d3463e90f37fc917badfbf34664af8de15da",
+  "n_trials": 95834,
+  "n_mice": 60,
+  "mice_with_both_classes": 60,
+  "threshold_budget": 0.1,
+  "sklearn_version": "1.9.1",
+  "final_thresholds": {
+    "behavior": 0.22402427287752172,
+    "behavior_wheel": 0.2550116924553823,
+    "behavior_wheel_spikes": 0.25163484663670405
+  },
+  "sha256": {
+    "models.joblib": "ec07d4befd372ba9bcc99026e7c64495ccd1a987a299808888aca2eaa409caf2",
+    "paired.csv": "15675aa6ea8bcc291764bf00c35d2506002fee0a57de2764a83f5f4c8d3487bf",
+    "per_mouse.csv": "a710bdc01396944c436de0be09993cabdb7f1631a2e0e73108ceede68041e9f3",
+    "predictions.csv.gz": "8fa7a1ff6d768d572057a3405e826a4b1872568f6b6416f5159853b2c6f36c46",
+    "sessions.csv": "407e7845aa032f6cffc40b1767054d5dbed5d4f804e77c939d82e610e208d247",
+    "summary.csv": "bc8788330ee0d5942edda2839d754f06369807cdc749005ed451d611502cbe71"
+  }
+}

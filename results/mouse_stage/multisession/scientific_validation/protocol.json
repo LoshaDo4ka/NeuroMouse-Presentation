@@ -1,0 +1,10 @@
+{
+  "window_s": 1.0,
+  "n_bins": 10,
+  "calibration_trials": 50,
+  "block_trials": 50,
+  "seed": 42,
+  "normalization": "source-fitted for transfer; strictly previous trials for adapted online replay",
+  "feedback_movement": "first movement latency proxy where available; no wheel video or body motion traces",
+  "temporal_order": "cached trial order, inherited from source trials table"
+}

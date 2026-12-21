@@ -1,0 +1,40 @@
+{
+  "pilot": "IBL prefix state and 25 ms controls",
+  "target_branch": "archive/pilots",
+  "python": "3.12.15",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "25.0.0",
+    "threadpoolctl": "3.7.0",
+    "filelock": "4.2.4",
+    "ONE-api": "3.6.2"
+  },
+  "sha256": {
+    "docs/prefix_state_25ms_protocol.md": "bee6f6860cbbe22ac74e5f994a2af9b34972906e65b8d8230b9c0c131a0a78c2",
+    "docs/prefix_state_25ms_results.md": "4b21336427b6b8f42e593d77499b69cfebf7f9d4972a86148b20e5583c68045c",
+    "docs/prefix_state_protocol.md": "29b514d594f84931445e1eff769418131266c1336dd35f778f69d309cbc2773d",
+    "docs/prefix_state_results.md": "8727c369515e1639003f249fa836189beea1d33e6e7a44b72fe57322de410464",
+    "pilots/ibl-prefix-state/prefix-cache.zip": "25f9e094b86576d4e83a833abb05329088ec947f013cd26ffa5d74ff7d8a09fb",
+    "pilots/ibl-prefix-state/README.md": "1c89fe80e0fd9cd0ba3df472d19f1a72585dc5216196b84b8f9e9c77c862617d",
+    "results/mouse_stage/multisession/scientific_validation/prefix_state/mice.csv": "dee1c101e4ba3ad8129a62c6f764ddb8eba72b59e2acecd75327701866c2b3e0",
+    "results/mouse_stage/multisession/scientific_validation/prefix_state/paired.csv": "9d102e1271524bc8e74c00538d85146c61cefdb793f7e0b6611ddc98f6e35baa",
+    "results/mouse_stage/multisession/scientific_validation/prefix_state/predictions.csv.gz": "439b6e29be7211391e7552bcd52addeee6140f4e07ae9df7ee3e6d39dfafa71d",
+    "results/mouse_stage/multisession/scientific_validation/prefix_state/run.json": "b7d16b9850d3ce6d9bb5ec6d408eb91a628b072d26a9cb2f793bdcb4a68a9d72",
+    "results/mouse_stage/multisession/scientific_validation/prefix_state/sessions.csv": "4f6930d951a5abfbe255645b71ea37c445cc8e7fe3491b9e25eab506962cc423",
+    "results/mouse_stage/multisession/scientific_validation/prefix_state/unit_mse.csv.gz": "792cd06f5619e6242445edb907f9f6ddf1d898369ffcb9be2dec18d87d27c980",
+    "results/mouse_stage/multisession/scientific_validation/prefix_state_25ms/mice.csv": "eb259529606ddbbdd61d3be6604a6ca3a4d9eed78dced9e0bb940b52e44bcdc6",
+    "results/mouse_stage/multisession/scientific_validation/prefix_state_25ms/paired.csv": "20b5443e4e6168699546f0badaaf1f12775caa1c36fdafe8eada38ea299e855f",
+    "results/mouse_stage/multisession/scientific_validation/prefix_state_25ms/predictions.csv.gz": "7f330b83efe692ac90de1187f4bd40d73a15495c7045cd65d44cef7ebf96fb4b",
+    "results/mouse_stage/multisession/scientific_validation/prefix_state_25ms/run.json": "f4d38e32fa9b7717975611350b129800ae9e7ffbbb2e2d4acfd15d388363cc92",
+    "results/mouse_stage/multisession/scientific_validation/prefix_state_25ms/unit_mse.csv.gz": "0c1d4453ccbef46b424173dd5196e3a5870f43c5f37741e54aae9fc3a001e0df",
+    "src/prefix_state.py": "e1185d28032142eaa1d15b3d65bed092d27bfdf14dd43484f02ef09d3ad98a51",
+    "src/prefix_state_25ms.py": "d31bec0529c001855b9a617ecc86c808318064ac899a55b5ecca45930e7dcc3b",
+    "src/prefix_state_data.py": "aeb500743a5727a76f154b4a75cd69216bd4ed232f3e5521a91d3bfbc668ccfa",
+    "tests/test_prefix_state.py": "24fd7fcd0c7a2772e0e21be847900c552cba8df3b2daf6d148b8f08b6e8a4403",
+    "tests/test_prefix_state_25ms.py": "d25269f003d746e14a8d0983c37f76c693dde20f52ddae5f77c34c33ed137fab",
+    "pilots/ibl-prefix-state/replay_verification.json": "444b8fc8d01fade1309cc725df0ac478f6d2206d12fc6d30446b024434860885"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-15T19:28:41.449570+00:00",
+  "old_mice": 6,
+  "old_sessions": [
+    "572a95d1-39ca-42e1-8424-5c9ffcb2df87",
+    "5dcee0eb-b34d-4652-acc3-d10afc6eae68",
+    "754b74d5-7a06-4004-ae0c-72a10b6ed2e6",
+    "c7248e09-8c0d-40f2-9eb4-700a8973d8c8",
+    "c7bf2d49-4937-4597-b307-9f39cb1c7b16",
+    "d04feec7-d0b7-4f35-af89-0232dd975bf0"
+  ],
+  "sd_interaction": 0.011487675794302163,
+  "sd_behavior": 0.01453481312759002,
+  "interaction_threshold": 0.002,
+  "behavior_target": 0.01,
+  "n_interaction": 259,
+  "n_behavior": 20,
+  "protocol_sha256": "3465ea28b7a8b35ff0af372dd8cb8b3e166bab27d337a65266369fc64502cc44",
+  "source_sha256": "9e1455141901d5ef0f889c3998fff698fce52932b2a4840b4e0e3edac6d44647",
+  "extraction_sha256": "cb4867fcad2f996d6f0cea4fc591dc5601423837c610cac7c9b9ea648b64ee77",
+  "old_inventory_sha256": "7c9b4647428cc523f7ab5472d4e1b62e4aa003ed81e86a24c58cbf590c222edf"
+}

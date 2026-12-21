@@ -1,0 +1,26 @@
+{
+  "stage": "external",
+  "completed_utc": "2026-11-19T22:10:37.841121+00:00",
+  "data_sha256": "0ecb33face314f0e6584fd804f86a6fdc68a6f74c5a6b41dd008b6634bfa26d0",
+  "frozen_manifest_sha256": "aa928b1619884f454a77dbf8886105142262ab26020aa9b0d5a6d61fea5f1e7e",
+  "source_inventory_sha256": "8a1049e25f623e39bed618163779fc3beae2e0ec9715bfaffd1a628e7c6893d9",
+  "analysis_sha256": {
+    "wheel_cohort_training.py": "0718b9dea619b7e9eb68dacf28865353389b8c0c9b1d4690ac1cdba681ed6d78",
+    "wheel_feedback.py": "3d1ff169d06a8e5d0e40496bcd7da636090164da267433e39a2fb483351179d9",
+    "feedback_windows.py": "3ea728da867705c4ea0046f3a0346976ae43f73a4de583302513ca22a9fa787b"
+  },
+  "previous_external_result_sha256": null,
+  "n_trials": 95834,
+  "n_mice": 60,
+  "mice_with_both_classes": 60,
+  "threshold_budget": 0.1,
+  "sklearn_version": "1.9.1",
+  "final_thresholds": null,
+  "sha256": {
+    "paired.csv": "05ed0b8abcd3af611078b369a55dadb26dd4997a9810214f4de42020e529b693",
+    "per_mouse.csv": "007fcbc28eeabbdc0e35420a50789544b72363db5f64bade45c12da6ec379241",
+    "predictions.csv.gz": "5b3964435c0f262a6bf5d7342b0cd436f4c5d7f310aa4868256dc23982d1036c",
+    "sessions.csv": "407e7845aa032f6cffc40b1767054d5dbed5d4f804e77c939d82e610e208d247",
+    "summary.csv": "c71de32acc597c158aac9ed4844ae76a85969bae64d992569cb77f74ed2c2514"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "features": "raw 60 region x time bins",
+  "lda": "lsqr shrinkage auto",
+  "mlp": "64 units, alpha 0.001, batch 512, seed 42",
+  "threshold": 0.5,
+  "selection": "20, 40 or 60 epochs via mouse grouped inner split; preprocessing fit only on inner train",
+  "aggregation": "subjects equally within held out group; groups equally for paired delta",
+  "ci": "paired bootstrap over held-out groups; intervals reported only with at least three groups"
+}

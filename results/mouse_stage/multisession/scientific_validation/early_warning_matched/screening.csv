@@ -1,0 +1,89 @@
+project,subject,lab,date,session,status
+ibl_neuropixel_brainwide_01,DY_006,danlab,2020-01-13,46459362-8b7d-44c3-a01e-08853b8acf97,No complete probe collection for 46459362-8b7d-44c3-a01e-08853b8acf97
+ibl_neuropixel_brainwide_01,DY_006,danlab,2020-01-15,f2b3b10c-8adf-4ba1-9264-9ed9e1d04e0d,No complete probe collection for f2b3b10c-8adf-4ba1-9264-9ed9e1d04e0d
+ibl_neuropixel_brainwide_01,DY_006,danlab,2020-01-16,f52282d7-bdc0-4a85-b059-adb37808661c,No complete probe collection for f52282d7-bdc0-4a85-b059-adb37808661c
+ibl_neuropixel_brainwide_01,DY_006,danlab,2020-01-17,ea624fbc-2003-452f-be27-7159d0f95abb,No complete probe collection for ea624fbc-2003-452f-be27-7159d0f95abb
+ibl_neuropixel_brainwide_01,KS002,cortexlab,2019-10-10,e410ecc5-a808-4fa7-88ca-d5594ebbc76d,No complete probe collection for e410ecc5-a808-4fa7-88ca-d5594ebbc76d
+ibl_neuropixel_brainwide_01,KS002,cortexlab,2019-10-11,1b966923-de4a-4afd-8ed3-5f6842d9ec29,No complete probe collection for 1b966923-de4a-4afd-8ed3-5f6842d9ec29
+ibl_neuropixel_brainwide_01,KS002,cortexlab,2019-10-12,31087c1d-e5b0-4a01-baf0-b26ddf03f3ca,No complete probe collection for 31087c1d-e5b0-4a01-baf0-b26ddf03f3ca
+ibl_neuropixel_brainwide_01,KS002,cortexlab,2019-10-14,2328b53b-0568-4f76-b5a3-d0a6698741a7,No complete probe collection for 2328b53b-0568-4f76-b5a3-d0a6698741a7
+ibl_neuropixel_brainwide_01,KS004,cortexlab,2019-09-25,f354dc45-caef-4e3e-bd42-2c19a5425114,No complete probe collection for f354dc45-caef-4e3e-bd42-2c19a5425114
+ibl_neuropixel_brainwide_01,KS004,cortexlab,2019-09-26,17231390-9b95-4ec6-806d-b3aae8af76ac,No complete probe collection for 17231390-9b95-4ec6-806d-b3aae8af76ac
+ibl_neuropixel_brainwide_01,KS004,cortexlab,2019-09-27,1d364d2b-e02b-4b5d-869c-11c1a0c8cafc,No complete probe collection for 1d364d2b-e02b-4b5d-869c-11c1a0c8cafc
+ibl_neuropixel_brainwide_01,KS004,cortexlab,2019-09-29,40e2f1bd-6910-4635-b9a7-1e76771a422e,No complete probe collection for 40e2f1bd-6910-4635-b9a7-1e76771a422e
+ibl_neuropixel_brainwide_01,KS005,cortexlab,2019-08-29,310f1273-66a3-424e-9535-67ba693fa451,No complete probe collection for 310f1273-66a3-424e-9535-67ba693fa451
+ibl_neuropixel_brainwide_01,KS005,cortexlab,2019-08-30,6756a3b4-5564-4005-93b5-f74b91f3e494,No complete probe collection for 6756a3b4-5564-4005-93b5-f74b91f3e494
+ibl_neuropixel_brainwide_01,KS020,cortexlab,2020-02-06,c7b0e1a3-4d4d-4a76-9339-e73d0ed5425b,No complete probe collection for c7b0e1a3-4d4d-4a76-9339-e73d0ed5425b
+ibl_neuropixel_brainwide_01,KS020,cortexlab,2020-02-07,572a95d1-39ca-42e1-8424-5c9ffcb2df87,available
+ibl_neuropixel_brainwide_01,KS074,cortexlab,2021-11-22,c7bf2d49-4937-4597-b307-9f39cb1c7b16,available
+ibl_neuropixel_brainwide_01,KS075,cortexlab,2021-12-09,5dcee0eb-b34d-4652-acc3-d10afc6eae68,available
+ibl_neuropixel_brainwide_01,KS089,cortexlab,2022-03-19,d04feec7-d0b7-4f35-af89-0232dd975bf0,available
+ibl_neuropixel_brainwide_01,NYU-25,angelakilab,2020-10-05,e26c6001-defe-42a9-9ded-368e3f03ac61,No complete probe collection for e26c6001-defe-42a9-9ded-368e3f03ac61
+ibl_neuropixel_brainwide_01,NYU-26,angelakilab,2020-08-18,71e55bfe-5a3a-4cba-bdc7-f085140d798e,Ambiguous or missing source 71e55bfe-5a3a-4cba-bdc7-f085140d798e/alf/_ibl_trials.table.pqt
+ibl_neuropixel_brainwide_01,NYU-27,angelakilab,2020-09-28,7b26ce84-07f9-43d1-957f-bc72aeb730a3,No complete probe collection for 7b26ce84-07f9-43d1-957f-bc72aeb730a3
+ibl_neuropixel_brainwide_01,NYU-29,angelakilab,2020-09-21,754b74d5-7a06-4004-ae0c-72a10b6ed2e6,available
+ibl_neuropixel_brainwide_01,SWC_014,hoferlab,2019-12-10,614e1937-4b24-4ad3-9055-c8253d089919,available
+ibl_neuropixel_brainwide_01,SWC_015,hoferlab,2020-01-20,34d20aff-10e5-4a07-8b08-64051a1dc6ac,No complete probe collection for 34d20aff-10e5-4a07-8b08-64051a1dc6ac
+ibl_neuropixel_brainwide_01,SWC_015,hoferlab,2020-01-21,c9fec76e-7a20-4da4-93ad-04510a89473b,No complete probe collection for c9fec76e-7a20-4da4-93ad-04510a89473b
+ibl_neuropixel_brainwide_01,SWC_015,hoferlab,2020-01-22,a9272cce-6914-4b45-a05f-9e925b4c472a,No complete probe collection for a9272cce-6914-4b45-a05f-9e925b4c472a
+ibl_neuropixel_brainwide_01,SWC_015,hoferlab,2020-01-23,629f25be-1b05-44d0-bcac-e8c40701d5f4,No complete probe collection for 629f25be-1b05-44d0-bcac-e8c40701d5f4
+ibl_neuropixel_brainwide_01,SWC_015,hoferlab,2020-01-24,994df46a-6e5f-472d-96dd-0d86e76a8107,No complete probe collection for 994df46a-6e5f-472d-96dd-0d86e76a8107
+ibl_neuropixel_brainwide_01,SWC_015,hoferlab,2020-01-25,f3ff65f1-7d59-4abe-b94e-b0478ab5e921,No complete probe collection for f3ff65f1-7d59-4abe-b94e-b0478ab5e921
+ibl_neuropixel_brainwide_01,SWC_018,mrsicflogellab,2020-03-03,849c9acb-8223-4e09-8cb1-95004b452baf,No complete probe collection for 849c9acb-8223-4e09-8cb1-95004b452baf
+ibl_neuropixel_brainwide_01,SWC_018,mrsicflogellab,2020-03-04,9ac2be3b-6e0b-4f49-b8bf-82344d9f5e67,No complete probe collection for 9ac2be3b-6e0b-4f49-b8bf-82344d9f5e67
+ibl_neuropixel_brainwide_01,SWC_018,mrsicflogellab,2020-03-05,f64128ad-e201-4cbc-a839-85565804a89b,No complete probe collection for f64128ad-e201-4cbc-a839-85565804a89b
+ibl_neuropixel_brainwide_01,SWC_018,mrsicflogellab,2020-03-06,1120797f-c2b0-4c09-b6ea-2555d69cb7ee,No complete probe collection for 1120797f-c2b0-4c09-b6ea-2555d69cb7ee
+ibl_neuropixel_brainwide_01,SWC_021,hoferlab,2020-02-18,edcf0051-57b3-47ce-afa3-443c62cd8aae,No complete probe collection for edcf0051-57b3-47ce-afa3-443c62cd8aae
+ibl_neuropixel_brainwide_01,SWC_023,mrsicflogellab,2020-02-11,bc9ea019-b560-4435-ab53-780d9276f15c,No complete probe collection for bc9ea019-b560-4435-ab53-780d9276f15c
+ibl_neuropixel_brainwide_01,SWC_023,mrsicflogellab,2020-02-12,da926936-9383-463a-8722-fd89e50b6941,No complete probe collection for da926936-9383-463a-8722-fd89e50b6941
+ibl_neuropixel_brainwide_01,SWC_023,mrsicflogellab,2020-02-12,e6adaabd-2bd8-4956-9c4d-53cf02d1c0e7,No complete probe collection for e6adaabd-2bd8-4956-9c4d-53cf02d1c0e7
+ibl_neuropixel_brainwide_01,SWC_023,mrsicflogellab,2020-02-13,38d95489-2e82-412a-8c1a-c5377b5f1555,available
+ibl_neuropixel_brainwide_01,ZM_3001,mainenlab,2020-08-05,c7248e09-8c0d-40f2-9eb4-700a8973d8c8,available
+ibl_neuropixel_brainwide_01,ibl_witten_14,wittenlab,2019-12-04,7a887357-850a-4378-bd2a-b5bc8bdd3aac,No complete probe collection for 7a887357-850a-4378-bd2a-b5bc8bdd3aac
+ibl_neuropixel_brainwide_01,ibl_witten_14,wittenlab,2019-12-06,75c4f32e-1dfc-4375-96bd-41100099753d,No complete probe collection for 75c4f32e-1dfc-4375-96bd-41100099753d
+ibl_neuropixel_brainwide_01,ibl_witten_14,wittenlab,2019-12-11,4153bd83-2168-4bd4-a15c-f7e82f3f73fb,No complete probe collection for 4153bd83-2168-4bd4-a15c-f7e82f3f73fb
+ibl_neuropixel_brainwide_01,ibl_witten_23,wittenlab,2020-10-01,a52f5a1b-7f45-4f2c-89a9-fb199d2a0d63,No complete probe collection for a52f5a1b-7f45-4f2c-89a9-fb199d2a0d63
+nate_prethalamic_decision,SWC_NM_011,mrsicflogellab,2021-11-23,fddf4805-46fe-482c-ae12-b0a717f0d6a8,No complete probe collection for fddf4805-46fe-482c-ae12-b0a717f0d6a8
+nate_prethalamic_decision,SWC_NM_011,mrsicflogellab,2021-11-24,02af576e-0aa1-4784-b631-adbc3792f4d5,No complete probe collection for 02af576e-0aa1-4784-b631-adbc3792f4d5
+nate_prethalamic_decision,SWC_NM_011,mrsicflogellab,2021-11-25,7373f901-2f6e-48f4-981c-30192a9299de,No complete probe collection for 7373f901-2f6e-48f4-981c-30192a9299de
+nate_prethalamic_decision,SWC_NM_011,mrsicflogellab,2021-11-26,28d3ceed-1edb-4ac6-b7c8-e3647ad36370,No complete probe collection for 28d3ceed-1edb-4ac6-b7c8-e3647ad36370
+nate_prethalamic_decision,SWC_NM_016,mrsicflogellab,2022-04-07,0ff9161b-bae8-4ff1-a080-2928fc45cc54,No complete probe collection for 0ff9161b-bae8-4ff1-a080-2928fc45cc54
+nate_prethalamic_decision,SWC_NM_016,mrsicflogellab,2022-04-08,efeef8a4-af69-44ef-9cfa-44c91ab67926,No complete probe collection for efeef8a4-af69-44ef-9cfa-44c91ab67926
+nate_prethalamic_decision,SWC_NM_016,mrsicflogellab,2022-04-11,9934246e-0e5a-4fe9-90dc-bf179c84482f,No complete probe collection for 9934246e-0e5a-4fe9-90dc-bf179c84482f
+nate_prethalamic_decision,SWC_NM_016,mrsicflogellab,2022-04-12,ca97595c-1ae9-4bf5-8703-4368abe28c9e,No complete probe collection for ca97595c-1ae9-4bf5-8703-4368abe28c9e
+nate_prethalamic_decision,SWC_NM_016,mrsicflogellab,2022-04-13,cc14dbaf-300b-4df5-8fba-edb4b4b06cf8,No complete probe collection for cc14dbaf-300b-4df5-8fba-edb4b4b06cf8
+nate_prethalamic_decision,SWC_NM_016,mrsicflogellab,2022-04-14,1f05c49c-1b40-418b-ab59-89232916710a,No complete probe collection for 1f05c49c-1b40-418b-ab59-89232916710a
+nate_prethalamic_decision,SWC_NM_016,mrsicflogellab,2022-04-22,9cc77c22-08f2-49cd-b37d-905397fab334,No complete probe collection for 9cc77c22-08f2-49cd-b37d-905397fab334
+nate_prethalamic_decision,SWC_NM_016,mrsicflogellab,2022-04-25,cc800aa2-768a-4ca3-8710-99a9fa1d2e79,No complete probe collection for cc800aa2-768a-4ca3-8710-99a9fa1d2e79
+nate_prethalamic_decision,SWC_NM_016,mrsicflogellab,2022-04-28,32cf6ee5-2397-4482-a1f6-bb01745a4b4b,No complete probe collection for 32cf6ee5-2397-4482-a1f6-bb01745a4b4b
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-03-29,9428f5fc-a6b9-4689-8200-b0a846933a1d,No complete probe collection for 9428f5fc-a6b9-4689-8200-b0a846933a1d
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-03-30,e059b876-c4ef-4a6b-aa1e-6ffc496ed9fc,No complete probe collection for e059b876-c4ef-4a6b-aa1e-6ffc496ed9fc
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-04-01,028cca41-d6cf-4487-b0d1-817a3c2ee94f,No complete probe collection for 028cca41-d6cf-4487-b0d1-817a3c2ee94f
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-04-06,b4dd0cff-3aed-4b74-973a-0a015cc2ad11,No complete probe collection for b4dd0cff-3aed-4b74-973a-0a015cc2ad11
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-04-07,8c070089-7fb4-4bd9-b88e-c99b498f7acf,No complete probe collection for 8c070089-7fb4-4bd9-b88e-c99b498f7acf
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-04-12,dd64e7e8-eee5-4a68-9799-b776527e3137,No complete probe collection for dd64e7e8-eee5-4a68-9799-b776527e3137
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-05-03,866547c2-c965-4278-aedf-0df750e29a7b,No complete probe collection for 866547c2-c965-4278-aedf-0df750e29a7b
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-05-04,6daaa3c9-67c1-497a-932a-e4c521c8cf3d,No complete probe collection for 6daaa3c9-67c1-497a-932a-e4c521c8cf3d
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-05-05,d1a66312-dad9-4951-8a9c-7497c3aaf69f,No complete probe collection for d1a66312-dad9-4951-8a9c-7497c3aaf69f
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-06-02,8b60db57-1ec4-419a-8424-c33739d54dbb,No complete probe collection for 8b60db57-1ec4-419a-8424-c33739d54dbb
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-06-03,cfde78ae-0d8f-4a06-9e7f-8fe9fe7d1813,No complete probe collection for cfde78ae-0d8f-4a06-9e7f-8fe9fe7d1813
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-06-06,55b1d768-6bd1-4365-b0b5-9f320f68af41,No complete probe collection for 55b1d768-6bd1-4365-b0b5-9f320f68af41
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-06-07,9ea88450-65e7-4c6c-a619-76cccbc163a8,No complete probe collection for 9ea88450-65e7-4c6c-a619-76cccbc163a8
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-06-09,2a2583b4-18b9-4dbe-918c-eb753d16c03e,No complete probe collection for 2a2583b4-18b9-4dbe-918c-eb753d16c03e
+nate_prethalamic_decision,SWC_NM_018,mrsicflogellab,2022-06-15,25863f4c-20d6-43e1-903d-088bcbfdc441,available
+nate_prethalamic_decision,SWC_NM_020,mrsicflogellab,2022-03-23,a1902c51-f1b3-4388-a984-c612b139a364,available
+nate_prethalamic_decision,SWC_NM_021,mrsicflogellab,2022-03-23,c1aa1b68-72a0-444c-ba39-e14a5b6fadb8,available
+nate_prethalamic_decision,SWC_NM_022,mrsicflogellab,2022-08-24,17cd8693-ab43-41fd-9667-b1c1b2cacc0a,No complete probe collection for 17cd8693-ab43-41fd-9667-b1c1b2cacc0a
+nate_prethalamic_decision,SWC_NM_022,mrsicflogellab,2022-08-25,95b46097-4cc0-4574-9ed3-7d9a2fd4b5ca,No complete probe collection for 95b46097-4cc0-4574-9ed3-7d9a2fd4b5ca
+nate_prethalamic_decision,SWC_NM_022,mrsicflogellab,2022-08-26,bbb93ef8-8439-4515-96a1-776c797bb7d8,No complete probe collection for bbb93ef8-8439-4515-96a1-776c797bb7d8
+nate_prethalamic_decision,SWC_NM_022,mrsicflogellab,2022-08-31,681a022d-7158-40de-9ffc-a780ebe3a26d,No complete probe collection for 681a022d-7158-40de-9ffc-a780ebe3a26d
+nate_prethalamic_decision,SWC_NM_022,mrsicflogellab,2022-09-01,81d6093f-29ca-496f-82d5-82cd70b13316,No complete probe collection for 81d6093f-29ca-496f-82d5-82cd70b13316
+nate_prethalamic_decision,SWC_NM_022,mrsicflogellab,2022-09-02,3c7bfbf6-bff7-4a9e-88ed-71d533e1aee8,No complete probe collection for 3c7bfbf6-bff7-4a9e-88ed-71d533e1aee8
+nate_prethalamic_decision,SWC_NM_022,mrsicflogellab,2022-09-05,cb124905-f035-4b45-acc6-5eefd06f695b,No complete probe collection for cb124905-f035-4b45-acc6-5eefd06f695b
+nate_prethalamic_decision,SWC_NM_022,mrsicflogellab,2022-09-07,eab374d8-c1e4-4e4b-9391-5c1b42b02e5e,No complete probe collection for eab374d8-c1e4-4e4b-9391-5c1b42b02e5e
+nate_prethalamic_decision,SWC_NM_022,mrsicflogellab,2022-09-09,5388bcbc-b4e6-4a3d-bfff-8f38440e1368,No complete probe collection for 5388bcbc-b4e6-4a3d-bfff-8f38440e1368
+nate_prethalamic_decision,SWC_NM_022,mrsicflogellab,2022-09-12,4f5d64c2-f685-49c8-bbd6-ebe7e65f4686,No complete probe collection for 4f5d64c2-f685-49c8-bbd6-ebe7e65f4686
+nate_prethalamic_decision,SWC_NM_022,mrsicflogellab,2022-09-13,ea9f947a-e166-4fdf-863e-781e37c19234,No complete probe collection for ea9f947a-e166-4fdf-863e-781e37c19234
+nate_prethalamic_decision,SWC_NM_022,mrsicflogellab,2022-09-15,d87971e3-1253-49ea-9574-8d094c782e29,No complete probe collection for d87971e3-1253-49ea-9574-8d094c782e29
+nate_prethalamic_decision,SWC_NM_022,mrsicflogellab,2022-09-20,cf9db26e-5a55-4838-b853-340a70c6ca45,No complete probe collection for cf9db26e-5a55-4838-b853-340a70c6ca45
+nate_prethalamic_decision,SWC_NM_022,mrsicflogellab,2022-09-21,2a7d673c-abfb-41cf-bff5-5c3b9b06a952,available

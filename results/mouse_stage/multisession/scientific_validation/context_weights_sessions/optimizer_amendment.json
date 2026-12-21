@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-15T20:27:09.612547+00:00",
+  "reason": "Secondary unit-model refit reached old 1000-iteration limit; raise ceiling only to 20000. Same convex objective, tolerances, grids, data, representation, splits and decision rules.",
+  "source_before": "272c72454d8cacf114c422d23daa988a85cf6067a9e3ec67e6879743560effe7",
+  "source_after": "f421af2c0cea304794fe94446231352371c789f6c5b501222461b27dd71b5b75",
+  "calibration_before": "71bce24dfe41cba1f9c8d8688aef2d5c966265bdd80534e15104fb29b73cf9f9",
+  "calibration_after": "cf1e9beeb8ed6a14023b6e405d627f63d776afda9679a67ecc1cffbc93dd7ca8",
+  "old_prediction_max_difference": 3.3174574198824303e-12,
+  "new_test_predictions_partially_computed": true,
+  "new_test_metrics_opened": false
+}

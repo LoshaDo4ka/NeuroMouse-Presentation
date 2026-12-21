@@ -1,0 +1,69 @@
+{
+  "seeds": [
+    1020,
+    1021,
+    1022,
+    1023,
+    1024,
+    1025,
+    1026,
+    1027,
+    1028,
+    1029,
+    1030,
+    1031,
+    1032,
+    1033,
+    1034,
+    1035,
+    1036,
+    1037,
+    1038,
+    1039
+  ],
+  "arms": {
+    "oracle_pi": [
+      "oracle",
+      "pi"
+    ],
+    "oracle_legacy": [
+      "oracle",
+      "legacy"
+    ],
+    "oracle_fixed_nominal": [
+      "oracle",
+      "fixed_nominal"
+    ],
+    "oracle_fixed_identified": [
+      "oracle",
+      "fixed_identified"
+    ],
+    "corrected_pi": [
+      "corrected",
+      "pi"
+    ],
+    "corrected_legacy": [
+      "corrected",
+      "legacy"
+    ],
+    "corrected_fixed_nominal": [
+      "corrected",
+      "fixed_nominal"
+    ],
+    "corrected_fixed_identified": [
+      "corrected",
+      "fixed_identified"
+    ]
+  },
+  "source_calibration": "results\\mouse_stage\\multisession\\scientific_validation\\effector_validation\\run.json",
+  "interpretation": "Post-diagnostic synthetic command-consistency correction; no deployment",
+  "sha256": {
+    "docs\\predictor_correction_protocol.md": "d119b72486fc4846a683b829dcdcd83de95ffb8b3bd4e5c0940b555b68f6dac3",
+    "src\\predictor_correction.py": "1d2ed5dee59cb5f6a3dcfff89053c026898da845081a91c1e3afe15f03356eb1",
+    "src\\effector_validation.py": "92dc00886aedd10e40f338d5673e9635152c2928fd2b31dad510210a9649fa12",
+    "results\\mouse_stage\\multisession\\scientific_validation\\effector_validation\\run.json": "6566db4bf740d43446549b28821383483739663271f1dc979b3e5a4d66f82cbc",
+    "results\\mouse_stage\\multisession\\scientific_validation\\predictor_correction\\runs.csv": "77fc54b147cb7d39da13defabdef299e836c4a9de743d3defeb749330a664616",
+    "results\\mouse_stage\\multisession\\scientific_validation\\predictor_correction\\paired.csv": "efb8b3369c0564fb450e68cb367d0f586ce0ac2d2536a3821022a27392dad27c",
+    "results\\mouse_stage\\multisession\\scientific_validation\\predictor_correction\\example_cycles.csv.gz": "2f82edaac66972f6267e144c0e5e12127c6e9219158a2c9b43305c787b530bf1"
+  }
+}

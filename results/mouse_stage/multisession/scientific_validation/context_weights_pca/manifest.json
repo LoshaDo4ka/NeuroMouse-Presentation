@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-15T21:46:32.270502+00:00",
+  "sha256": {
+    "docs/context_weights_pca_protocol.md": "ea0f0f2cbb87a3a5a4dde76e34e081130976de74cd490f8e5b1d0b0c48c38b9a",
+    "docs/context_weights_pca_results.md": "09bcf96049807808b778af7b33de85e4c598a0d3033cc5a4b4c34ae1d5d2c908",
+    "results/mouse_stage/multisession/scientific_validation/context_weights_pca/audit.json": "44794774fc31efa39308be8f9c842f53ca27dde4713f81fb4e1fbc78a8eac84a",
+    "results/mouse_stage/multisession/scientific_validation/context_weights_pca/contrasts.png": "e0397d4b7429aac954797c796a644945f76811e8f8427824ee4b067e38c6c7d3",
+    "results/mouse_stage/multisession/scientific_validation/context_weights_pca/fit_audit.json": "1b9a45ced517f7b71da798539a3baba82a3194bf44eff3a1772e44a89f6df90d",
+    "results/mouse_stage/multisession/scientific_validation/context_weights_pca/freeze.json": "ed6d533a413eadab22680ff848b217077cea3c1b6070263dd41092f94bc40f68",
+    "results/mouse_stage/multisession/scientific_validation/context_weights_pca/mice_conditions.csv": "06f7af1bd94706bf784990e4d0ff21c7084cdedb03cba5fb68ce2e9dd1932bba",
+    "results/mouse_stage/multisession/scientific_validation/context_weights_pca/models.joblib": "f06e47e6c436e7c38f09b6c9ff0078817f48da8a2eaaa446e22ef3bb67e37fe1",
+    "results/mouse_stage/multisession/scientific_validation/context_weights_pca/paired.csv": "9d69cc27f97a6f23ae6dd1a518d0b7a4f50416561711fb79674bfedff750c561",
+    "results/mouse_stage/multisession/scientific_validation/context_weights_pca/predictions.csv.gz": "920f81facfaaa329b4abd07c26bd9af742982a2faccadb8435b0523fa0bbf010",
+    "results/mouse_stage/multisession/scientific_validation/context_weights_pca/README.md": "53ed3292f125b8040a1efa4b195ed3a858ee7c9613b65ca50a29a3e859440102",
+    "results/mouse_stage/multisession/scientific_validation/context_weights_pca/sessions.csv": "4717b3e43d24bb1e650cb1410d5633577767e2e3441cd30a25ebc1411a3a4530",
+    "results/mouse_stage/multisession/scientific_validation/context_weights_pca/summary.csv": "664bca3e3ee4b42a30390d51518d34c85940a1782fa2caddda1bf6c1af34ec0f",
+    "results/mouse_stage/multisession/scientific_validation/context_weights_pca/tuning.csv": "53c65bde916175420e800bdb8df9310c85f7b82db0a19ab24b66c488c5c17113",
+    "results/mouse_stage/multisession/scientific_validation/context_weights_pca/validation_grid.csv.gz": "409e6e996d994cae637072e620d1d60d797f0670b3ccd8766c50c4f25152072d",
+    "results/mouse_stage/multisession/scientific_validation/context_weights_pca/zero_vs_nonzero.csv": "c74f36db810866f6fbd777e3232e1de6c7413510856dea210157ca446a64ced3",
+    "src/context_weights_pca.py": "8f77e606be7e1c9c0f1500da0281a656f7cac16d03a2e03487bba9ac6493b2b9",
+    "src/context_weights_pca_analysis.py": "d9a1aa9ae42c207b4375b88ca9ead3124f76eaec8e0ff4bfc07c001ef1af369e",
+    "src/context_weights_pca_report.py": "1aa0dd08774f37b25639c857751c5328b08d0b9b7f439b38485557598562da2c",
+    "tests/test_context_weights_pca.py": "948ca988baa69a3f4f4a3b2bd55cf2c5e70ccb8ffdaff39f836ec3d257e98e92"
+  }
+}

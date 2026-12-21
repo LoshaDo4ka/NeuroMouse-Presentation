@@ -1,0 +1,30 @@
+{
+  "dandiset": "000568",
+  "version": "0.261203.0131",
+  "sample": [
+    0,
+    1,
+    9,
+    10,
+    7,
+    8
+  ],
+  "sha256_arrays": {
+    "fCamk1-200901-sess12": "3e7a4a0a5619dc9f841831be9dc3e494d41e98a48a93b6bddb321dbdebdf03a8",
+    "fCamk1-200827-sess9": "93a849ba762675eee51abb11480d9fd108a1e51fa845f14da70f157ef43abf46",
+    "fCamk3-201109-sess18": "435975d6f62b7ac946f5bfb0e00647dd7eb6d946b42d707457f0f8b39a44865e",
+    "fCamk3-201111-sess20": "1934860979a790a5c42cb67454b275dacaa21b62c736713fffc078f087787d10",
+    "fCamk5-210408-sess12": "51b658005ed09fbce5fe495f9a32a7843f5070a89b039ecb56d8161b6f810e76",
+    "fCamk5-210407-sess11": "0bf7ecdadb1020840376e619a9e21aba9a380dd7716f8e611653c3a228be94f6"
+  },
+  "sha256_files": {
+    "assets.json": "f0edbd4f9fe109eec4939419917ae650b85e6835194870e956c6f19c21ebd6a6",
+    "response.png": "9d9a53872eda76f13a21ea190a0a22666dd69a1baa706483984b3eae5cc596b3",
+    "animals.csv": "d6b89bd5cf99c8353cc8b6d25937eaa1bf83d1be74bcc0c9320e6b8d7b2246c7",
+    "contrasts.csv": "72a226e751c1450526a958beec0fbd5c311163d6c55608c6d0c97c930bc45c4e",
+    "sensitivity.csv": "f6ff131e7212f55ecd7dcc662287edd64e0c666d308e419ae481e8eaf1ed61d5",
+    "sessions.csv": "0d4c6d3f0b24733cf0cb494899832fd7b5e53f9be5740ef385e1a6c6209248de",
+    "slice_check.csv": "eaa80b86e2be2b04ac6c93934eab2eeab6fdd52e30af828a8830b01ec04e61bd",
+    "windows.csv": "87d280aa3da245324bf19d286d027c877102166b0d0ca0817b68174c3aa5e9df"
+  }
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "asset_id": "98533ff3-29d4-4aef-afaa-ed59ccd60d37",
+    "blob": "3971a6e5-52b9-4fdf-9b4c-7ec2b7045c09",
+    "zarr": null,
+    "path": "sub-fCamk1/sub-fCamk1_ses-fCamk1-200901-sess12_behavior+ecephys+image.nwb",
+    "size": 981755938,
+    "created": "2026-11-28T21:47:42.287906Z",
+    "modified": "2026-12-03T01:31:42.892308Z"
+  },
+  {
+    "asset_id": "46dc4051-5851-4e8d-8d95-f61f1d83bb91",
+    "blob": "caf94aae-78ae-4cd9-a355-80b2d3f84c69",
+    "zarr": null,
+    "path": "sub-fCamk1/sub-fCamk1_ses-fCamk1-200827-sess9_behavior+ecephys+image.nwb",
+    "size": 1176764104,
+    "created": "2026-11-29T00:21:05.521067Z",
+    "modified": "2026-12-03T01:31:42.943068Z"
+  },
+  {
+    "asset_id": "dc0cae54-239b-4a8c-a4c3-481674f45cd2",
+    "blob": "df18cca6-ca89-4aca-af0c-6f3cc328fa02",
+    "zarr": null,
+    "path": "sub-fCamk1/sub-fCamk1_ses-fCamk1-200904-sess15_behavior+ecephys+image.nwb",
+    "size": 1210598789,
+    "created": "2026-11-29T00:27:20.934418Z",
+    "modified": "2026-12-03T01:31:42.968041Z"
+  },
+  {
+    "asset_id": "5ff05c34-6f06-4c3f-90c0-63407ca7e237",
+    "blob": "47460db5-22c1-4adf-b24c-09d7e6753c4a",
+    "zarr": null,
+    "path": "sub-fCamk1/sub-fCamk1_ses-fCamk1-200902-sess13_behavior+ecephys+image.nwb",
+    "size": 1289072603,
+    "created": "2026-12-02T23:30:28.543168Z",
+    "modified": "2026-12-03T01:31:43.268891Z"
+  },
+  {
+    "asset_id": "8f2ffd99-6b8e-44fa-aca7-0f54afbc332a",
+    "blob": "a6879e63-d0f3-4a2d-b1c3-f584858919fa",
+    "zarr": null,
+    "path": "sub-fCamk1/sub-fCamk1_ses-fCamk1-200908-sess16_behavior+ecephys+image.nwb",
+    "size": 1389167874,
+    "created": "2026-11-29T00:33:49.904418Z",
+    "modified": "2026-12-03T01:31:43.000838Z"
+  },
+  {
+    "asset_id": "733fb625-9261-47ef-82e5-ea9df4c8adf4",
+    "blob": "2ff8d31c-9268-482f-942f-6efcfcecc950",
+    "zarr": null,
+    "path": "sub-fCamk1/sub-fCamk1_ses-fCamk1-200909-sess17_behavior+ecephys+image.nwb",
+    "size": 1496421080,
+    "created": "2026-11-29T00:33:48.988095Z",
+    "modified": "2026-12-03T01:31:42.992900Z"
+  },
+  {
+    "asset_id": "49c11191-17f9-44b3-9335-f0c7faa8c10e",
+    "blob": "44981ba0-fca7-44ca-9c53-d760a697a407",
+    "zarr": null,
+    "path": "sub-fCamk1/sub-fCamk1_ses-fCamk1-200911-sess19_behavior+ecephys+image.nwb",
+    "size": 1541517396,
+    "created": "2026-11-29T00:39:50.181801Z",
+    "modified": "2026-12-03T01:31:43.033517Z"
+  },
+  {
+    "asset_id": "e8fa6056-03a4-4121-8154-2b98e7b354a6",
+    "blob": "667ff66a-c346-43d1-8405-59295d168607",
+    "zarr": null,
+    "path": "sub-fCamk5/sub-fCamk5_ses-fCamk5-210408-sess12_behavior+ecephys+image.nwb",
+    "size": 1879299192,
+    "created": "2026-12-03T00:06:20.104332Z",
+    "modified": "2026-12-03T01:31:43.560965Z"
+  },
+  {
+    "asset_id": "a814ac03-6429-4be3-a7d3-5ae30a559967",
+    "blob": "63f7af06-98f6-4f25-88db-aefdfe3b3b8f",
+    "zarr": null,
+    "path": "sub-fCamk5/sub-fCamk5_ses-fCamk5-210407-sess11_behavior+ecephys+image.nwb",
+    "size": 2084977693,
+    "created": "2026-12-03T00:00:06.424559Z",
+    "modified": "2026-12-03T01:31:43.477881Z"
+  },
+  {
+    "asset_id": "a9e75a99-edab-4174-8de5-17f428dfb68f",
+    "blob": "19395aeb-3851-4e9e-b65c-12d591655438",
+    "zarr": null,
+    "path": "sub-fCamk3/sub-fCamk3_ses-fCamk3-201109-sess18_behavior+ecephys+image.nwb",
+    "size": 2113842688,
+    "created": "2026-12-03T00:18:13.188150Z",
+    "modified": "2026-12-03T01:31:43.608049Z"
+  },
+  {
+    "asset_id": "709e55b4-7527-4d3e-92a6-1c109a83f8ec",
+    "blob": "a245d120-d00b-4bcc-bc3e-3adb0a475aa6",
+    "zarr": null,
+    "path": "sub-fCamk3/sub-fCamk3_ses-fCamk3-201111-sess20_behavior+ecephys+image.nwb",
+    "size": 2119974542,
+    "created": "2026-12-02T23:56:52.297219Z",
+    "modified": "2026-12-03T01:31:43.453928Z"
+  },
+  {
+    "asset_id": "34ab5537-3da2-4227-adf0-07847758fa9c",
+    "blob": "39e520d2-9f81-44a8-840a-bb76ce59aa4c",
+    "zarr": null,
+    "path": "sub-fCamk5/sub-fCamk5_ses-fCamk5-210414-sess16_behavior+ecephys+image.nwb",
+    "size": 2130573540,
+    "created": "2026-12-03T00:12:50.869201Z",
+    "modified": "2026-12-03T01:31:43.584879Z"
+  },
+  {
+    "asset_id": "1a7c4f86-742c-4827-9855-42ed8fa76940",
+    "blob": "eba52ed0-4ad9-4f9f-a23e-c77df38a7f1e",
+    "zarr": null,
+    "path": "sub-fCamk3/sub-fCamk3_ses-fCamk3-201028-sess10-cleanned_behavior+ecephys+image.nwb",
+    "size": 2134351685,
+    "created": "2026-12-02T23:32:12.430591Z",
+    "modified": "2026-12-03T01:31:43.316853Z"
+  },
+  {
+    "asset_id": "d9aacf75-b49b-4e26-8806-29f661c4dd4e",
+    "blob": "25c1d6d4-a592-4db1-b397-173c3571ee76",
+    "zarr": null,
+    "path": "sub-fCamk3/sub-fCamk3_ses-fCamk3-201102-sess13_behavior+ecephys+image.nwb",
+    "size": 2177343931,
+    "created": "2026-12-02T23:50:42.956859Z",
+    "modified": "2026-12-03T01:31:43.414926Z"
+  },
+  {
+    "asset_id": "65325c90-f17d-44a8-8495-853ed6487b2b",
+    "blob": "cf1ea7bf-c3b7-4057-8dcc-0eb3feac2159",
+    "zarr": null,
+    "path": "sub-fCamk5/sub-fCamk5_ses-fCamk5-210412-sess14_behavior+ecephys+image.nwb",
+    "size": 2185673155,
+    "created": "2026-12-03T00:06:17.575223Z",
+    "modified": "2026-12-03T01:31:43.553162Z"
+  },
+  {
+    "asset_id": "ae1edc19-f763-4dc5-9805-f6e6894bce42",
+    "blob": "d3c45eaa-5e9a-480e-8d4d-9ec128229f7f",
+    "zarr": null,
+    "path": "sub-fCamk3/sub-fCamk3_ses-fCamk3-201113-sess22_behavior+ecephys+image.nwb",
+    "size": 2189869691,
+    "created": "2026-12-03T00:00:31.776433Z",
+    "modified": "2026-12-03T01:31:43.502033Z"
+  },
+  {
+    "asset_id": "a4d273af-b111-414e-98d9-cb4000b8e878",
+    "blob": "24c4a094-2944-4fe9-9649-7617973997e9",
+    "zarr": null,
+    "path": "sub-fCamk3/sub-fCamk3_ses-fCamk3-201110-sess19_behavior+ecephys+image.nwb",
+    "size": 2194890503,
+    "created": "2026-12-02T23:49:21.005118Z",
+    "modified": "2026-12-03T01:31:43.391762Z"
+  },
+  {
+    "asset_id": "c191eda6-50ee-4492-abcf-3b66507c8448",
+    "blob": "59001dc9-fe6f-4f73-9280-327fceb1faa5",
+    "zarr": null,
+    "path": "sub-fCamk3/sub-fCamk3_ses-fCamk3-201103-sess14_behavior+ecephys+image.nwb",
+    "size": 2226692222,
+    "created": "2026-12-02T23:49:20.072001Z",
+    "modified": "2026-12-03T01:31:43.383954Z"
+  },
+  {
+    "asset_id": "027f3af6-312c-44e1-b2cf-3b61086f0698",
+    "blob": "7a466415-cb0c-48e4-b34f-7cb93058c9f2",
+    "zarr": null,
+    "path": "sub-fCamk1/sub-fCamk1_ses-fCamk1-200910-sess18_behavior+ecephys+image.nwb",
+    "size": 2227590357,
+    "created": "2026-11-29T00:35:10.383210Z",
+    "modified": "2026-12-03T01:31:43.016282Z"
+  },
+  {
+    "asset_id": "f1377976-a904-41af-a9bf-aca479e64710",
+    "blob": "8ba9debb-5bf2-4bfb-a3b5-91f56635ac26",
+    "zarr": null,
+    "path": "sub-fCamk3/sub-fCamk3_ses-fCamk3-201029-sess11-cleanned_behavior+ecephys+image.nwb",
+    "size": 2247149585,
+    "created": "2026-12-02T23:32:01.680951Z",
+    "modified": "2026-12-03T01:31:43.309170Z"
+  },
+  {
+    "asset_id": "575ee3a2-7737-450b-8a6b-05fa947c7f9a",
+    "blob": "c5875e47-c250-46c6-8d85-bf135431cf6d",
+    "zarr": null,
+    "path": "sub-fCamk3/sub-fCamk3_ses-fCamk3-201106-sess17_behavior+ecephys+image.nwb",
+    "size": 2316531734,
+    "created": "2026-12-02T23:52:32.469003Z",
+    "modified": "2026-12-03T01:31:43.438253Z"
+  },
+  {
+    "asset_id": "670c34f7-fd5a-4708-9cce-1818024c4742",
+    "blob": "38652b63-198d-43ec-8a37-48582b77afb3",
+    "zarr": null,
+    "path": "sub-fCamk3/sub-fCamk3_ses-fCamk3-201105-sess16_behavior+ecephys+image.nwb",
+    "size": 2317407519,
+    "created": "2026-12-03T00:18:50.135404Z",
+    "modified": "2026-12-03T01:31:43.631261Z"
+  },
+  {
+    "asset_id": "9d41c994-3577-4fed-9793-fe955051b77a",
+    "blob": "84638eef-7aa1-49d5-bd0b-e1568c077c0e",
+    "zarr": null,
+    "path": "sub-fCamk5/sub-fCamk5_ses-fCamk5-210406-sess10_behavior+ecephys.nwb",
+    "size": 2339342624,
+    "created": "2026-12-03T00:01:41.189243Z",
+    "modified": "2026-12-03T01:31:43.510235Z"
+  },
+  {
+    "asset_id": "1cbd9161-0432-4a7c-9569-040aa1616f5c",
+    "blob": "09deeaa4-fd09-4d14-a78c-afc200ee51a9",
+    "zarr": null,
+    "path": "sub-fCamk3/sub-fCamk3_ses-fCamk3-201030-sess12_behavior+ecephys+image.nwb",
+    "size": 2355002369,
+    "created": "2026-12-02T23:36:08.569216Z",
+    "modified": "2026-12-03T01:31:43.341422Z"
+  }
+]

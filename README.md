@@ -1,31 +1,37 @@
+<img align="right" src="assets/neuromouse-logo.png" width="82" alt="NeuroMouse logo">
+
 # NeuroMouse
 
-**Mouse electrophysiology, neural decoding, and evaluation across recordings and cohorts.**
+**Mouse electrophysiology, neural decoding, and evaluation across recordings and cohorts**
 
-Author — Nikita Kuksa. NeuroMouse is an academic research project exploring what neural recordings can reveal about sensory stimuli, choices, and trial outcomes. This page summarizes the project for scientific discussion.
+Nikita Kuksa, December 22, 2026
 
-A longer report and supporting materials are available on request.
+[Research report](NeuroMouse_Report.md) · [Results by experiment](RESULTS.md) · [Data index](DATA.md) · [File inventory](SNAPSHOT.csv)
 
 ## Research question
 
-How well can a decoder identify stimuli, choices, and trial outcomes from mouse spike activity, and how does performance change across sessions, animals, data collections, and cohorts?
+How much do neural recordings tell us about a mouse's choice once we know the visual stimulus, recent behavior and wheel movement?
 
-The project covers EEG and local field potential processing, single-unit and population analysis, linear discriminant analysis (LDA), multilayer perceptrons (MLPs), and replay of recorded activity through a software feedback loop. The main recording sources are Steinmetz and the International Brain Laboratory (IBL).
+In a test of **10 mice and 2,138 trials**, a decoder using spikes alone reached **66.42% balanced accuracy** in the 100 ms before the first recorded wheel movement. At a fixed deadline of 200 ms after the stimulus, adding spikes to the behavioral model made its probability estimates worse, both within sessions and on held-out mice. These tests answer different questions. Only the first uses the eventual movement time to locate the input window.
+
+![Adding spikes increased mean choice log loss by 0.1326 within sessions and 0.0870 on held-out mice.](assets/choice.png)
+
+[Movement-aligned control](pilots/ibl-choice-controls-new-cohort/summary.csv) · [Fixed-time comparisons](output/ibl_movement_audit/results/decoder.csv) · [Individual mice](output/ibl_movement_audit/results/decoder_by_mouse.csv)
 
 ## Selected findings
 
-| Evaluation | Observed result | Scope |
+| Test | Observed result | Evaluation |
 | --- | --- | --- |
-| Single-session stimulus decoding | LDA accuracy 65.31%, balanced accuracy 62.16% | 147 training trials and 49 test trials from one recording |
-| Transfer from Steinmetz to IBL | Stimulus balanced accuracy 50.28% with raw-feature LDA | Train on 39 source sessions, test on 133 target sessions |
-| New aging cohort | MLP feedback balanced accuracy 54.04%, 95% CI 51.48–57.05% | Mean across 19 mice |
-| Behavioral comparison in the aging cohort | Behavior-only LDA feedback balanced accuracy 64.91% | Same cohort; neural features use a post-feedback window |
-| Session threshold calibration | Mice above a 10% false-alarm rate decreased from 23/59 to 11/59 | Later trials after an initial calibration period; recall also decreased |
+| [Stimulus side](results/mouse_stage/mouse_decoder_metrics.csv) | Linear discriminant analysis (LDA) reached 65.31% accuracy and 62.16% balanced accuracy. | 147 training trials and 49 test trials in one session |
+| [Transfer between datasets](results/mouse_stage/multisession/scientific_validation/dataset_transfer.csv) | Stimulus balanced accuracy was 50.28% from Steinmetz to IBL and 51.35% in reverse. | 39 Steinmetz and 133 International Brain Laboratory (IBL) sessions, raw features |
+| [Trial outcome](results/mouse_stage/multisession/independent_holdout/metrics_summary.csv) | The neural network reached 54.04% balanced accuracy (95% CI 51.48% to 57.05%). Behavioral LDA reached 64.91%. | 19 mice in an IBL aging cohort, neural activity measured after feedback |
+| [Early error warning](results/mouse_stage/multisession/scientific_validation/early_warning_matched/summary.csv) | At 128 false alarms each, behavior and wheel movement detected 417 of 955 errors. Adding spikes detected 416. | 8 mice, retrospective comparison at equal false-alarm counts |
+| [Session calibration](results/mouse_stage/multisession/scientific_validation/wheel_feedback/angelaki_evaluation/session_calibration_v1/summary.csv) | The number of mice above a 10% false-alarm rate fell from 23 to 11. Mean recall fell from 32.07% to 27.25%. | 59 mice, later trials after 100 calibration trials per session |
+| [Spike counts](results/mouse_stage/multisession/scientific_validation/spike_forecast/effects.csv) | Recent spike counts improved the next 50 ms forecast over behavior alone. Allowing separate weights at zero contrast slightly worsened the forecast. | 80 mice, 142 sessions, 38,606 test trials |
+| [Software feedback](results/mouse_stage/stage8/stage8_downlink_replay_per_session.csv) | Closing the loop reduced error in 39 sessions and increased it in 4. | 43 recorded sessions driving a virtual system |
 
 ## Scientific scope
 
-The computational pipeline has been evaluated using public recordings. Own-hardware acquisition and physical feedback to an animal remain future stages. Population correlations describe co-variation in activity. An independent contribution of neural features beyond behavior requires appropriate behavioral controls.
+NeuroMouse analyzes public recordings and replays neural activity through software. The project also covers signal processing, spike sorting benchmarks, regional activity and model calibration. Physical feedback to an animal and end-to-end hardware latency remain untested. The studies reuse some recordings, so their sample sizes cannot be added together.
 
-Evaluation protocols matter. Some experiments use full-session normalization of unlabeled target data. Those results describe adaptation to an available batch. The aging cohort contains new mice within the IBL infrastructure. Software feedback results concern simulation and replay with a virtual controlled object.
-
-The next research directions include testing new recordings, improving transfer and calibration, and collaborating on a suitable experimental protocol.
+The [data index](DATA.md) links to aggregate results, per-mouse and per-session tables, cohort definitions and validation records. This presentation excludes raw recordings, trained models, application code and private workspace files.
